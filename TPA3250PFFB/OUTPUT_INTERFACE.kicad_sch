@@ -1,0 +1,759 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c811d90e-4cea-5273-ad89-9ac02cbd1cd7")
+	(paper "A4")
+	(title_block
+		(title "OUTPUT_INTERFACE")
+		(date "2026-11-15")
+		(rev "2.0")
+		(company "Tom Watson Audio")
+		(comment 1 "ESP32-S3-PICO-1 USB Audio Class 2.0 to I2S bridge")
+		(comment 2 "Schematic for review - PCB NOT routed, hardware NOT verified")
+	)
+	(lib_symbols
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "MCLK_DAC is terminated at the Si53307 (AUDIO_CLOCK sheet) and goes straight to the DAC."
+		(exclude_from_sim no)
+		(at 50.8 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "bbab7ee2-e5cd-5162-925a-5742220bfd5c")
+	)
+	(text "MUTE: active HIGH (HIGH = muted). Pull-up holds HIGH during reset;\n2k2 pull-up against LED + 2k2 gives about 2.6 V at the status output in reset."
+		(exclude_from_sim no)
+		(at 53.594 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "bbc64d12-3a6a-500e-ac25-706e47b96e8d")
+	)
+	(text "OUTPUT_INTERFACE  -  I2S source termination, MUTE default, sample-rate indication (XMOS-compatible)"
+		(exclude_from_sim no)
+		(at 20.32 12.7 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "ee772919-2ff4-53e9-b299-ea9f347b49d9")
+	)
+	(wire
+		(pts
+			(xy 50.8 76.2) (xy 71.12 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ffa9358-78dd-55ec-88a8-c1cbf92c482f")
+	)
+	(wire
+		(pts
+			(xy 50.8 45.72) (xy 71.12 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10e9c522-b5d7-599c-9f8e-687d3703ef74")
+	)
+	(wire
+		(pts
+			(xy 78.74 45.72) (xy 152.4 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23c918fb-7822-5da0-9d22-20f609ef1a73")
+	)
+	(wire
+		(pts
+			(xy 50.8 22.86) (xy 58.42 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25d137a2-6f13-579f-abb1-d0080c246712")
+	)
+	(wire
+		(pts
+			(xy 78.74 55.88) (xy 152.4 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ada06b8-e5d6-5bb2-ac4a-d6192876c3ea")
+	)
+	(wire
+		(pts
+			(xy 50.8 35.56) (xy 71.12 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ebb7872-c4d2-5da9-83ea-65ec19e27412")
+	)
+	(wire
+		(pts
+			(xy 78.74 35.56) (xy 152.4 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48cf910c-60b1-55a3-b291-98110915f79e")
+	)
+	(wire
+		(pts
+			(xy 78.74 73.66) (xy 81.28 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cacc095-e395-5a8b-9e0a-776ec605e643")
+	)
+	(wire
+		(pts
+			(xy 71.12 76.2) (xy 71.12 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "845ce733-10a6-5677-9924-0a5d76dc4622")
+	)
+	(wire
+		(pts
+			(xy 50.8 55.88) (xy 71.12 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1d4b708-e654-596a-8103-6975fdf646dc")
+	)
+	(label "3V3_MCU"
+		(at 81.28 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "11d7afdd-d6c1-5ff0-b738-5eba809b044a")
+	)
+	(label "3V3_MCU"
+		(at 58.42 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a64e3915-7e3c-511b-8063-7bf383747218")
+	)
+	(hierarchical_label "I2S_DATA"
+		(shape output)
+		(at 152.4 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "03820a24-a014-501a-8cae-8ba046e34b49")
+	)
+	(hierarchical_label "I2S_LRCK"
+		(shape output)
+		(at 152.4 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "42cc6fdb-4e20-593e-8d0d-a63b69228b6c")
+	)
+	(hierarchical_label "I2S_BCLK"
+		(shape output)
+		(at 152.4 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "57fe6b9f-d499-5a0d-8487-3e58bbf3e172")
+	)
+	(hierarchical_label "DATA_MCU"
+		(shape input)
+		(at 50.8 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8498a303-45c0-5fe5-b9f0-67a31f3daba2")
+	)
+	(hierarchical_label "LRCK_MCU"
+		(shape input)
+		(at 50.8 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8fa4dd1f-15c1-5d7c-a89d-4ea5f0194699")
+	)
+	(hierarchical_label "3V3_MCU"
+		(shape input)
+		(at 50.8 22.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c39e2398-4601-5859-9c3a-784e6874821f")
+	)
+	(hierarchical_label "BCLK_MCU"
+		(shape input)
+		(at 50.8 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d4715c24-a9ef-5aac-9de1-127fc2257fc4")
+	)
+	(hierarchical_label "MUTE"
+		(shape passive)
+		(at 50.8 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "faca38f9-fd90-5cd1-a44c-597c7d9d9879")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 74.93 35.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1139f465-f01a-561f-8981-87f6b544a6c9")
+		(property "Reference" "R89"
+			(at 71.83 33.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R"
+			(at 78.03 33.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 74.93 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "I2S source termination - place at the MCU pin (as original board)"
+			(at 74.93 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RK73B1JTTD220J"
+			(at 74.93 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12c316d0-9490-5fbd-a482-183565bc552b")
+		)
+		(pin "2"
+			(uuid "d86a2a6e-c925-5d4c-b7bc-8435913bf7e6")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523/86d47d33-6721-53b2-91ba-e8d83d713e6f/c811d90e-4cea-5273-ad89-9ac02cbd1cd7"
+					(reference "R89")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 74.93 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b0c91e3-d063-5b96-a9eb-701fc7eb929f")
+		(property "Reference" "R92"
+			(at 71.83 71.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2k2"
+			(at 78.03 71.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 74.93 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MUTE pull-up: DAC muted while the MCU is in reset / booting (new in rev 2)"
+			(at 74.93 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603JR-072K2L"
+			(at 74.93 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "332424dc-5ed1-51cb-9209-6849c75383a2")
+		)
+		(pin "2"
+			(uuid "863b3c30-c76f-59da-a69c-e319e4e28941")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523/86d47d33-6721-53b2-91ba-e8d83d713e6f/c811d90e-4cea-5273-ad89-9ac02cbd1cd7"
+					(reference "R92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 74.93 45.72 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "326f4051-9628-5d2b-8e8e-2d5b6570c4dc")
+		(property "Reference" "R90"
+			(at 71.83 43.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R"
+			(at 78.03 43.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 74.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "I2S source termination - place at the MCU pin (as original board)"
+			(at 74.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RK73B1JTTD220J"
+			(at 74.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c15808f-e586-5c14-ad4c-b53bb60ad4be")
+		)
+		(pin "2"
+			(uuid "419584cb-4855-5b88-bd93-760e838634dc")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523/86d47d33-6721-53b2-91ba-e8d83d713e6f/c811d90e-4cea-5273-ad89-9ac02cbd1cd7"
+					(reference "R90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 74.93 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5f566a9c-a0d0-5d64-8e38-8e14bf574c00")
+		(property "Reference" "R91"
+			(at 71.83 53.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R"
+			(at 78.03 53.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 74.93 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "I2S source termination - place at the MCU pin (as original board)"
+			(at 74.93 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RK73B1JTTD220J"
+			(at 74.93 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5096f93-3f22-59df-971e-8efc79c81c8c")
+		)
+		(pin "2"
+			(uuid "95402e59-02ad-5171-97ae-21ba80010611")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523/86d47d33-6721-53b2-91ba-e8d83d713e6f/c811d90e-4cea-5273-ad89-9ac02cbd1cd7"
+					(reference "R91")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
