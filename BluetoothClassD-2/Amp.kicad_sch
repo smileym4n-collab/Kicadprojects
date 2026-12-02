@@ -5,7 +5,7 @@
 	(uuid "49896031-724f-4396-89af-ee310af9dcb8")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x02_Socket"
+		(symbol "Connector:Conn_01x04_Socket"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02_Socket"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x04_Socket"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
+			(property "Description" "Generic connector, single row, 01x04, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -100,7 +100,19 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_Socket_1_1"
+			(symbol "Conn_01x04_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(polyline
 					(pts
 						(xy -1.27 0) (xy -0.508 0)
@@ -117,6 +129,30 @@
 					(pts
 						(xy -1.27 -2.54) (xy -0.508 -2.54)
 					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -149,8 +185,20 @@
 						(type none)
 					)
 				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -168,7 +216,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -178,6 +226,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1734,12 +1818,6 @@
 		(uuid "754f3590-0e94-41dc-8dd7-be0d014c888f")
 	)
 	(junction
-		(at 36.83 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76e3531a-578f-40e6-8e0a-e22ed5274c7c")
-	)
-	(junction
 		(at 109.22 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1794,12 +1872,6 @@
 		(uuid "bcbe7e34-13c0-4702-bd52-cf31e30c0e06")
 	)
 	(junction
-		(at 44.45 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf4e5bb3-0ad8-463e-8882-5ec71166a98d")
-	)
-	(junction
 		(at 185.42 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1812,16 +1884,16 @@
 		(uuid "d0f7c6fb-8b3c-4c93-9b1c-86a71a7d4b14")
 	)
 	(junction
-		(at 243.84 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d4c3fcbc-1875-4561-bea9-da06f7697055")
-	)
-	(junction
 		(at 173.99 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e70f43df-cf81-45ef-82db-b720048eb44f")
+	)
+	(junction
+		(at 243.84 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e97f9935-61d0-4d4b-a76f-99117189a454")
 	)
 	(junction
 		(at 199.39 104.14)
@@ -1846,16 +1918,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb7e25c2-32b3-48ad-a81a-755fbb8d4a1d")
-	)
-	(wire
-		(pts
-			(xy 58.42 78.74) (xy 59.69 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05b27524-5e0e-4715-8cad-f9c2daf14428")
 	)
 	(wire
 		(pts
@@ -1926,16 +1988,6 @@
 			(type default)
 		)
 		(uuid "192089fa-1240-4a26-a29c-f81bc5192fe8")
-	)
-	(wire
-		(pts
-			(xy 262.89 71.12) (xy 276.86 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a9ee096-4fb8-499b-95bd-da86b43c592a")
 	)
 	(wire
 		(pts
@@ -2029,6 +2081,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 87.63) (xy 243.84 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29d4bb80-694e-473f-a0cd-d55c9f3a3384")
+	)
+	(wire
+		(pts
 			(xy 48.26 34.29) (xy 60.96 34.29)
 		)
 		(stroke
@@ -2119,13 +2181,13 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 73.66) (xy 276.86 73.66)
+			(xy 273.05 92.71) (xy 265.43 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "416db8b0-8520-47d7-87bc-59846e607f7e")
+		(uuid "3d9f242a-7028-4803-9f55-49de322dc19a")
 	)
 	(wire
 		(pts
@@ -2186,16 +2248,6 @@
 			(type default)
 		)
 		(uuid "4c55b697-9809-467e-bce2-f77988d7aa02")
-	)
-	(wire
-		(pts
-			(xy 69.85 76.2) (xy 36.83 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e3e24d7-cb4f-4eaa-9506-6931e86c9b55")
 	)
 	(wire
 		(pts
@@ -2279,16 +2331,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 96.52) (xy 36.83 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "643c6a9c-f785-4c88-8234-21d3fdac25f2")
-	)
-	(wire
-		(pts
 			(xy 166.37 78.74) (xy 172.72 78.74)
 		)
 		(stroke
@@ -2296,6 +2338,16 @@
 			(type default)
 		)
 		(uuid "64875f63-91ca-4719-9bf0-44557a8870f6")
+	)
+	(wire
+		(pts
+			(xy 265.43 92.71) (xy 265.43 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64ae4285-5fdb-4e0d-b5fb-65a68c805734")
 	)
 	(wire
 		(pts
@@ -2359,16 +2411,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 68.58) (xy 44.45 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dda6d8b-7c47-4005-a6cf-1c491c37e8d5")
-	)
-	(wire
-		(pts
 			(xy 166.37 73.66) (xy 185.42 73.66)
 		)
 		(stroke
@@ -2379,13 +2421,13 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 96.52) (xy 50.8 102.87)
+			(xy 262.89 99.06) (xy 262.89 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "77c1ffdb-271b-4136-8580-178ecb12f8f6")
+		(uuid "789d9f47-efdf-43a7-96fd-1f00b801997b")
 	)
 	(wire
 		(pts
@@ -2399,7 +2441,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 68.58) (xy 44.45 68.58)
+			(xy 26.67 68.58) (xy 69.85 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2426,16 +2468,6 @@
 			(type default)
 		)
 		(uuid "7d620cf6-fe3c-4390-81d2-1f91d1ff1157")
-	)
-	(wire
-		(pts
-			(xy 58.42 96.52) (xy 58.42 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f5afea3-7758-4a92-a293-502493b2f4f7")
 	)
 	(wire
 		(pts
@@ -2469,6 +2501,16 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 78.74) (xy 59.69 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "810337cd-ed13-4dad-ab4a-e3f27a9249db")
+	)
+	(wire
+		(pts
 			(xy 106.68 55.88) (xy 120.65 55.88)
 		)
 		(stroke
@@ -2476,6 +2518,16 @@
 			(type default)
 		)
 		(uuid "8323bb7a-d005-42d9-9866-c294eedb5e09")
+	)
+	(wire
+		(pts
+			(xy 273.05 87.63) (xy 243.84 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8369d371-1cfe-4745-a2a2-0ae88288ef2c")
 	)
 	(wire
 		(pts
@@ -2589,36 +2641,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 76.2) (xy 36.83 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97f41d57-ff9b-40de-9ff1-c05fa02f27ff")
-	)
-	(wire
-		(pts
-			(xy 262.89 50.8) (xy 262.89 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a257277-2301-43b0-a0c6-4d3647060efe")
-	)
-	(wire
-		(pts
-			(xy 58.42 88.9) (xy 58.42 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ce70cec-fcd0-42b5-ae04-cef3b1d4349f")
-	)
-	(wire
-		(pts
 			(xy 173.99 121.92) (xy 173.99 148.59)
 		)
 		(stroke
@@ -2649,16 +2671,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 71.12) (xy 59.69 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2a6f828-863a-4807-a49b-67078ad67b08")
-	)
-	(wire
-		(pts
 			(xy 29.21 151.13) (xy 17.78 151.13)
 		)
 		(stroke
@@ -2666,16 +2678,6 @@
 			(type default)
 		)
 		(uuid "a40f18c9-5b17-4147-a722-d4f5da8040a4")
-	)
-	(wire
-		(pts
-			(xy 262.89 106.68) (xy 269.24 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a432c9ac-cb62-416e-bb54-a01bd1273b05")
 	)
 	(wire
 		(pts
@@ -2709,7 +2711,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 124.46) (xy 262.89 124.46)
+			(xy 245.11 124.46) (xy 265.43 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2726,16 +2728,6 @@
 			(type default)
 		)
 		(uuid "a880d71c-2293-4121-941e-2a9ad93ba8a7")
-	)
-	(wire
-		(pts
-			(xy 44.45 96.52) (xy 44.45 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aaf7462f-5bd7-45ff-9a5c-3c580efa715c")
 	)
 	(wire
 		(pts
@@ -2849,16 +2841,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 68.58) (xy 69.85 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd4f712b-b163-4c19-8e94-118f57cf72ce")
-	)
-	(wire
-		(pts
 			(xy 199.39 96.52) (xy 199.39 104.14)
 		)
 		(stroke
@@ -2879,16 +2861,6 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 124.46) (xy 262.89 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c11274d8-7485-4208-b2ea-a10916575eed")
-	)
-	(wire
-		(pts
 			(xy 180.34 78.74) (xy 185.42 78.74)
 		)
 		(stroke
@@ -2896,16 +2868,6 @@
 			(type default)
 		)
 		(uuid "c2018083-edf8-4055-834b-6ddf2db9754f")
-	)
-	(wire
-		(pts
-			(xy 262.89 99.06) (xy 262.89 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2275849-c430-4aec-a71f-2c2bdff2e8b6")
 	)
 	(wire
 		(pts
@@ -2936,16 +2898,6 @@
 			(type default)
 		)
 		(uuid "ccd2423e-b45d-4c47-b692-ef0e98336bc5")
-	)
-	(wire
-		(pts
-			(xy 262.89 109.22) (xy 269.24 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd1c71d7-efb1-489c-ae7f-b316d2272c4e")
 	)
 	(wire
 		(pts
@@ -3099,6 +3051,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 50.8) (xy 262.89 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e57528f8-87c2-446f-8856-770df96f8ef4")
+	)
+	(wire
+		(pts
 			(xy 40.64 161.29) (xy 40.64 165.1)
 		)
 		(stroke
@@ -3106,6 +3068,16 @@
 			(type default)
 		)
 		(uuid "e60a18d4-acf6-406f-b81f-f0d93639f231")
+	)
+	(wire
+		(pts
+			(xy 26.67 71.12) (xy 59.69 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9571b9b-7712-4053-b6c8-bcb6403e97e4")
 	)
 	(wire
 		(pts
@@ -3119,6 +3091,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 90.17) (xy 273.05 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecf91cdf-c7ef-41ad-b762-4da318911335")
+	)
+	(wire
+		(pts
 			(xy 67.31 161.29) (xy 67.31 165.1)
 		)
 		(stroke
@@ -3126,6 +3108,16 @@
 			(type default)
 		)
 		(uuid "f2449f8b-46ac-4dd8-a2a2-93526bdc3268")
+	)
+	(wire
+		(pts
+			(xy 273.05 85.09) (xy 262.89 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f35c5daf-f61d-43d3-8f9a-e0b29d817fea")
 	)
 	(wire
 		(pts
@@ -3169,16 +3161,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 88.9) (xy 50.8 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd79d7ba-9dec-4a0a-b2e4-d9e9a7f46437")
-	)
-	(wire
-		(pts
 			(xy 92.71 88.9) (xy 120.65 88.9)
 		)
 		(stroke
@@ -3189,7 +3171,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 76.2) (xy 36.83 76.2)
+			(xy 26.67 76.2) (xy 69.85 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3247,19 +3229,8 @@
 		)
 		(uuid "f5d4addb-8d8e-4108-9a46-507f82113b44")
 	)
-	(hierarchical_label "R-OUT-DAC"
-		(shape output)
-		(at 26.67 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "11195429-8e57-45e3-8c03-3f2c3f2be44a")
-	)
-	(hierarchical_label "L-OUT-DAC"
-		(shape output)
+	(hierarchical_label "TWEETER_P"
+		(shape input)
 		(at 26.67 76.2 180)
 		(effects
 			(font
@@ -3267,7 +3238,7 @@
 			)
 			(justify right)
 		)
-		(uuid "4d4d28f4-2243-4ec0-82e1-47d8b8f0d9ad")
+		(uuid "034be027-ad60-4ffc-bf11-26c1d55e3769")
 	)
 	(hierarchical_label "AMP-POWER"
 		(shape input)
@@ -3280,6 +3251,17 @@
 		)
 		(uuid "55f9f8e0-d2e8-45ea-9689-145779c9a84a")
 	)
+	(hierarchical_label "WOOFER_N"
+		(shape input)
+		(at 26.67 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "630a7c11-e2b0-46c4-b7c3-5505f9128c1f")
+	)
 	(hierarchical_label "FAULTZ"
 		(shape input)
 		(at 201.93 104.14 0)
@@ -3290,6 +3272,17 @@
 			(justify left)
 		)
 		(uuid "7a53c2b4-1941-4cd8-8470-5fefebf1773d")
+	)
+	(hierarchical_label "WOOFER_P"
+		(shape input)
+		(at 26.67 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "86857e03-32bc-48b5-a93f-95f905dd3576")
 	)
 	(hierarchical_label "SDZ"
 		(shape input)
@@ -3313,6 +3306,17 @@
 		)
 		(uuid "93beec6f-9cc2-416e-b959-45075bf0225c")
 	)
+	(hierarchical_label "TWEETER_N"
+		(shape input)
+		(at 26.67 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d440cf9c-16e3-42e2-a43c-2db737a74752")
+	)
 	(hierarchical_label "AMP-POWER"
 		(shape input)
 		(at 17.78 147.32 90)
@@ -3325,84 +3329,6 @@
 		(uuid "d85639d6-7d7e-4e9b-89b7-d84d393425d7")
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 44.45 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "072fee55-e53b-4f1b-8315-90b683b83830")
-		(property "Reference" "#PWR059"
-			(at 44.45 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 44.45 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 44.45 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 44.45 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9929dd11-fa51-46a8-a607-72e5be4a1bc5")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 63.5 71.12 90)
 		(unit 1)
@@ -3413,7 +3339,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "122a64af-1f30-4cbb-83b0-b675b94051e4")
-		(property "Reference" "C11"
+		(property "Reference" "C21"
 			(at 60.706 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3475,7 +3401,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C11")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -3493,7 +3419,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b9f94ad-3472-4f72-b8cd-3ad52e718241")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR025"
 			(at 29.21 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -3553,7 +3479,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR032")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -3571,7 +3497,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ba736ad-e1f2-4b91-afcb-1634f0bfadc0")
-		(property "Reference" "C27"
+		(property "Reference" "C32"
 			(at 247.65 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3635,89 +3561,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 274.32 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1c151297-2a4a-4213-9d7e-58cd67cd62d2")
-		(property "Reference" "J3"
-			(at 275.59 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HI/L OUT"
-			(at 275.59 109.2199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 274.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 274.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 274.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d56528db-95a5-4ddc-a2d8-d6b3904b3e54")
-		)
-		(pin "1"
-			(uuid "356f346c-e0ef-4e96-9208-f7f38563f3e7")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "J3")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -3735,7 +3579,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d4d8998-4779-4799-a01d-4777b91d3e58")
-		(property "Reference" "U7"
+		(property "Reference" "U3"
 			(at 143.51 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3892,7 +3736,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "U7")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -3909,7 +3753,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29761aba-aad2-442f-a1b2-ca6f06e74ee4")
-		(property "Reference" "FB6"
+		(property "Reference" "FB2"
 			(at 231.14 68.834 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3994,7 +3838,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "FB6")
+					(reference "FB2")
 					(unit 1)
 				)
 			)
@@ -4012,7 +3856,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33d764f4-0b4d-45b0-a577-7fd2f4c46bca")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR034"
 			(at 102.87 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -4072,108 +3916,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 44.45 92.71 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3553b300-6ba1-45ff-9a2b-5f6bae8c2499")
-		(property "Reference" "R45"
-			(at 43.18 97.536 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 44.45 92.71 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 46.228 92.71 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, thin film 0.5%, input attenuator bottom"
-			(at 44.45 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Susumu"
-			(at 44.45 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RR1220P-103-D"
-			(at 44.45 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b2210db-1056-4673-84ee-f56e6c483dfe")
-		)
-		(pin "2"
-			(uuid "070ab4c3-a18a-43e9-b0f4-b1590f9e0585")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "R45")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -4191,7 +3934,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47feffbe-270d-4be8-86d1-6c5af22c22a4")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR037"
 			(at 259.08 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4251,7 +3994,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR028")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -4268,7 +4011,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "484a8768-a277-4804-935b-c16c11e2d149")
-		(property "Reference" "R26"
+		(property "Reference" "R23"
 			(at 91.44 101.092 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4330,7 +4073,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "R26")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -4426,7 +4169,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5410b94e-65db-4dc6-b2ad-ad67b3ba0da0")
-		(property "Reference" "C35"
+		(property "Reference" "C23"
 			(at 71.12 155.3209 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4437,7 +4180,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "220uF"
 			(at 71.12 157.8609 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4490,7 +4233,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C35")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -4508,7 +4251,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "57f7afe0-ed2a-4f5d-8180-84eaca41af15")
-		(property "Reference" "C32"
+		(property "Reference" "C18"
 			(at 33.02 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4572,7 +4315,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C32")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -4589,7 +4332,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59b999c4-c6c8-4c96-b960-16f770a56ad8")
-		(property "Reference" "R22"
+		(property "Reference" "R24"
 			(at 107.188 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4651,7 +4394,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "R22")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -4669,7 +4412,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66f0ee23-0081-4d5b-9ab5-9934923bc7ec")
-		(property "Reference" "C28"
+		(property "Reference" "C33"
 			(at 247.65 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4733,7 +4476,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C28")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -4751,7 +4494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6728f067-9366-4ce0-a78c-26823ce4f4f5")
-		(property "Reference" "C29"
+		(property "Reference" "C34"
 			(at 248.92 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4815,7 +4558,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C29")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -4833,7 +4576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68e237f8-de03-4015-a2eb-88332cc58718")
-		(property "Reference" "C33"
+		(property "Reference" "C19"
 			(at 44.45 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4897,86 +4640,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 58.42 92.71 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "72dc1d38-6a18-4967-b22a-f2fe9d43869b")
-		(property "Reference" "R30"
-			(at 57.15 97.536 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 58.42 92.71 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 60.198 92.71 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 58.42 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6c264449-f683-42b2-922c-7c3d860d45ff")
-		)
-		(pin "2"
-			(uuid "bade0c49-798f-4b63-8153-3d2473c7ff39")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "R30")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -4994,7 +4658,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76db585f-b523-4860-a9f1-61cd27a64977")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR027"
 			(at 40.64 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5054,7 +4718,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR031")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -5071,7 +4735,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8153df8b-5003-4513-b757-7147dd85db88")
-		(property "Reference" "C10"
+		(property "Reference" "C24"
 			(at 76.708 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5133,7 +4797,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C10")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -5151,7 +4815,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82685aa9-11c3-4a76-ae52-9a0d2cfa5605")
-		(property "Reference" "C34"
+		(property "Reference" "C20"
 			(at 57.15 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5215,7 +4879,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C34")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -5233,7 +4897,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83270ebb-ecdd-4fa4-bb0d-14b6771acfbb")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR024"
 			(at 17.78 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5293,7 +4957,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR035")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -5310,7 +4974,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85534231-4834-48f7-94f9-e5c08dbe4712")
-		(property "Reference" "C8"
+		(property "Reference" "C25"
 			(at 71.374 75.184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5372,7 +5036,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C8")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -5390,7 +5054,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88ea73cf-6f87-496f-9d92-c280ac4530c4")
-		(property "Reference" "C39"
+		(property "Reference" "C27"
 			(at 86.36 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5454,7 +5118,95 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C39")
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 278.13 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d2164b0-0029-4853-8250-85175a669ba7")
+		(property "Reference" "J5"
+			(at 279.4 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SPK OUT"
+			(at 279.4 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 278.13 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 278.13 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "fcbf379b-9852-479a-85a1-ac3891561383")
+		)
+		(pin "3"
+			(uuid "c7eae15d-9c5b-4ef8-a748-0e7a70909b16")
+		)
+		(pin "2"
+			(uuid "81dac4c1-912e-4758-b517-006151e928b4")
+		)
+		(pin "1"
+			(uuid "6d1ff2d9-4129-4224-9ddf-8ae6a2dd998d")
+		)
+		(instances
+			(project "BluetoothClassD-2"
+				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -5471,7 +5223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90ed31fc-3e01-46e9-b669-634f4d411d5d")
-		(property "Reference" "FB7"
+		(property "Reference" "FB3"
 			(at 231.14 94.234 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5556,85 +5308,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "FB7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 36.83 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "98af8873-3cd5-4304-ba28-75777609d0ed")
-		(property "Reference" "#PWR058"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 36.83 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 36.83 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 36.83 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "229dd1bd-76ba-42f8-91e5-87f58494b994")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR058")
+					(reference "FB3")
 					(unit 1)
 				)
 			)
@@ -5651,7 +5325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99585868-6623-4a33-bdf6-a10f9bff8c11")
-		(property "Reference" "C26"
+		(property "Reference" "C28"
 			(at 173.482 52.324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5713,85 +5387,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 50.8 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9fa35fab-ffbe-4fae-933e-5b9935cef5c9")
-		(property "Reference" "#PWR015"
-			(at 50.8 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9d3bc33e-6b89-4828-93e8-fe3f986d37aa")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR015")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -5808,7 +5404,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a44eb2e5-0ebb-4391-a503-ba2d008eeb53")
-		(property "Reference" "C23"
+		(property "Reference" "C30"
 			(at 173.482 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5870,7 +5466,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C23")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -5888,7 +5484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b87a0ac6-c95d-41a1-a885-38e6e6d40e7c")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR032"
 			(at 67.31 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5948,7 +5544,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR036")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -5966,7 +5562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb2ad5ff-18df-481b-b2e4-a176e716c47f")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR036"
 			(at 259.08 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -6026,7 +5622,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR029")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -6044,7 +5640,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bef64b0b-ddbb-42e7-ba95-f5623d6d83bd")
-		(property "Reference" "C36"
+		(property "Reference" "C26"
 			(at 85.09 155.3209 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6055,7 +5651,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "220uF"
 			(at 85.09 157.8609 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6108,7 +5704,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C36")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -6125,7 +5721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce7b389e-91b0-46df-a3f6-85fbab75e7ef")
-		(property "Reference" "FB8"
+		(property "Reference" "FB4"
 			(at 231.14 119.634 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6210,7 +5806,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "FB8")
+					(reference "FB4")
 					(unit 1)
 				)
 			)
@@ -6227,7 +5823,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1cfdb30-8a1f-4932-aac0-a3ccc0769939")
-		(property "Reference" "C25"
+		(property "Reference" "C29"
 			(at 173.482 65.024 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6289,187 +5885,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 50.8 92.71 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d41d05f4-0cdb-468d-9379-e13d9d163d2a")
-		(property "Reference" "R29"
-			(at 49.53 97.536 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 50.8 92.71 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 52.578 92.71 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 50.8 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6d81f86e-8c7f-4ab8-bab2-732e5b757572")
-		)
-		(pin "2"
-			(uuid "b1e74a26-a7fe-4440-a797-c4c40e711a7d")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "R29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 36.83 92.71 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d50af04c-ed9d-4bc5-9c0d-b2b3123feec9")
-		(property "Reference" "R44"
-			(at 35.56 97.536 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 36.83 92.71 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 38.608 92.71 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, thin film 0.5%, input attenuator bottom"
-			(at 36.83 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Susumu"
-			(at 36.83 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RR1220P-103-D"
-			(at 36.83 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "52cbb228-65a0-47c3-9f16-af34e7cd41a0")
-		)
-		(pin "2"
-			(uuid "485bc9ff-57a4-4d5d-85a4-9f49acfd0e5e")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "R44")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -6486,7 +5902,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da83914c-cf57-4fa0-a625-d31cdca3257e")
-		(property "Reference" "C5"
+		(property "Reference" "C22"
 			(at 60.96 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6548,7 +5964,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C5")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -6565,7 +5981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da946a9e-0de7-42ce-9f9d-8c219b549f4b")
-		(property "Reference" "FB5"
+		(property "Reference" "FB1"
 			(at 231.14 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6650,7 +6066,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "FB5")
+					(reference "FB1")
 					(unit 1)
 				)
 			)
@@ -6668,7 +6084,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd15a5fe-1a75-4021-9400-981a302c8658")
-		(property "Reference" "C30"
+		(property "Reference" "C35"
 			(at 248.92 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6732,7 +6148,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C30")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -6749,7 +6165,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dffcea19-4e1a-48b2-b2f2-373be471c68a")
-		(property "Reference" "C24"
+		(property "Reference" "C31"
 			(at 173.482 90.424 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6811,7 +6227,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C24")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -6829,7 +6245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6e93793-d02a-4e2b-b193-18f8293925a2")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR033"
 			(at 81.28 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6889,7 +6305,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR037")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -6907,7 +6323,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9b0325e-b952-41a6-9785-0cc88393a232")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR035"
 			(at 173.99 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -6967,7 +6383,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR016")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -6985,7 +6401,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ebf7f725-fa89-4401-87ab-1858ff0b2e8d")
-		(property "Reference" "C31"
+		(property "Reference" "C17"
 			(at 21.59 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7049,7 +6465,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "C31")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -7066,7 +6482,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4ae7da2-651f-4fbe-8efd-96fac7ee7ca7")
-		(property "Reference" "R23"
+		(property "Reference" "R25"
 			(at 201.168 92.456 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7130,167 +6546,7 @@
 		(instances
 			(project "BluetoothClassD-2"
 				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "R23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 58.42 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fedce1aa-fc04-469f-89ae-aed58b9a6f2b")
-		(property "Reference" "#PWR021"
-			(at 58.42 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 58.42 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "57fe292d-620d-48f7-8c8a-98b89d6c542c")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 281.94 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ffc79591-3a79-44e7-9c25-10b8bc0ec655")
-		(property "Reference" "J2"
-			(at 283.21 71.1199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LOW/R OUT"
-			(at 283.21 73.6599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 281.94 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 281.94 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 281.94 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6db63858-bc6f-409f-a339-7696aa212809")
-		)
-		(pin "1"
-			(uuid "29baf8a9-754f-4301-9411-393f6be8ece0")
-		)
-		(instances
-			(project "BluetoothClassD-2"
-				(path "/bcb626db-c25e-435d-8cfd-e1479e305623/fcc78613-031c-44a1-b9a8-8b548e5b5a17"
-					(reference "J2")
+					(reference "R25")
 					(unit 1)
 				)
 			)

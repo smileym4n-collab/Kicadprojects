@@ -4285,12 +4285,6 @@
 		(uuid "2ac2b448-978b-4666-adc8-ef0cd14d9cca")
 	)
 	(junction
-		(at 342.9 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2e508ea6-8c05-4048-a612-f9d10e633852")
-	)
-	(junction
 		(at 210.82 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6226,16 +6220,6 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 34.29) (xy 342.9 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcd11198-53df-49e3-a3ba-ef0db91f2d84")
-	)
-	(wire
-		(pts
 			(xy 231.14 184.15) (xy 236.22 184.15)
 		)
 		(stroke
@@ -6924,16 +6908,6 @@
 		)
 		(uuid "fe742f24-e057-47a4-9d66-84b4857fa5a8")
 	)
-	(wire
-		(pts
-			(xy 342.9 44.45) (xy 342.9 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fed4e57f-7c3a-489c-b19c-711a28588605")
-	)
 	(label "1195_R_N"
 		(at 198.12 105.41 0)
 		(effects
@@ -7449,7 +7423,7 @@
 		)
 		(uuid "534608db-8e3f-4f3e-9047-b43aec055546")
 	)
-	(hierarchical_label "PVDD_24V"
+	(hierarchical_label "PVDD_SENSE"
 		(shape input)
 		(at 389.89 54.61 0)
 		(effects
@@ -7481,17 +7455,6 @@
 			(justify left)
 		)
 		(uuid "6ae0c0b5-206a-447c-b1cd-e30c8648653c")
-	)
-	(hierarchical_label "PVDD_24V"
-		(shape input)
-		(at 342.9 34.29 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6bcd4b92-2423-4bc5-b564-ebe2153a2537")
 	)
 	(hierarchical_label "+5V_MCU"
 		(shape input)
@@ -11300,87 +11263,6 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523"
 					(reference "#PWR0209")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 342.9 40.64 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7b812dab-47ce-48a7-8d0a-f451a8f7be34")
-		(property "Reference" "R76"
-			(at 338.836 37.084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100K"
-			(at 342.9 43.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 344.678 40.64 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 342.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 342.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7ee422b3-2ba3-48c5-af69-e969e5f0ea87")
-		)
-		(pin "2"
-			(uuid "7c3e2c77-ec37-47ed-80f7-56b6550f6018")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523"
-					(reference "R76")
 					(unit 1)
 				)
 			)

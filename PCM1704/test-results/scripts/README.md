@@ -38,6 +38,21 @@ The results go into `results.json`, `summary.md` and two spectrum PNGs. To repea
 - **THD+N (about −74 dB) is the UCA222's noise floor**, not the DAC's.
 - **THD at 0 dBFS** includes the UCA222's own −94.8 dB.
 
+## 192 kHz out-of-spec check (board for sale only; not yet scripted)
+
+The DF1704 is specified for 32–96 kHz only. The XU208 will still send 176.4/192 kHz if the player asks: Volumio's Tidal Connect did so on the keeper board, and music sounded normal. At 192 kHz the 24.576 MHz MCLK is only 128 f<sub>S</sub>, which is not a supported ratio, and the datasheet does not say what happens. The likely explanation is that the DF1704 locks as 96 kHz / 256 f<sub>S</sub> and keeps every other sample. That would preserve 0–48 kHz but fold anything at *f* = 48–96 kHz down to 96 − *f*. This is unverified. Test it on the board for sale (the keeper board is left as is):
+
+1. **MCLK ratio:** scope J5 pin 1 (SCK) at 96 kHz and at 192 kHz and record the frequency, to confirm 24.576 MHz both times (128 f<sub>S</sub> at 192 kHz).
+2. **In-band behaviour:** a 997 Hz tone at 192 kHz / 24-bit. Check that the pitch is exact, then compare the level, THD and spectrum with the 96 kHz run. Leave it running for 5 minutes and look for re-sync glitches: skirts or bursts in the spectrum, dropouts on the scope.
+3. **Folding test:** 192 kHz files with a single tone at −20 dBFS at 77, 85 and 90 kHz. If the DF1704 is dropping samples, they appear at 19, 11 and 6 kHz on the UCA222. If nothing appears, the decimation theory is wrong. Also scope J1 for anything near the original frequency.
+4. **176.4 kHz:** repeat steps 2 and 3 (the MCLK is then 22.5792 MHz, again 128 f<sub>S</sub>).
+
+Open questions for when this is scripted:
+- Playing at 192 kHz while the UCA222 captures at 48 kHz may need a separate `afplay` (XU208 as the default device) rather than REW's generator.
+- `gen_signals.py` needs 192 and 176.4 kHz outputs.
+
+Whatever the result, the listing says 44.1–96 kHz and tells buyers to cap the source at 96 kHz.
+
 ## Scope scripts
 
 They need pyusb and Homebrew libusb. Homebrew Python is externally managed, so use a venv:

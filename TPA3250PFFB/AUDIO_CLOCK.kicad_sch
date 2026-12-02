@@ -105,8 +105,7 @@
 			(symbol "C_0_1"
 				(polyline
 					(pts
-						(xy -2.032 0.762)
-						(xy 2.032 0.762)
+						(xy -2.032 0.762) (xy 2.032 0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -118,8 +117,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762)
-						(xy 2.032 -0.762)
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -650,6 +648,217 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "TPA3250PFFB:74LVC1G157"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "74LVC1G157GW"
+				(at 1.27 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74LVC1G157.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Nexperia 74LVC1G157 single 2-input multiplexer, S low = I0, S high = I1, 1.65-5.5 V, SOT363 (SC-88). Pin numbers per Nexperia datasheet Rev. 7 Table 3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "74LVC1G157GW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mux multiplexer selector 157"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74LVC1G157_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74LVC1G157_1_1"
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "I1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "I0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "Y"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 2.54 -10.16 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -732,12 +941,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -760,201 +964,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "TPA3250PFFB:74LVC1G157"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -7.62 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "74LVC1G157GW"
-				(at 1.27 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74LVC1G157.pdf"
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Nexperia 74LVC1G157 single 2-input multiplexer, S low = I0, S high = I1, 1.65-5.5 V, SOT363 (SC-88). Pin numbers per Nexperia datasheet Rev. 7 Table 3"
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "74LVC1G157GW"
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "mux multiplexer selector 157"
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "74LVC1G157_0_1"
-				(rectangle
-					(start -7.62 7.62)
-					(end 7.62 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "74LVC1G157_1_1"
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "I0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "I1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "Y"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 2.54 -10.16 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -988,6 +997,17 @@
 			(justify left top)
 		)
 		(uuid "34825728-f4f2-52df-bfaa-a61ed8dad910")
+	)
+	(text "74LVC1G157 is not glitch-free. Firmware changes CLK_SEL only while I2S is stopped\n(TAD5242 already needs clocks stopped >= 100 ms on a rate change).\nC183 100n = U19 VCC decoupling: place at pin 5 on the PCB."
+		(exclude_from_sim no)
+		(at 215.9 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae6908fc-67ce-4909-a5cf-0d51d1277211")
 	)
 	(text "3V3_CLK feeds ONLY U19 (74LVC1G157) and the two oscillators.\nLoad is below the earlier Si53307 figure (82 mA typ.), so the LDO thermal check remains conservative."
 		(exclude_from_sim no)
@@ -1025,10 +1045,22 @@
 		(uuid "9e16b27e-604b-5b0a-b70a-14fddcf3b399")
 	)
 	(junction
+		(at 274.32 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a420426f-7e17-49ce-bb77-a981f5c6015d")
+	)
+	(junction
 		(at 87.63 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a4e9acfb-e88a-5d3a-8fdb-7bb4670a4fdb")
+	)
+	(junction
+		(at 223.52 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ada8d873-5e51-4d6b-bcd2-12fa89b6b62d")
 	)
 	(junction
 		(at 73.66 119.38)
@@ -1044,8 +1076,17 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 67.31)
-			(xy 100.33 69.85)
+			(xy 205.74 162.56) (xy 241.3 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "042e8998-285d-48b4-ac30-7f4067676009")
+	)
+	(wire
+		(pts
+			(xy 100.33 67.31) (xy 100.33 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1055,8 +1096,27 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 198.12)
-			(xy 73.66 198.12)
+			(xy 254 175.26) (xy 274.32 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06596c81-d5a2-4850-9338-ffe105f9722c")
+	)
+	(wire
+		(pts
+			(xy 274.32 175.26) (xy 274.32 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "073e1ac6-9d2f-4b71-82cf-d84dc5789c96")
+	)
+	(wire
+		(pts
+			(xy 63.5 198.12) (xy 73.66 198.12)
 		)
 		(stroke
 			(width 0)
@@ -1066,8 +1126,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 59.69)
-			(xy 87.63 59.69)
+			(xy 92.71 59.69) (xy 87.63 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1077,8 +1136,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 198.12)
-			(xy 91.44 198.12)
+			(xy 83.82 198.12) (xy 91.44 198.12)
 		)
 		(stroke
 			(width 0)
@@ -1088,8 +1146,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 57.15)
-			(xy 120.65 57.15)
+			(xy 107.95 57.15) (xy 120.65 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1099,8 +1156,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 200.66)
-			(xy 205.74 200.66)
+			(xy 127 200.66) (xy 205.74 200.66)
 		)
 		(stroke
 			(width 0)
@@ -1110,8 +1166,17 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 59.69)
-			(xy 87.63 57.15)
+			(xy 223.52 116.84) (xy 251.46 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23e37905-a554-48c0-ab86-3d54f925b3a6")
+	)
+	(wire
+		(pts
+			(xy 87.63 59.69) (xy 87.63 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1121,8 +1186,17 @@
 	)
 	(wire
 		(pts
-			(xy 127 121.92)
-			(xy 205.74 121.92)
+			(xy 261.62 157.48) (xy 266.7 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2807ed03-01f6-421a-ad2b-f4e59745ae8c")
+	)
+	(wire
+		(pts
+			(xy 127 121.92) (xy 205.74 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1132,8 +1206,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 119.38)
-			(xy 73.66 119.38)
+			(xy 63.5 119.38) (xy 73.66 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1143,8 +1216,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 57.15)
-			(xy 87.63 57.15)
+			(xy 74.93 57.15) (xy 87.63 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1154,8 +1226,17 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 57.15)
-			(xy 146.05 57.15)
+			(xy 200.66 116.84) (xy 223.52 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e21c7f0-40bb-4148-bbcb-bdd6d6a86d6d")
+	)
+	(wire
+		(pts
+			(xy 120.65 57.15) (xy 146.05 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1165,8 +1246,17 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 198.12)
-			(xy 83.82 198.12)
+			(xy 251.46 116.84) (xy 251.46 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a58d6b6-bdea-42c9-a329-f0b48ead0541")
+	)
+	(wire
+		(pts
+			(xy 73.66 198.12) (xy 83.82 198.12)
 		)
 		(stroke
 			(width 0)
@@ -1176,8 +1266,17 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 160.02)
-			(xy 274.32 162.56)
+			(xy 266.7 157.48) (xy 266.7 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a917435-f621-4a3d-833a-f25208174b5c")
+	)
+	(wire
+		(pts
+			(xy 274.32 160.02) (xy 274.32 162.56)
 		)
 		(stroke
 			(width 0)
@@ -1187,8 +1286,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 127)
-			(xy 91.44 127)
+			(xy 83.82 127) (xy 91.44 127)
 		)
 		(stroke
 			(width 0)
@@ -1198,8 +1296,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 200.66)
-			(xy 119.38 200.66)
+			(xy 205.74 157.48) (xy 241.3 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61e5f574-8faa-41f6-a3e5-941c1a0299f4")
+	)
+	(wire
+		(pts
+			(xy 111.76 200.66) (xy 119.38 200.66)
 		)
 		(stroke
 			(width 0)
@@ -1209,8 +1316,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 132.08)
-			(xy 101.6 134.62)
+			(xy 101.6 132.08) (xy 101.6 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1220,8 +1326,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 119.38)
-			(xy 83.82 119.38)
+			(xy 73.66 119.38) (xy 83.82 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1231,8 +1336,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 205.74)
-			(xy 91.44 205.74)
+			(xy 83.82 205.74) (xy 91.44 205.74)
 		)
 		(stroke
 			(width 0)
@@ -1242,8 +1346,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 121.92)
-			(xy 119.38 121.92)
+			(xy 111.76 121.92) (xy 119.38 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1253,8 +1356,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 160.02)
-			(xy 302.26 160.02)
+			(xy 274.32 160.02) (xy 302.26 160.02)
 		)
 		(stroke
 			(width 0)
@@ -1264,8 +1366,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 139.7)
-			(xy 302.26 139.7)
+			(xy 279.4 139.7) (xy 302.26 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1275,8 +1376,17 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 139.7)
-			(xy 271.78 139.7)
+			(xy 205.74 200.66) (xy 205.74 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a93a3c09-51ba-449a-8e87-8dfbf7e23e44")
+	)
+	(wire
+		(pts
+			(xy 266.7 139.7) (xy 271.78 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1286,8 +1396,17 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 121.92)
-			(xy 205.74 157.48)
+			(xy 254 170.18) (xy 254 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9eb2799-91cd-44c6-a6e7-99b91a69b673")
+	)
+	(wire
+		(pts
+			(xy 205.74 121.92) (xy 205.74 157.48)
 		)
 		(stroke
 			(width 0)
@@ -1297,8 +1416,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 210.82)
-			(xy 101.6 213.36)
+			(xy 101.6 210.82) (xy 101.6 213.36)
 		)
 		(stroke
 			(width 0)
@@ -1308,8 +1426,17 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 57.15)
-			(xy 74.93 57.15)
+			(xy 248.92 170.18) (xy 248.92 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da85933e-1949-450b-ad02-3f1ea9bf802e")
+	)
+	(wire
+		(pts
+			(xy 62.23 57.15) (xy 74.93 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1319,8 +1446,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 57.15)
-			(xy 92.71 57.15)
+			(xy 87.63 57.15) (xy 92.71 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1330,8 +1456,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 119.38)
-			(xy 91.44 119.38)
+			(xy 83.82 119.38) (xy 91.44 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2083,6 +2208,110 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523/86d47d33-6721-53b2-91ba-e8d83d713e6f/b9df4275-5d49-5cd2-9230-0d863b93099a"
 					(reference "#PWR0204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPA3250PFFB:74LVC1G157")
+		(at 251.46 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "73c16bc6-3096-4739-8fad-e7e315418879")
+		(property "Reference" "U19"
+			(at 229.87 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74LVC1G157GW"
+			(at 229.87 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 251.46 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74LVC1G157.pdf"
+			(at 251.46 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2:1 MCLK select (Nexperia 74LVC1G157, SOT363). S low = I0 = 22.5792 MHz, S high = I1 = 24.576 MHz. Not glitch-free: switch CLK_SEL only while I2S is stopped"
+			(at 251.46 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74LVC1G157GW"
+			(at 251.46 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "9c03cfb8-0e36-422c-bfcf-4033e956aa6c")
+		)
+		(pin "1"
+			(uuid "135e0925-6c77-46d3-b0fd-a1cf6bfa4e7f")
+		)
+		(pin "4"
+			(uuid "c34e740d-0d78-45a5-8ad3-5fb662ce12a8")
+		)
+		(pin "5"
+			(uuid "a15d3e0d-62f4-4cae-bdd7-82b1d449bbab")
+		)
+		(pin "2"
+			(uuid "09cd303f-1d38-4ea9-9e1a-5dc0a3a28fd2")
+		)
+		(pin "6"
+			(uuid "bba231fd-4009-4293-bcc8-28426567f840")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523/86d47d33-6721-53b2-91ba-e8d83d713e6f/b9df4275-5d49-5cd2-9230-0d863b93099a"
+					(reference "U19")
 					(unit 1)
 				)
 			)
@@ -3348,6 +3577,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 248.92 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f58cd5ab-f0b1-4bdb-a3c7-315f93baf432")
+		(property "Reference" "#PWR0219"
+			(at 248.92 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 248.92 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 248.92 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7fc0026e-1ca4-4c13-b3d6-ca5857c7dec4")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523/86d47d33-6721-53b2-91ba-e8d83d713e6f/b9df4275-5d49-5cd2-9230-0d863b93099a"
+					(reference "#PWR0219")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 74.93 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -3424,341 +3730,5 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "TPA3250PFFB:74LVC1G157")
-		(at 251.46 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "73c16bc6-3096-4739-8fad-e7e315418879")
-		(property "Reference" "U19"
-			(at 229.87 171.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "74LVC1G157GW"
-			(at 229.87 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 251.46 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74LVC1G157.pdf"
-			(at 251.46 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2:1 MCLK select (Nexperia 74LVC1G157, SOT363). S low = I0 = 22.5792 MHz, S high = I1 = 24.576 MHz. Not glitch-free: switch CLK_SEL only while I2S is stopped"
-			(at 251.46 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "74LVC1G157GW"
-			(at 251.46 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "9c03cfb8-0e36-422c-bfcf-4033e956aa6c")
-		)
-		(pin "1"
-			(uuid "135e0925-6c77-46d3-b0fd-a1cf6bfa4e7f")
-		)
-		(pin "4"
-			(uuid "c34e740d-0d78-45a5-8ad3-5fb662ce12a8")
-		)
-		(pin "5"
-			(uuid "a15d3e0d-62f4-4cae-bdd7-82b1d449bbab")
-		)
-		(pin "2"
-			(uuid "09cd303f-1d38-4ea9-9e1a-5dc0a3a28fd2")
-		)
-		(pin "6"
-			(uuid "bba231fd-4009-4293-bcc8-28426567f840")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523/86d47d33-6721-53b2-91ba-e8d83d713e6f/b9df4275-5d49-5cd2-9230-0d863b93099a"
-					(reference "U19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 205.74 157.48)
-			(xy 241.3 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61e5f574-8faa-41f6-a3e5-941c1a0299f4")
-	)
-	(wire
-		(pts
-			(xy 205.74 200.66)
-			(xy 205.74 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a93a3c09-51ba-449a-8e87-8dfbf7e23e44")
-	)
-	(wire
-		(pts
-			(xy 205.74 162.56)
-			(xy 241.3 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "042e8998-285d-48b4-ac30-7f4067676009")
-	)
-	(wire
-		(pts
-			(xy 261.62 157.48)
-			(xy 266.7 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2807ed03-01f6-421a-ad2b-f4e59745ae8c")
-	)
-	(wire
-		(pts
-			(xy 266.7 157.48)
-			(xy 266.7 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a917435-f621-4a3d-833a-f25208174b5c")
-	)
-	(wire
-		(pts
-			(xy 200.66 116.84)
-			(xy 223.52 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e21c7f0-40bb-4148-bbcb-bdd6d6a86d6d")
-	)
-	(wire
-		(pts
-			(xy 223.52 116.84)
-			(xy 251.46 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23e37905-a554-48c0-ab86-3d54f925b3a6")
-	)
-	(wire
-		(pts
-			(xy 251.46 116.84)
-			(xy 251.46 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a58d6b6-bdea-42c9-a329-f0b48ead0541")
-	)
-	(junction
-		(at 223.52 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ada8d873-5e51-4d6b-bcd2-12fa89b6b62d")
-	)
-	(wire
-		(pts
-			(xy 248.92 170.18)
-			(xy 248.92 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da85933e-1949-450b-ad02-3f1ea9bf802e")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 248.92 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f58cd5ab-f0b1-4bdb-a3c7-315f93baf432")
-		(property "Reference" "#PWR0219"
-			(at 248.92 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 248.92 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 248.92 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 248.92 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7fc0026e-1ca4-4c13-b3d6-ca5857c7dec4")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/031ec682-9e39-4307-b763-27a69f68d523/86d47d33-6721-53b2-91ba-e8d83d713e6f/b9df4275-5d49-5cd2-9230-0d863b93099a"
-					(reference "#PWR0219")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 254 170.18)
-			(xy 254 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9eb2799-91cd-44c6-a6e7-99b91a69b673")
-	)
-	(wire
-		(pts
-			(xy 254 175.26)
-			(xy 274.32 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06596c81-d5a2-4850-9338-ffe105f9722c")
-	)
-	(wire
-		(pts
-			(xy 274.32 175.26)
-			(xy 274.32 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "073e1ac6-9d2f-4b71-82cf-d84dc5789c96")
-	)
-	(junction
-		(at 274.32 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a420426f-7e17-49ce-bb77-a981f5c6015d")
-	)
-	(text "74LVC1G157 is not glitch-free. Firmware changes CLK_SEL only while I2S is stopped\n(TAD5242 already needs clocks stopped >= 100 ms on a rate change).\nC183 100n = U19 VCC decoupling: place at pin 5 on the PCB."
-		(exclude_from_sim no)
-		(at 215.9 187.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ae6908fc-67ce-4909-a5cf-0d51d1277211")
 	)
 )

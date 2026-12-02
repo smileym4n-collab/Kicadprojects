@@ -5,12 +5,6 @@
 	(uuid "d0eeeeda-311a-416d-b9f7-ac3b9875c0a9")
 	(paper "A2")
 	(lib_symbols)
-	(junction
-		(at 422.91 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b3e53460-ec38-4b1f-bdd4-04bcfc9c9902")
-	)
 	(wire
 		(pts
 			(xy 364.49 233.68) (xy 364.49 255.27)
@@ -73,7 +67,7 @@
 	)
 	(wire
 		(pts
-			(xy 422.91 275.59) (xy 422.91 175.26)
+			(xy 422.91 139.7) (xy 422.91 275.59)
 		)
 		(stroke
 			(width 0)
@@ -163,16 +157,6 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 175.26) (xy 422.91 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c7e0e64-c42d-47b7-aded-ccf03ac5019b")
-	)
-	(wire
-		(pts
 			(xy 408.94 273.05) (xy 427.99 273.05)
 		)
 		(stroke
@@ -180,16 +164,6 @@
 			(type default)
 		)
 		(uuid "8679b251-cefe-4ef3-84de-ff759a0c6d9c")
-	)
-	(wire
-		(pts
-			(xy 391.16 184.15) (xy 391.16 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a75b58e-fa15-4103-a732-fca091183953")
 	)
 	(wire
 		(pts
@@ -220,16 +194,6 @@
 			(type default)
 		)
 		(uuid "9b1d7c3c-48fb-4620-8da8-a93ba4bd9537")
-	)
-	(wire
-		(pts
-			(xy 422.91 175.26) (xy 422.91 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e20bbac-2b94-4381-93b0-232dedc884bd")
 	)
 	(wire
 		(pts
@@ -300,6 +264,16 @@
 			(type default)
 		)
 		(uuid "f3192a64-87ac-405a-9c54-20d92449b002")
+	)
+	(wire
+		(pts
+			(xy 391.16 166.37) (xy 391.16 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f963bd5e-999e-4981-92b3-ed0903ff4d3e")
 	)
 	(sheet
 		(at 351.79 184.15)
@@ -379,7 +353,7 @@
 				(justify right)
 			)
 		)
-		(pin "PVDD_24V" input
+		(pin "PVDD_SENSE" input
 			(at 391.16 184.15 90)
 			(uuid "9a5b04db-2d40-4854-874a-8b38bb533934")
 			(effects
@@ -694,6 +668,16 @@
 		(pin "+5V_MCU" input
 			(at 393.7 166.37 270)
 			(uuid "0dcff1fd-275a-4643-8b71-5d96f6fd27bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PVDD_SENSE" input
+			(at 391.16 166.37 270)
+			(uuid "ec26e2e9-3305-4cc1-ab8b-0735b6394c51")
 			(effects
 				(font
 					(size 1.27 1.27)

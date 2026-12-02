@@ -6,9 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "TPA3126D2 - stereo BTL / C21 bypass")
-		(date "2026-11-18")
-		(rev "Pre-order C")
-		(comment 1 "Rev C: PLIMIT to GVDD, switched 19 V input, 5.0 V pre-regulator")
+		(date "2026-11-20")
+		(rev "D - TAD5112")
+		(comment 1 "TAD5112 differential DAC, 19 V maximum input")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x02"
@@ -1868,7 +1868,7 @@
 		)
 		(uuid "7ed2b222-041d-4582-8475-912af6385820")
 	)
-	(text "OUTPUT RC: C32/C54/C59/C60 = 10n C0G / 50V, FITTED.\nR6/R20/R34/R40 = 3R3 / 0.5W pulse-proof, FITTED.\nPost-filter branches to GND; check resistor heating on bench.\nRoute source-side input reference returns to the DAC GND.\nPower loops must not share those return traces."
+	(text "OUTPUT RC: C32/C54/C59/C60 = 10n C0G / 50V, FITTED.\nR6/R20/R34/R40 = 3R3 / 0.5W pulse-proof, FITTED.\nPost-filter branches to GND; check resistor heating on bench.\nRoute each differential input pair together.\nKeep inputs clear of switch nodes and high-current loops."
 		(exclude_from_sim no)
 		(at 292.1 218.44 0)
 		(effects
@@ -1934,7 +1934,7 @@
 		)
 		(uuid "e04d687e-88b1-4459-b6f7-7e1a52793e97")
 	)
-	(text "PLIMIT tied to GVDD (U1 pins 6-7): no power limit, per TI.\nOutput level is set by the DSP, not by PLIMIT.\nInput pad 1k2 / 1k5 plus DAC 470R -> 0.466 gain.\n15W / 4 ohm = 7.75Vrms: calibrate DSP per channel.\nFull-scale DAC drive needs ~16 V PVDD to avoid clipping; measure clipping / thermals."
+	(text "PLIMIT tied to GVDD. Four AC-coupled differential inputs.\n19 V maximum; full-scale, unity-volume DAC drive clips.\nStart at -12 dB; calibrate each channel to 7.75 Vrms / 4 ohm (15 W).\nDerate from measured PVDD and loaded clipping; clamp all volume paths."
 		(exclude_from_sim no)
 		(at 119.38 207.01 0)
 		(effects
@@ -2022,12 +2022,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a8c2910-9d97-4323-8aad-306ad538d4d7")
-	)
-	(junction
-		(at 205.74 251.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60dd6df1-0783-468c-a187-d383fe076450")
 	)
 	(junction
 		(at 93.98 114.3)
@@ -2137,12 +2131,6 @@
 		(color 0 0 0 0)
 		(uuid "f5c78b25-20ba-42e6-a849-44fd943e0539")
 	)
-	(junction
-		(at 69.85 251.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe5603ab-e55b-414b-a7cf-19ed50432588")
-	)
 	(no_connect
 		(at 111.76 121.92)
 		(uuid "99dda02e-f34f-4706-886b-788bfdff6bf5")
@@ -2226,16 +2214,6 @@
 			(type default)
 		)
 		(uuid "0b80587b-6a57-4034-bb4c-8ce1fd3b2fb3")
-	)
-	(wire
-		(pts
-			(xy 69.85 238.76) (xy 69.85 234.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c1381f6-ae5f-4786-b977-6dda05268e21")
 	)
 	(wire
 		(pts
@@ -2329,26 +2307,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 261.62) (xy 87.63 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1eed86e7-3134-4ef4-ad44-eb411c5b17fb")
-	)
-	(wire
-		(pts
-			(xy 205.74 246.38) (xy 205.74 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2451b15d-feac-4ddb-b1ec-c1e7b10abe8b")
-	)
-	(wire
-		(pts
 			(xy 162.56 76.2) (xy 167.64 76.2)
 		)
 		(stroke
@@ -2439,16 +2397,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 251.46) (xy 41.91 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30d2332e-0197-4f39-b594-d7e8c10baf1f")
-	)
-	(wire
-		(pts
 			(xy 162.56 116.84) (xy 172.72 116.84)
 		)
 		(stroke
@@ -2519,16 +2467,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 251.46) (xy 87.63 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d1f96ea-e544-4494-bbbd-d3fc7c461fef")
-	)
-	(wire
-		(pts
 			(xy 120.65 38.1) (xy 120.65 33.02)
 		)
 		(stroke
@@ -2536,6 +2474,16 @@
 			(type default)
 		)
 		(uuid "3e44464e-35a8-44d8-8461-0845b0cd9acb")
+	)
+	(wire
+		(pts
+			(xy 167.64 251.46) (xy 229.87 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4023b3cf-295b-4d76-8cde-86be375993a8")
 	)
 	(wire
 		(pts
@@ -2679,16 +2627,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 251.46) (xy 229.87 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a8b6bd1-ff97-4e77-b829-d2015ba12639")
-	)
-	(wire
-		(pts
 			(xy 237.49 251.46) (xy 262.89 251.46)
 		)
 		(stroke
@@ -2716,6 +2654,16 @@
 			(type default)
 		)
 		(uuid "62ab6f74-4653-4b15-8e68-74c8be843915")
+	)
+	(wire
+		(pts
+			(xy 30.48 261.62) (xy 87.63 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69b0d662-81a1-4fb6-bf52-7e7455f0c3e2")
 	)
 	(wire
 		(pts
@@ -2819,6 +2767,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 261.62) (xy 229.87 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c98e010-3f44-41f3-9909-78d7a125e9f4")
+	)
+	(wire
+		(pts
 			(xy 320.04 135.89) (xy 323.85 135.89)
 		)
 		(stroke
@@ -2846,16 +2804,6 @@
 			(type default)
 		)
 		(uuid "81e8c471-bab6-467f-9d57-9e8f52a2504a")
-	)
-	(wire
-		(pts
-			(xy 205.74 238.76) (xy 205.74 234.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82907a11-c406-4688-9a1c-2e707bb407f1")
 	)
 	(wire
 		(pts
@@ -2936,16 +2884,6 @@
 			(type default)
 		)
 		(uuid "8978f509-1089-410b-81ce-9f638564f56a")
-	)
-	(wire
-		(pts
-			(xy 195.58 261.62) (xy 214.63 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "898898cb-e19c-489b-8a2c-84035d4a4aed")
 	)
 	(wire
 		(pts
@@ -3039,6 +2977,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 251.46) (xy 87.63 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f1339c1-e236-4fe9-ae18-328bb028b229")
+	)
+	(wire
+		(pts
 			(xy 34.29 33.02) (xy 34.29 38.735)
 		)
 		(stroke
@@ -3096,16 +3044,6 @@
 			(type default)
 		)
 		(uuid "985b5d92-0671-4f83-a236-6d96ddd045cc")
-	)
-	(wire
-		(pts
-			(xy 167.64 251.46) (xy 184.15 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "987e0d39-4855-4e0b-a0f4-99ef9c4d36d7")
 	)
 	(wire
 		(pts
@@ -3299,16 +3237,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 261.62) (xy 72.39 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c053214a-0693-4d77-8842-08fd3902b65d")
-	)
-	(wire
-		(pts
 			(xy 228.6 116.84) (xy 279.4 116.84)
 		)
 		(stroke
@@ -3356,16 +3284,6 @@
 			(type default)
 		)
 		(uuid "c927d3eb-4b7e-49e2-ad23-08851b9a3cf1")
-	)
-	(wire
-		(pts
-			(xy 222.25 261.62) (xy 229.87 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9acee4a-40eb-4f41-9b47-33e137d90b43")
 	)
 	(wire
 		(pts
@@ -3446,16 +3364,6 @@
 			(type default)
 		)
 		(uuid "d3b9fab3-19ac-4282-b4b9-293308321f1d")
-	)
-	(wire
-		(pts
-			(xy 69.85 246.38) (xy 69.85 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5db6513-d33b-4c01-981c-aaef7182d98e")
 	)
 	(wire
 		(pts
@@ -3967,16 +3875,27 @@
 		)
 		(uuid "f8f68019-d5e2-4530-bf54-94076a5241db")
 	)
-	(hierarchical_label "WOOFER_AUDIO"
+	(hierarchical_label "TWEETER_P"
 		(shape input)
-		(at 30.48 251.46 180)
+		(at 167.64 251.46 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "2c9c3fb6-1fc1-4514-a096-98dbce7554d3")
+		(uuid "094efcbe-0e09-41c6-a24d-fab4d1460a05")
+	)
+	(hierarchical_label "TWEETER_N"
+		(shape input)
+		(at 167.64 261.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3c1a8413-c6b7-46d3-9c7e-44f544609ec8")
 	)
 	(hierarchical_label "AMP_ENABLE"
 		(shape input)
@@ -3988,6 +3907,17 @@
 			(justify right)
 		)
 		(uuid "4b0b1d03-71b8-421c-ae0f-2900c5b33892")
+	)
+	(hierarchical_label "WOOFER_P"
+		(shape input)
+		(at 30.48 251.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4b7122fe-8d65-4d3d-8377-a06480d7b849")
 	)
 	(hierarchical_label "3V3-ESP"
 		(shape input)
@@ -4022,16 +3952,16 @@
 		)
 		(uuid "8b72145a-29da-4558-b88f-e85dc40ba3ec")
 	)
-	(hierarchical_label "TWEETER_AUDIO"
+	(hierarchical_label "WOOFER_N"
 		(shape input)
-		(at 167.64 251.46 180)
+		(at 30.48 261.62 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "9c7898e1-8593-4fe8-a43a-67eda8a321fc")
+		(uuid "ca2cdf93-47fd-4102-a466-504ecfbea615")
 	)
 	(hierarchical_label "AMP_FAULT_N"
 		(shape output)
@@ -4728,106 +4658,6 @@
 			(project "TPA3126"
 				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
 					(reference "#PWR545")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 45.72 251.46 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "15fedd46-248b-498b-a3f8-f1b73c4e5e1d")
-		(property "Reference" "R12"
-			(at 45.72 248.92 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "1K2"
-			(at 45.72 254 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 45.72 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RMCF0805FT1K20"
-			(at 45.72 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Inventory_ID" ""
-			(at 45.72 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5db9b321-7d01-4c1a-adbd-b746097c035c")
-		)
-		(pin "2"
-			(uuid "2b48367f-25c8-42c2-85eb-fd8bbdd2dd05")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5780,139 +5610,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 218.44 261.62 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "29ae9986-74d3-4e58-a4d5-3b2f44ec2efc")
-		(property "Reference" "R17"
-			(at 218.44 259.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "820R"
-			(at 218.44 264.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 218.44 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 218.44 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 218.44 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Inventory_ID" "221"
-			(at 218.44 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Assembly_Note" "820R thin film, 0.5%, 2012; no exact manufacturer MPN recorded."
-			(at 218.44 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Susumu"
-			(at 218.44 261.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RR1220P-821-D"
-			(at 218.44 261.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6cbb2062-3b07-44b6-a6be-348f392f77e7")
-		)
-		(pin "2"
-			(uuid "f0a594a2-c65f-4b15-9734-dc95ce46b0c7")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 81.28 49.53 0)
 		(unit 1)
@@ -6322,93 +6019,6 @@
 			(project "TPA3126"
 				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
 					(reference "L3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 205.74 234.95 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "34f68c04-9c66-43c0-93e3-1759a0a15359")
-		(property "Reference" "#PWR550"
-			(at 205.74 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 205.74 231.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 205.74 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 205.74 234.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 205.74 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87441ef2-ae87-43bd-9478-f6b476e2b9ff")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "#PWR550")
 					(unit 1)
 				)
 			)
@@ -8073,93 +7683,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 69.85 234.95 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b581902-1582-437b-b148-4ee176422a4d")
-		(property "Reference" "#PWR548"
-			(at 69.85 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 231.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 69.85 234.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 69.85 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3e37431c-4880-4429-a39e-9e38db14519f")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "#PWR548")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 266.7 96.52 0)
 		(unit 1)
@@ -8408,139 +7931,6 @@
 			(project "TPA3126"
 				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
 					(reference "C40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 76.2 261.62 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7a0ad124-5abe-4fa5-a3fb-7210f603a397")
-		(property "Reference" "R16"
-			(at 76.2 259.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "820R"
-			(at 76.2 264.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 76.2 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 76.2 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Inventory_ID" "221"
-			(at 76.2 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Assembly_Note" "820R thin film, 0.5%, 2012; no exact manufacturer MPN recorded."
-			(at 76.2 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Susumu"
-			(at 76.2 261.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RR1220P-821-D"
-			(at 76.2 261.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "65b8feef-b1a5-4f45-9aeb-2e04a248be74")
-		)
-		(pin "2"
-			(uuid "1b55c75a-265f-4b1a-becc-1267626ae391")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -9626,7 +9016,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Multicomp Pro"
+		(property "Manufacturer_Name" "Samsung"
 			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9637,7 +9027,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCMHR50V105M4X7"
+		(property "Manufacturer_Part_Number" "CL31B105KBHNFNE"
 			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9910,7 +9300,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Multicomp Pro"
+		(property "Manufacturer_Name" "Samsung"
 			(at 120.65 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9921,7 +9311,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCMHR50V105M4X7"
+		(property "Manufacturer_Part_Number" "CL31B105KBHNFNE"
 			(at 120.65 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10292,96 +9682,6 @@
 			(project "TPA3126"
 				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
 					(reference "C25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 53.34 261.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b09ce086-b3a2-4ac4-b7a8-c058e3f03828")
-		(property "Reference" "#PWR549"
-			(at 53.34 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 53.34 265.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 56.84 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 56.84 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 53.34 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 56.84 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "6e621f26-9318-44bb-a02f-c3d9b9e92bb5")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "#PWR549")
 					(unit 1)
 				)
 			)
@@ -10825,122 +10125,6 @@
 			(project "TPA3126"
 				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
 					(reference "C38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 205.74 242.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b6059209-5999-43a4-80ec-99c6d56e2d13")
-		(property "Reference" "R15"
-			(at 209.55 241.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1K5"
-			(at 209.55 243.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 209.24 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.24 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 205.74 242.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RMCF0805FT1K50"
-			(at 209.24 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Inventory_ID" ""
-			(at 205.74 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Assembly_Note" "1%, 2012 metric, 125mW. Purchase required; stock package/value does not match."
-			(at 205.74 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "22761232-a0cd-4c51-99bd-52d6180e09a0")
-		)
-		(pin "2"
-			(uuid "ac625c5b-67dc-4f08-9c38-8c0cff169130")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -12075,106 +11259,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 187.96 251.46 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d86f550e-e3ee-41ac-9182-2148eece8c80")
-		(property "Reference" "R14"
-			(at 187.96 248.92 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "1K2"
-			(at 187.96 254 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 187.96 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 187.96 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RMCF0805FT1K20"
-			(at 187.96 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Inventory_ID" ""
-			(at 187.96 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eb3db0c6-7f48-4521-8bf8-048c20fd08a3")
-		)
-		(pin "2"
-			(uuid "f1c05417-55ed-4d8d-8061-596cc6858301")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 81.28 42.545 0)
 		(unit 1)
@@ -12556,96 +11640,6 @@
 			(project "TPA3126"
 				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
 					(reference "#PWR531")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 195.58 261.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e4a76ff3-1381-4079-9e70-9f1517adf386")
-		(property "Reference" "#PWR551"
-			(at 195.58 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 195.58 265.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 199.08 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.08 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 195.58 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 199.08 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "74036ef8-c503-4d8f-9d73-25552148f86c")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "#PWR551")
 					(unit 1)
 				)
 			)
@@ -13410,122 +12404,6 @@
 			(project "TPA3126"
 				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
 					(reference "C26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 69.85 242.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fcfd667d-fe87-4ac2-a9a1-a438a065b599")
-		(property "Reference" "R13"
-			(at 73.66 241.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1K5"
-			(at 73.66 243.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 73.35 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.35 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 69.85 242.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RMCF0805FT1K50"
-			(at 73.35 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Inventory_ID" ""
-			(at 69.85 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Assembly_Note" "1%, 2012 metric, 125mW. Purchase required; stock package/value does not match."
-			(at 69.85 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ca1836e-cb26-48ea-aa74-0606eca13149")
-		)
-		(pin "2"
-			(uuid "6389f122-a239-41f1-aa37-be28b6d05b47")
-		)
-		(instances
-			(project "TPA3126"
-				(path "/2d28c68d-56c4-4741-9a6a-addc853f62c3/ed6a9e5d-2e37-4710-8314-5ad0c926fdf2"
-					(reference "R13")
 					(unit 1)
 				)
 			)

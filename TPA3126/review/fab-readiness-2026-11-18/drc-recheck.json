@@ -1,0 +1,241 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-18T18:12:53",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "TPA3126.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "Courtyards overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint IC3",
+                    "pos": {
+                        "x": 152.729,
+                        "y": 84.927
+                    },
+                    "uuid": "7add9969-9212-4ac6-a0b6-1ab11df2dd9e"
+                },
+                {
+                    "description": "Footprint IC2",
+                    "pos": {
+                        "x": 146.229,
+                        "y": 72.934
+                    },
+                    "uuid": "e929f2da-3855-441c-ad8a-5101a9891b13"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Footprint 'LOGONEW' not found in library 'Custom'",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint G***",
+                    "pos": {
+                        "x": 174.117,
+                        "y": 142.621
+                    },
+                    "uuid": "1de593cb-236f-40f2-add7-a3ade036d948"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "comment": "",
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 105.41,
+                        "y": 144.907
+                    },
+                    "uuid": "2fe586db-124d-4277-83c9-007c963cd1e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "comment": "",
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 198.501,
+                        "y": 144.78
+                    },
+                    "uuid": "3b076533-5366-4366-ab7c-57346254414d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "comment": "",
+            "description": "Footprint 'Heatsink_ATS_ATS-TI1OP-521-C1-R1_50x13.9mm_H25mm_P40mm' does not match copy in library 'Custom'",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint HS1",
+                    "pos": {
+                        "x": 142.803,
+                        "y": 121.541
+                    },
+                    "uuid": "8b681e43-918d-4cae-970b-575bf4df0bb2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "comment": "",
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 198.501,
+                        "y": 65.151
+                    },
+                    "uuid": "90e7d6ae-8864-4537-a83d-b770fbac3b75"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "comment": "",
+            "description": "Footprint 'Texas_DAD0032A_HTSSOP-32_6.1x11mm_P0.65mm_TopEP3.71x3.81mm' does not match copy in library 'Package_SO'",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 142.9725,
+                        "y": 121.446
+                    },
+                    "uuid": "b4bfcc0e-1e6f-4782-8ff3-f5960cf7ae35"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "comment": "",
+            "description": "Footprint 'ClassDSmall' not found in library 'Custom'",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint G***",
+                    "pos": {
+                        "x": 175.229766,
+                        "y": 102.355901
+                    },
+                    "uuid": "ba448281-9b06-4584-8776-2a2cadc142b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "comment": "",
+            "description": "Footprint 'cuteyeyes' not found in library 'Custom'",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint G***",
+                    "pos": {
+                        "x": 163.068,
+                        "y": 94.742
+                    },
+                    "uuid": "f8de729a-ddb9-457b-ab41-927e2a998960"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "comment": "",
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 105.41,
+                        "y": 65.151
+                    },
+                    "uuid": "fae35f78-8551-4880-b918-de4deb8051a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "comment": "",
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and In1.Cu, priority 0",
+                    "pos": {
+                        "x": 102.489,
+                        "y": 62.357
+                    },
+                    "uuid": "fe586a2c-a168-4194-aed5-f9e5c868cc71"
+                },
+                {
+                    "description": "Pad 20 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 108.718,
+                        "y": 124.983
+                    },
+                    "uuid": "d8a19f85-df19-4b46-b976-3e89e4f28220"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        }
+    ]
+}

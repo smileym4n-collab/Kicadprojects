@@ -6,9 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "Bluetooth / Snapcast active speaker")
-		(date "2026-11-18")
-		(rev "Pre-order C")
-		(comment 1 "Rev C: PLIMIT to GVDD, switched 19 V input, 5.0 V pre-regulator")
+		(date "2026-11-20")
+		(rev "D - TAD5112")
+		(comment 1 "TAD5112 differential DAC, 19 V maximum input")
 	)
 	(lib_symbols
 		(symbol "Mechanical:Heatsink"
@@ -341,7 +341,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "STARTUP: rails settle -> ESP32 boots (SDZ low, MUTE high, XSMT low).\nConfigure PCM5122 at 0x4C with both channels muted; configure DSP and valid 64fs I2S.\nRelease DAC XSMT with valid muted I2S; enable SDZ, wait >=50 ms, release MUTE; ramp volume.\nSHUTDOWN: ramp down, assert DAC XSMT low >=150/fs +0.2 ms; assert MUTE then SDZ low.\nFAULT: mute and shut down, log fault; deliberate retry only after fault cause is removed.\nReview report and bench validation are required before connecting the real drivers."
+	(text "Hold SDZ low and MUTE high during boot or DAC recovery. Start with silent I2S.\nReset and wake the TAD5112 at 0x50; configure I2S, both differential line outputs and crossover.\nApply and read back both calibrated volume ceilings before enabling SDZ. Wait >=50 ms, release MUTE and ramp.\nOn shutdown, ramp to mute, assert MUTE and take SDZ low before disabling clocks or rails.\nOn fault or I2C setup failure, hold the amplifier shut down."
 		(exclude_from_sim no)
 		(at 33.02 187.96 0)
 		(effects
@@ -352,7 +352,7 @@
 		)
 		(uuid "0d47ab0c-8b69-4e62-9eab-464ceb73eab6")
 	)
-	(text "ACTIVE SPEAKER - ESP32-WROVER / PCM5122 / TPA3126D2"
+	(text "ACTIVE SPEAKER - ESP32-WROVER / TAD5112 / TPA3126D2"
 		(exclude_from_sim no)
 		(at 124.46 22.86 0)
 		(effects
@@ -363,7 +363,7 @@
 		)
 		(uuid "a3df961b-bdc2-44c6-9385-a30a6a6bdd27")
 	)
-	(text "19 V max DC -> fused, reverse-protected, soft-start switched PVDD -> stereo BTL amplifier.\nPVDD -> 5.0 V FPWM buck -> ESP32 3.3 V LDO + DAC 3.3 V low-noise LDO.\nPCM5122 LEFT = tweeter / J17; RIGHT = woofer / J16. Both speaker returns are active.\nC21: onboard 47u / 50V bipolar Nichicon UES; JP1 shorts it for stereo use.\nNo passive crossover. DSP crossover/EQ/limiting remains a firmware and acoustic task."
+	(text "19 V max DC -> fused, reverse-protected, soft-start switched PVDD -> stereo BTL amplifier.\nPVDD -> 5.0 V FPWM buck -> ESP32 3.3 V LDO + DAC 3.3 V low-noise LDO.\nTAD5112 LEFT = tweeter / J17; RIGHT = woofer / J16. Both speaker returns are active.\nC21: onboard 47u / 50V bipolar Nichicon UES; JP1 shorts it for stereo use.\nNo passive crossover. DSP crossover/EQ/limiting remains a firmware and acoustic task."
 		(exclude_from_sim no)
 		(at 124.46 30.48 0)
 		(effects
@@ -373,6 +373,16 @@
 			(justify left top)
 		)
 		(uuid "b340fd54-c046-4b8c-9a39-f96146a7a45d")
+	)
+	(wire
+		(pts
+			(xy 182.88 105.41) (xy 223.52 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01a870b6-174f-43ff-add7-427acd322db4")
 	)
 	(wire
 		(pts
@@ -416,13 +426,13 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 124.46) (xy 124.46 124.46)
+			(xy 182.88 97.79) (xy 223.52 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2a74de82-267c-4c5f-9549-6ca46500348c")
+		(uuid "2a8023c1-86e9-435a-ae65-c43221bb3726")
 	)
 	(wire
 		(pts
@@ -1316,16 +1326,6 @@
 				(justify right)
 			)
 		)
-		(pin "DAC_XSMT" output
-			(at 96.52 124.46 0)
-			(uuid "c7394a36-e71a-4f82-8c0a-475a05e93352")
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify right)
-			)
-		)
 		(pin "AMP_ENABLE" output
 			(at 96.52 134.62 0)
 			(uuid "4e46656a-9e61-4938-881e-b2ccc58f2bd9")
@@ -1557,17 +1557,7 @@
 				(justify left)
 			)
 		)
-		(pin "DAC_XSMT" input
-			(at 124.46 124.46 180)
-			(uuid "cb46b3fd-1773-46be-856d-cb06f75824f3")
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(pin "WOOFER_AUDIO" output
+		(pin "WOOFER_P" output
 			(at 182.88 93.98 0)
 			(uuid "263f56e8-da43-4137-bfd0-b7c74d590b2c")
 			(effects
@@ -1577,9 +1567,29 @@
 				(justify right)
 			)
 		)
-		(pin "TWEETER_AUDIO" output
+		(pin "WOOFER_N" output
+			(at 182.88 97.79 0)
+			(uuid "d2ff4c33-deb5-4417-a541-5ca6afccf3d7")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "TWEETER_P" output
 			(at 182.88 101.6 0)
 			(uuid "e24576e4-f485-4a52-9f6d-4b5fb7ebfb2a")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "TWEETER_N" output
+			(at 182.88 105.41 0)
+			(uuid "143aaaa7-c622-4a22-8b84-e8fbca33d65e")
 			(effects
 				(font
 					(size 1 1)
@@ -1643,7 +1653,7 @@
 				(justify left top)
 			)
 		)
-		(pin "WOOFER_AUDIO" input
+		(pin "WOOFER_P" input
 			(at 223.52 93.98 180)
 			(uuid "a788dfdc-96a2-4ad6-b4f6-050d48364c2f")
 			(effects
@@ -1653,9 +1663,29 @@
 				(justify left)
 			)
 		)
-		(pin "TWEETER_AUDIO" input
+		(pin "WOOFER_N" input
+			(at 223.52 97.79 180)
+			(uuid "42340f66-b225-4de8-b45e-d5506de75017")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "TWEETER_P" input
 			(at 223.52 101.6 180)
 			(uuid "52b152f4-9a21-4bfb-8b17-960b84acfb16")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "TWEETER_N" input
+			(at 223.52 105.41 180)
+			(uuid "e3a641a7-ee1b-41ed-97cc-734d53ddafe9")
 			(effects
 				(font
 					(size 1 1)

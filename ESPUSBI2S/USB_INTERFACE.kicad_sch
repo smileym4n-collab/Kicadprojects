@@ -13,346 +13,6 @@
 		(comment 2 "Schematic for review - PCB NOT routed, hardware NOT verified")
 	)
 	(lib_symbols
-		(symbol "74xGxx:74LVC1G17"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "74LVC1G17"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at -2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "Single Schmitt Buffer Gate, Low-Voltage CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Single Gate Buff Schmitt LVC CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23* SOT?553* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "74LVC1G17_0_1"
-				(polyline
-					(pts
-						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -1.27) (xy -2.54 -1.27) (xy -2.54 1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy -1.27 -1.27) (xy -1.27 1.27) (xy 0 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "74LVC1G17_1_1"
-				(pin no_connect line
-					(at -7.62 5.08 180)
-					(length 5.08)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 -10.16 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 0 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 10.16 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -705,7 +365,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+			(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2158,18 +1818,7 @@
 		)
 		(uuid "5c6351b2-726f-5cf8-ac30-7ad496f5eb51")
 	)
-	(text "GND_USB"
-		(exclude_from_sim no)
-		(at 179.07 152.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "660380b0-944a-56c7-8077-7ab9928081b4")
-	)
-	(text "ISOLATED VBUS DETECT (config A): V1OK is HIGH only while side 1 (VBUS) is above its UVLO.\nPush-pull from 3V3_ISO, active HIGH - same polarity as config B."
+	(text "VBUS DETECT: V1OK is HIGH only while side 1 (VBUS) is above its UVLO.\nPush-pull from 3V3_ISO, active HIGH."
 		(exclude_from_sim no)
 		(at 283.972 124.968 0)
 		(effects
@@ -2180,7 +1829,7 @@
 		)
 		(uuid "6df0bd6a-a8db-5663-834e-8363750066ff")
 	)
-	(text "CONFIG A - ISOLATED (as drawn): ISOUSB211 + all its decoupling + 3V3_ISO LDO fitted; UD/DD 0R links fitted; V1OK link fitted.\n                   BYPASS links, GROUND BRIDGE, VBUS divider + Schmitt buffer NOT fitted.\nCONFIG B - NON-ISOLATED: ISOUSB211, its decoupling and the 3V3_ISO LDO NOT fitted; 4 x BYPASS 0R + 2 x GROUND BRIDGE 0R fitted;\n                   VBUS divider + Schmitt buffer + its link fitted.  Never fit both link sets.\nUSB VBUS is never connected to the local 5 V rail.  Functional isolation only - not a safety barrier."
+	(text "ISOUSB211 always fitted: USB host side (GND_USB) is galvanically separate from local GND.  No non-isolated bypass option.\nUSB VBUS is never connected to the local 5 V rail.  Functional isolation only - not a safety barrier."
 		(exclude_from_sim no)
 		(at 25.4 21.59 0)
 		(effects
@@ -2201,39 +1850,6 @@
 			(justify left top)
 		)
 		(uuid "942307b9-f99d-5049-9ab4-be527ebe7fb7")
-	)
-	(text "GROUND BRIDGE (config B only)"
-		(exclude_from_sim no)
-		(at 140.97 152.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "9d35dd54-327e-5563-8026-a3c9891286e9")
-	)
-	(text "NON-ISOLATED VBUS DETECT (config B only)\n33k / 47k divider -> Schmitt buffer (VT+ <= 2.1 V at pin = 3.6 V at VBUS).\nDivider returns to local GND: valid only with the ground bridge fitted.\nAll parts DNP when isolated - nothing resistive crosses the barrier."
-		(exclude_from_sim no)
-		(at 114.3 188.722 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "a4993cf0-a997-5e22-a153-42d67005dd83")
-	)
-	(text "GND"
-		(exclude_from_sim no)
-		(at 219.71 152.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "b1dee999-debf-5d3f-8589-b58eb399b2a7")
 	)
 	(text "at pin 11"
 		(exclude_from_sim no)
@@ -2257,7 +1873,7 @@
 		)
 		(uuid "d83d5324-7dd9-5021-907c-1fcbd856744d")
 	)
-	(text "3V3_ISO LDO (config A only): powers VBUS2 + V3P3V2 + VCC2, internal 1.8 V LDOs used (TI Fig 8-6)"
+	(text "3V3_ISO LDO: powers VBUS2 + V3P3V2 + VCC2, internal 1.8 V LDOs used (TI Fig 8-6)"
 		(exclude_from_sim no)
 		(at 213.36 57.15 0)
 		(effects
@@ -2268,7 +1884,7 @@
 		)
 		(uuid "df3fe6c0-cb1b-5449-9ac8-bbc796d5624f")
 	)
-	(text "USB_INTERFACE  -  ESD protection, optional ISOUSB211 galvanic isolation (TI Fig 8-6), 0R bypass, VBUS detection"
+	(text "USB_INTERFACE  -  ESD protection, ISOUSB211 galvanic isolation (TI Fig 8-6), VBUS detection"
 		(exclude_from_sim no)
 		(at 25.4 15.24 0)
 		(effects
@@ -2290,17 +1906,6 @@
 			(justify left top)
 		)
 		(uuid "e5841163-33a2-55db-b889-c2b8425d17fd")
-	)
-	(text "BYPASS D- / D+  (config B only - 4 x 0R, DNP when isolated).  Route as a 90 ohm pair; links at both ends keep stubs short."
-		(exclude_from_sim no)
-		(at 129.54 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "eabc82a7-7289-5f4f-93ea-38995ec2f30a")
 	)
 	(text "ISOLATION BARRIER"
 		(exclude_from_sim no)
@@ -2333,12 +1938,6 @@
 		(uuid "0e24c0df-cbb9-5d72-b6fd-ea498109529f")
 	)
 	(junction
-		(at 194.31 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0fc60477-7cf2-51ee-9615-49ecead87f8c")
-	)
-	(junction
 		(at 200.66 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2349,12 +1948,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1403cdb4-afcd-5cb4-a941-6314f8300fd7")
-	)
-	(junction
-		(at 104.14 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "15f08d79-2eeb-41bb-9d6b-bd6e21ccc04e")
 	)
 	(junction
 		(at 200.66 138.43)
@@ -2375,12 +1968,6 @@
 		(uuid "27df237b-1648-5675-af31-e86857c7ee2a")
 	)
 	(junction
-		(at 212.09 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "28e4e558-8b53-5fb2-bfe8-b5dcfa56e3a4")
-	)
-	(junction
 		(at 220.98 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2397,12 +1984,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "407cb2bb-ffb6-5ada-923f-4882344c6dc9")
-	)
-	(junction
-		(at 276.86 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "48c00363-056b-59bb-ad9f-61cae36f2e24")
 	)
 	(junction
 		(at 177.8 67.31)
@@ -2423,12 +2004,6 @@
 		(uuid "55c75855-37cd-5cbd-836b-c7928a70585e")
 	)
 	(junction
-		(at 200.66 201.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57aef90b-bde6-5188-8874-b2613d214fa7")
-	)
-	(junction
 		(at 175.26 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2439,18 +2014,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "59775baa-8d38-5964-a70f-2dfbac710586")
-	)
-	(junction
-		(at 213.36 186.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "614c06a2-cb53-5fc6-b70d-e7945091bbbe")
-	)
-	(junction
-		(at 210.82 201.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "66b943d5-bc62-54d8-a42a-83e1a3f280b6")
 	)
 	(junction
 		(at 144.78 54.61)
@@ -2495,12 +2058,6 @@
 		(uuid "9db92e5b-dedc-5891-ac10-2f0e262875bf")
 	)
 	(junction
-		(at 269.24 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a1c7e82a-0088-530f-b894-3126482f5215")
-	)
-	(junction
 		(at 304.8 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2511,12 +2068,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0cb2db4-a5a0-5b7c-89d8-ba2d0af344d1")
-	)
-	(junction
-		(at 256.54 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bde4384f-c8c4-5a75-9a44-8f92e2c181b9")
 	)
 	(junction
 		(at 109.22 54.61)
@@ -2531,12 +2082,6 @@
 		(uuid "cd9bde6e-8521-55da-b934-095d501c648f")
 	)
 	(junction
-		(at 264.16 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce37d263-7b0e-56cb-9ef8-d813e6f48391")
-	)
-	(junction
 		(at 147.32 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2547,18 +2092,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ecc16023-0aa6-5b27-ba9a-4fa9ec9a8323")
-	)
-	(junction
-		(at 124.46 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "efb13cec-38ca-5fce-bb1a-6643a096c097")
-	)
-	(junction
-		(at 109.22 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f2508c0d-96fb-4739-a31b-83a6fd9d43af")
 	)
 	(junction
 		(at 203.2 80.01)
@@ -2575,26 +2108,6 @@
 	(no_connect
 		(at 165.1 118.11)
 		(uuid "a45796d2-667f-51d9-81c6-68f35b0ae785")
-	)
-	(wire
-		(pts
-			(xy 205.74 186.69) (xy 213.36 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00d06590-0bc6-5690-89e3-f472454cff64")
-	)
-	(wire
-		(pts
-			(xy 180.34 201.93) (xy 187.96 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01a6a31e-daa7-5415-9de3-469f9707063a")
 	)
 	(wire
 		(pts
@@ -2618,16 +2131,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 153.67) (xy 199.39 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "074e1a4c-71bc-5d9a-934f-4421dd785c4a")
-	)
-	(wire
-		(pts
 			(xy 203.2 138.43) (xy 203.2 135.89)
 		)
 		(stroke
@@ -2635,16 +2138,6 @@
 			(type default)
 		)
 		(uuid "075cebfe-a3da-5b2b-90cf-7b469c2aac46")
-	)
-	(wire
-		(pts
-			(xy 276.86 201.93) (xy 276.86 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a8db78c-7775-5006-b4d9-6305a9a5e596")
 	)
 	(wire
 		(pts
@@ -2678,17 +2171,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 176.53) (xy 114.3 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ee28ba5-1131-5648-a0c0-786449d5cdf4")
-	)
-	(wire
-		(pts
-			(xy 215.9 107.95) (xy 223.52 107.95)
+			(xy 215.9 107.95) (xy 284.48 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2708,7 +2191,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 110.49) (xy 139.7 110.49)
+			(xy 109.22 110.49) (xy 165.1 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2718,7 +2201,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 80.01) (xy 266.7 80.01)
+			(xy 231.14 80.01) (xy 266.7 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2758,26 +2241,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 107.95) (xy 165.1 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d4531d9-3e6b-5411-bd2b-28c724578eed")
-	)
-	(wire
-		(pts
-			(xy 147.32 110.49) (xy 165.1 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1dca241d-895f-5314-8c18-992ba269e198")
-	)
-	(wire
-		(pts
 			(xy 195.58 67.31) (xy 213.36 67.31)
 		)
 		(stroke
@@ -2795,26 +2258,6 @@
 			(type default)
 		)
 		(uuid "26293a63-1734-47b0-9186-a67e40bb478a")
-	)
-	(wire
-		(pts
-			(xy 241.3 201.93) (xy 243.84 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26a7f58e-5d40-50ba-93cc-c7e1b739bf4d")
-	)
-	(wire
-		(pts
-			(xy 210.82 201.93) (xy 218.44 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29db66f6-7129-514f-b758-fb8aaadc9466")
 	)
 	(wire
 		(pts
@@ -2868,26 +2311,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 212.09) (xy 226.06 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33a0c631-7d5f-532a-87eb-3614f002f6ae")
-	)
-	(wire
-		(pts
-			(xy 104.14 168.91) (xy 114.3 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35acc09a-f3a1-52be-938d-50238f039abd")
-	)
-	(wire
-		(pts
 			(xy 195.58 92.71) (xy 195.58 67.31)
 		)
 		(stroke
@@ -2898,7 +2321,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 107.95) (xy 139.7 107.95)
+			(xy 95.25 107.95) (xy 165.1 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2928,7 +2351,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 118.11) (xy 236.22 118.11)
+			(xy 215.9 118.11) (xy 248.92 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2945,16 +2368,6 @@
 			(type default)
 		)
 		(uuid "4034035e-26fd-5d59-8eec-43e70b083b98")
-	)
-	(wire
-		(pts
-			(xy 243.84 118.11) (xy 248.92 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42e07226-3e1d-5fcc-bc12-69f73755533e")
 	)
 	(wire
 		(pts
@@ -2998,26 +2411,6 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 153.67) (xy 212.09 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a095eba-04ed-5d0b-87fe-393ff9dad789")
-	)
-	(wire
-		(pts
-			(xy 95.25 107.95) (xy 104.14 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b78c0f0-ce91-4e13-9d0a-05119f42c119")
-	)
-	(wire
-		(pts
 			(xy 220.98 123.19) (xy 223.52 123.19)
 		)
 		(stroke
@@ -3038,26 +2431,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 168.91) (xy 264.16 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d1bb41d-e03c-5c6b-a670-637bfdaa826c")
-	)
-	(wire
-		(pts
-			(xy 212.09 153.67) (xy 214.63 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50168bc8-ed4d-5811-8f6f-2064a5b4c469")
-	)
-	(wire
-		(pts
 			(xy 205.74 80.01) (xy 220.98 80.01)
 		)
 		(stroke
@@ -3068,7 +2441,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 80.01) (xy 137.16 80.01)
+			(xy 83.82 80.01) (xy 137.16 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3095,16 +2468,6 @@
 			(type default)
 		)
 		(uuid "541782f1-8f1c-57a5-a4ba-f8f7c7ccdf9a")
-	)
-	(wire
-		(pts
-			(xy 231.14 110.49) (xy 269.24 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54ac0987-375c-5874-b181-199e8e6a060f")
 	)
 	(wire
 		(pts
@@ -3135,26 +2498,6 @@
 			(type default)
 		)
 		(uuid "5d087fff-1d16-53ca-871e-dbaef53c9758")
-	)
-	(wire
-		(pts
-			(xy 121.92 168.91) (xy 231.14 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f8b295c-c44e-5e5e-a4c0-ce9fc9caddbd")
-	)
-	(wire
-		(pts
-			(xy 195.58 201.93) (xy 200.66 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67eaea5b-ea94-5360-b3f2-63af67c335aa")
 	)
 	(wire
 		(pts
@@ -3218,16 +2561,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 153.67) (xy 191.77 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70582093-66f9-5a1b-800c-45f2fc247c80")
-	)
-	(wire
-		(pts
 			(xy 299.72 82.55) (xy 304.8 82.55)
 		)
 		(stroke
@@ -3245,16 +2578,6 @@
 			(type default)
 		)
 		(uuid "75f8f2b4-888d-5be5-9fc2-818ef7952187")
-	)
-	(wire
-		(pts
-			(xy 207.01 158.75) (xy 212.09 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "788f7bae-f9c4-5702-8049-7faca5cee75c")
 	)
 	(wire
 		(pts
@@ -3278,27 +2601,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 168.91) (xy 264.16 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ec6d181-13f6-5626-b2c5-9ef22755b332")
-	)
-	(wire
-		(pts
-			(xy 200.66 201.93) (xy 210.82 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f9bb07c-e965-536c-9ecc-19840c3c6685")
-	)
-	(wire
-		(pts
-			(xy 215.9 110.49) (xy 223.52 110.49)
+			(xy 215.9 110.49) (xy 284.48 110.49)
 		)
 		(stroke
 			(width 0)
@@ -3315,16 +2618,6 @@
 			(type default)
 		)
 		(uuid "859936ad-b074-551f-b417-6c10848b978a")
-	)
-	(wire
-		(pts
-			(xy 109.22 110.49) (xy 109.22 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85de29b2-8b85-55fd-b78f-522b77c25477")
 	)
 	(wire
 		(pts
@@ -3368,16 +2661,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 186.69) (xy 226.06 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a20239dc-a124-5a21-8ac8-7d1a7fc00d7d")
-	)
-	(wire
-		(pts
 			(xy 193.04 92.71) (xy 193.04 67.31)
 		)
 		(stroke
@@ -3395,16 +2678,6 @@
 			(type default)
 		)
 		(uuid "a40af0cf-eaf8-59ca-8e6a-89120eceafa7")
-	)
-	(wire
-		(pts
-			(xy 231.14 107.95) (xy 264.16 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5ebd123-ecd2-5480-9bfb-032d8aa1975b")
 	)
 	(wire
 		(pts
@@ -3428,26 +2701,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 201.93) (xy 276.86 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab806853-5fd5-5b20-9359-e37ee5afd0d1")
-	)
-	(wire
-		(pts
-			(xy 226.06 186.69) (xy 226.06 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac404133-c8e9-5bdf-8d13-a8c9b39c7c5f")
-	)
-	(wire
-		(pts
 			(xy 248.92 118.11) (xy 248.92 123.19)
 		)
 		(stroke
@@ -3455,16 +2708,6 @@
 			(type default)
 		)
 		(uuid "acb19e9a-77e8-48e0-bf34-7e0034d98092")
-	)
-	(wire
-		(pts
-			(xy 104.14 107.95) (xy 104.14 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad8f2bf3-9c33-55f9-b213-9489cffd6d46")
 	)
 	(wire
 		(pts
@@ -3508,16 +2751,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 153.67) (xy 194.31 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9a5bbc5-016e-5b27-a82f-b4868b452f37")
-	)
-	(wire
-		(pts
 			(xy 93.98 107.95) (xy 93.98 109.22)
 		)
 		(stroke
@@ -3525,16 +2758,6 @@
 			(type default)
 		)
 		(uuid "bd96dee1-d20e-462b-b6a5-d74f738643cd")
-	)
-	(wire
-		(pts
-			(xy 238.76 176.53) (xy 269.24 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2ee1aa5-c7be-54a3-9f70-afe8c1a6cbff")
 	)
 	(wire
 		(pts
@@ -3568,16 +2791,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 176.53) (xy 231.14 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb724391-d171-584e-ae05-5988258d5a8c")
-	)
-	(wire
-		(pts
 			(xy 299.72 80.01) (xy 304.8 80.01)
 		)
 		(stroke
@@ -3588,16 +2801,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 158.75) (xy 199.39 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ced94b48-deec-5990-878e-913866df8785")
-	)
-	(wire
-		(pts
 			(xy 55.88 109.22) (xy 71.12 109.22)
 		)
 		(stroke
@@ -3605,36 +2808,6 @@
 			(type default)
 		)
 		(uuid "cfca8421-3f49-4ae3-a83e-7a15f288c646")
-	)
-	(wire
-		(pts
-			(xy 269.24 110.49) (xy 284.48 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d13dabfb-e580-5e5a-87ab-86e37a26e6be")
-	)
-	(wire
-		(pts
-			(xy 83.82 80.01) (xy 124.46 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1f112b0-99ae-513a-94fa-e8c47cce8897")
-	)
-	(wire
-		(pts
-			(xy 269.24 176.53) (xy 269.24 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d25707cd-40a5-5659-a44c-2a1217f13941")
 	)
 	(wire
 		(pts
@@ -3668,7 +2841,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 118.11) (xy 276.86 118.11)
+			(xy 248.92 118.11) (xy 284.48 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3715,16 +2888,6 @@
 			(type default)
 		)
 		(uuid "ec65cf23-20a2-58ec-8f1f-c0f058d8b5ce")
-	)
-	(wire
-		(pts
-			(xy 264.16 107.95) (xy 284.48 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee1a4c4e-b124-5443-8ddc-21a9c52aaf26")
 	)
 	(wire
 		(pts
@@ -3798,16 +2961,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 153.67) (xy 212.09 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fae7fda5-71b2-57c6-9a50-5dce8a9ee94a")
-	)
-	(wire
-		(pts
 			(xy 200.66 92.71) (xy 200.66 80.01)
 		)
 		(stroke
@@ -3815,26 +2968,6 @@
 			(type default)
 		)
 		(uuid "fea9c606-485a-5b6a-b0f2-959686cd85cd")
-	)
-	(wire
-		(pts
-			(xy 231.14 80.01) (xy 256.54 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff6f9a30-ab24-5ba0-8cde-4e81899fc4f1")
-	)
-	(wire
-		(pts
-			(xy 276.86 118.11) (xy 284.48 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffa86458-a649-5a07-95cd-a1f601b4d262")
 	)
 	(label "V1P8V2"
 		(at 203.2 67.31 0)
@@ -3855,16 +2988,6 @@
 			(justify left bottom)
 		)
 		(uuid "884d06f6-bae4-518e-8e27-51178176546d")
-	)
-	(label "USB_VBUS"
-		(at 180.34 201.93 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c4950a4b-fefc-52f7-95fa-00b96b3d2a9d")
 	)
 	(label "3V3_ISO"
 		(at 241.3 80.01 0)
@@ -3940,17 +3063,6 @@
 			(justify left)
 		)
 		(uuid "858ed7c7-8162-5df5-96f4-5572beb3671d")
-	)
-	(hierarchical_label "3V3_MCU"
-		(shape input)
-		(at 205.74 186.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9e41f729-c41a-5d90-9016-7137c391ec36")
 	)
 	(hierarchical_label "USB_DP_MCU"
 		(shape bidirectional)
@@ -4030,7 +3142,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 175.26 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -4267,7 +3379,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 99.06 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4368,8 +3480,8 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 289.56 72.61 0)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 292.1 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4377,7 +3489,83 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS7A2033PDBVR"
+			(at 292.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 292.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 292.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 292.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 292.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 292.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 292.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -4484,86 +3672,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ESPUSBI2S:GND_USB")
-		(at 191.77 153.67 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "190dc08b-ab22-5aa6-8a71-8b802a4d8bdd")
-		(property "Reference" "#PWR27"
-			(at 194.31 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND_USB"
-			(at 185.27 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 191.77 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
-			(at 191.77 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "18981ffe-cf33-5def-8813-93a8ddfa1877")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "#PWR27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 231.14 83.82 0)
 		(unit 1)
@@ -4640,15 +3748,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 233.34 87.09 0)
+		(property "Manufacturer_Name" "KEMET"
+			(at 231.14 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C0805C105K3RACTU"
+			(at 231.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 231.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 231.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 231.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 231.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 231.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 231.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -4822,6 +4007,94 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Multicomp Pro"
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MC0603B104K500CT"
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 60.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2a3cd2c2-e7d3-55af-a6ec-c0d9a71e27f6")
 		)
@@ -4832,106 +4105,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 203.2 158.75 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "2300efc7-edc6-5312-b0e7-fad989f5f1f9")
-		(property "Reference" "R10"
-			(at 200.1 161.05 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 206.3 161.05 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 203.2 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Ground bridge GND_USB to GND (config B only)"
-			(at 203.2 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 203.2 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 203.2 163.05 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7ec5993d-4c3a-5e29-aca3-498d5fa29982")
-		)
-		(pin "2"
-			(uuid "57142d2d-3fc7-597b-babd-5f78d180f9e5")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -5017,106 +4190,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 227.33 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2ccf8327-8c07-561e-9675-26dcb4ca9d42")
-		(property "Reference" "R3"
-			(at 224.23 105.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 230.43 105.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 227.33 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Isolated path link DD- (MCU end)"
-			(at 227.33 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 227.33 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "A only"
-			(at 227.33 103.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "75f70d1d-f54a-5793-b789-12d3bec74a38")
-		)
-		(pin "2"
-			(uuid "6cca0586-41fc-5fc0-a3d9-8b601e0f1017")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ESPUSBI2S:GND_USB")
 		(at 147.32 87.63 0)
 		(unit 1)
@@ -5172,7 +4245,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 147.32 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -5251,7 +4324,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 109.22 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5351,15 +4424,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 121.58 61.69 0)
+		(property "Manufacturer_Name" "Walsin Technology"
+			(at 119.38 58.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0805B103K500CT"
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -5433,7 +4583,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 147.32 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -5451,206 +4601,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "#PWR5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 227.33 110.49 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "325623c9-156d-5852-873f-c9dfb60f58c1")
-		(property "Reference" "R4"
-			(at 224.23 112.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 230.43 112.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 227.33 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Isolated path link DD+ (MCU end)"
-			(at 227.33 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 227.33 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "A only"
-			(at 227.33 114.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a73e6bc4-f799-51a9-b277-80cf78bf7b83")
-		)
-		(pin "2"
-			(uuid "b4a4fdd7-8210-5c8b-9da0-b2efc2a2da8f")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 191.77 201.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "32ac6ccd-918e-5a2e-9d1d-dece6aef859f")
-		(property "Reference" "R13"
-			(at 188.67 199.63 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "33k"
-			(at 194.87 199.63 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 191.77 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "VBUS divider top (the only part bridging the barrier in config B)"
-			(at 191.77 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MCWR08X3302FTL"
-			(at 191.77 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 191.77 197.63 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "69aa44f9-4049-52d4-b5ca-7baf6fa34dca")
-		)
-		(pin "2"
-			(uuid "9a2254d0-b0e2-5929-ab6a-4776f79ebe66")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -5733,15 +4683,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 225.72 74.39 0)
+		(property "Manufacturer_Name" "Multicomp Pro"
+			(at 223.52 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MC0603B104K500CT"
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -5754,106 +4781,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "C16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 118.11 168.91 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "377cd62a-8674-5f2b-9ad6-02b6cb04a4c6")
-		(property "Reference" "R5"
-			(at 115.01 166.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 121.21 166.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 118.11 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bypass link D- (connector end)"
-			(at 118.11 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 118.11 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 118.11 164.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "18b95385-2e05-58fc-a1f2-f339e9740aa8")
-		)
-		(pin "2"
-			(uuid "78b760e7-d166-5e4a-b291-18f0ce247d53")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -5881,7 +4808,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ISOUSB211DPR"
+		(property "Value" "ISOUSB211DPRQ1"
 			(at 181.61 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5925,7 +4852,7 @@
 				)
 			)
 		)
-		(property "MPN" "ISOUSB211DPR"
+		(property "MPN" "ISOUSB211DPRQ1"
 			(at 190.5 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5936,8 +4863,8 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 181.61 121.38 0)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 190.5 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5945,7 +4872,83 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ISOUSB211DPRQ1"
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "7"
@@ -6118,15 +5121,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 111.42 61.69 0)
+		(property "Manufacturer_Name" "Multicomp Pro"
+			(at 109.22 58.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MC0603B104K500CT"
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -6200,7 +5280,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -6300,15 +5380,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 149.52 74.39 0)
+		(property "Manufacturer_Name" "Multicomp Pro"
+			(at 147.32 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MC0603B104K500CT"
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -6321,85 +5478,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 200.66 209.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4d84f182-fb31-503f-8684-f6dbc09a1c34")
-		(property "Reference" "#PWR30"
-			(at 203.2 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 200.66 214.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "179eea1e-b99f-555e-a55b-2d62e48d09cc")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "#PWR30")
 					(unit 1)
 				)
 			)
@@ -6473,6 +5551,94 @@
 			)
 		)
 		(property "MPN" "USBLC6-2SC6"
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "STMicroelectronics"
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "USBLC6-2SC6"
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
 			(at 83.82 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6667,15 +5833,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 223.18 87.09 0)
+		(property "Manufacturer_Name" "Multicomp Pro"
+			(at 220.98 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MC0603B104K500CT"
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -6770,15 +6013,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 268.9 87.09 0)
+		(property "Manufacturer_Name" "Taiyo Yuden"
+			(at 266.7 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TMK316B7106KL-TD"
+			(at 266.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 266.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 266.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 266.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 266.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 266.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 266.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -6849,7 +6169,7 @@
 				)
 			)
 		)
-		(property "Description" "VBUS_DET pull-down (defined LOW with no source link fitted)"
+		(property "Description" "VBUS_DET pull-down (defined LOW while U1 side 2 is unpowered)"
 			(at 248.92 127 0)
 			(hide yes)
 			(show_name no)
@@ -6871,6 +6191,94 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "KOA Speer"
+			(at 248.92 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RK73B2ATTE104J"
+			(at 248.92 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 248.92 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 248.92 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 248.92 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 248.92 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 248.92 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 248.92 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c0570dcd-66ba-5fc8-bece-56780ab30875")
 		)
@@ -6881,110 +6289,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 200.66 205.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "59db1b4a-ab20-5a13-bdcf-40c1d933b3db")
-		(property "Reference" "R14"
-			(at 202.56 204.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47k"
-			(at 202.56 207.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 200.66 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "VBUS divider bottom (ratio 0.588: 4.35 V -> 2.56 V, 5.5 V -> 3.23 V)"
-			(at 200.66 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RMCF0805FT47K0"
-			(at 200.66 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 202.56 209.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "759f8403-9187-56a4-9b06-e450ba2fd1e9")
-		)
-		(pin "2"
-			(uuid "114eefbb-3eea-5810-af35-0f8dcec12be6")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -7070,85 +6374,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 226.06 214.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "61d480c8-f594-5852-8e8f-dd296f9e1367")
-		(property "Reference" "#PWR32"
-			(at 228.6 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 226.06 219.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 226.06 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c741e2a-b8f3-5bad-a745-9df666c74601")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "#PWR32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 134.62 58.42 0)
 		(unit 1)
@@ -7225,15 +6450,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 136.82 61.69 0)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 134.62 58.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B225KPFNNNE"
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -7246,106 +6548,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 203.2 153.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "679392af-860f-5d1d-8e47-6a51e00eb35c")
-		(property "Reference" "R9"
-			(at 200.1 151.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 206.3 151.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 203.2 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Ground bridge GND_USB to GND (config B only)"
-			(at 203.2 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 203.2 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 203.2 149.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0fe27ca1-97fb-58b7-b442-e9bc45eb0f33")
-		)
-		(pin "2"
-			(uuid "15006bf4-43a1-5a0b-b019-04d1bca037e5")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -7428,15 +6630,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 157.14 61.69 0)
+		(property "Manufacturer_Name" "Walsin Technology"
+			(at 154.94 58.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0805B103K500CT"
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -7534,106 +6813,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 143.51 110.49 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6ebac1fd-bb19-4b65-bf7b-09abfb11e506")
-		(property "Reference" "R1"
-			(at 138.684 109.474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 148.336 109.474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 143.51 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Isolated path link UD- (connector end)"
-			(at 143.51 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 143.51 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "A only"
-			(at 143.51 112.268 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b69f62f4-67ea-41cc-b56b-8d060f3b7915")
-		)
-		(pin "2"
-			(uuid "dcb16b9b-5e1f-4077-9aa9-e835101333d6")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 144.78 58.42 0)
 		(unit 1)
@@ -7710,15 +6889,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 146.98 61.69 0)
+		(property "Manufacturer_Name" "Multicomp Pro"
+			(at 144.78 58.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MC0603B104K500CT"
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -7731,310 +6987,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 213.36 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "7b5d8149-0c04-5258-a382-b2cc179a0723")
-		(property "Reference" "C22"
-			(at 215.56 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 215.56 191.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 213.36 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "74LVC1G17 decoupling - 100 nF 50 V X7R 1608"
-			(at 213.36 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MC0603B104K500CT"
-			(at 213.36 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 215.56 193.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "241ae03f-eab8-5a07-854d-3c3eb089317a")
-		)
-		(pin "2"
-			(uuid "dc3305fe-b740-5e5d-b0dd-91d5ac91c83e")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "C22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 118.11 176.53 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "836ff542-cfcc-5636-ba3f-b570abf4fb63")
-		(property "Reference" "R6"
-			(at 115.01 178.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 121.21 178.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 118.11 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bypass link D+ (connector end)"
-			(at 118.11 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 118.11 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 118.11 180.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e06de497-dbcf-5cec-92b3-4daba2017b97")
-		)
-		(pin "2"
-			(uuid "39bd541f-460e-5077-ab50-308a9672416b")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 143.51 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "863267ae-91af-47aa-aa34-1760e7a9bf13")
-		(property "Reference" "R2"
-			(at 138.43 106.426 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 148.336 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 143.51 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Isolated path link UD+ (connector end)"
-			(at 143.51 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 143.51 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "A only"
-			(at 143.51 105.41 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "71fa7ddd-535e-4d4a-a8c1-febdbac1f009")
-		)
-		(pin "2"
-			(uuid "b8d54100-f94f-4d5c-bd3e-d8f1c9428276")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -8096,7 +7048,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 137.16 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -8114,95 +7066,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "#PWR3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 124.46 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "92e66c08-c8d4-596c-b4af-2275fe4e383e")
-		(property "Reference" "TP1"
-			(at 126.06 76.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "USB_VBUS"
-			(at 126.06 78.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 124.46 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Test pad 1.0 mm"
-			(at 124.46 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 124.46 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d1d2f8e3-319c-5671-b707-0a5ee46ef44a")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -8285,15 +7148,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 101.26 61.69 0)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 99.06 58.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B225KPFNNNE"
+			(at 99.06 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 99.06 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 99.06 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 99.06 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 99.06 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 99.06 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 99.06 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8388,15 +7328,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 271.44 74.39 0)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 269.24 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B225KPFNNNE"
+			(at 269.24 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 269.24 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 269.24 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 269.24 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 269.24 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 269.24 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 269.24 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8491,15 +7508,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 149.52 87.09 0)
+		(property "Manufacturer_Name" "Multicomp Pro"
+			(at 147.32 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MC0603B104K500CT"
+			(at 147.32 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 147.32 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 147.32 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 147.32 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 147.32 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 147.32 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 147.32 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8573,7 +7667,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 144.78 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8752,15 +7846,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 235.88 74.39 0)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 233.68 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B225KPFNNNE"
+			(at 233.68 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 233.68 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 233.68 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 233.68 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 233.68 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 233.68 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 233.68 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8855,15 +8026,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 215.56 74.39 0)
+		(property "Manufacturer_Name" "Walsin Technology"
+			(at 213.36 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0805B103K500CT"
+			(at 213.36 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 213.36 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 213.36 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 213.36 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 213.36 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 213.36 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 213.36 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8958,15 +8206,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 317.16 87.09 0)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 314.96 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A475KAQNNNE"
+			(at 314.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 314.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 314.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 314.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 314.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 314.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 314.96 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8979,219 +8304,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 234.95 176.53 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "b45bab53-9026-5be8-89cd-7514812a8bc6")
-		(property "Reference" "R8"
-			(at 231.85 178.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 238.05 178.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 234.95 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bypass link D+ (MCU end)"
-			(at 234.95 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 234.95 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 234.95 180.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b127f4fe-ad0d-51fe-a4c1-8d2063de3687")
-		)
-		(pin "2"
-			(uuid "f58147ed-0153-5bbb-be90-2e934aca8d4c")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G17")
-		(at 231.14 201.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "c060099c-03ae-50d8-95f6-9f677433fa62")
-		(property "Reference" "U4"
-			(at 238.76 191.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "74LVC1G17"
-			(at 238.76 193.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 231.14 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
-			(at 231.14 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schmitt buffer with Ioff (no back-feed into the MCU rail when local power is off)"
-			(at 231.14 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SN74LVC1G17DBVR"
-			(at 231.14 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 238.76 191.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "60ce804e-a9bc-55b1-ba61-46e617e0495a")
-		)
-		(pin "2"
-			(uuid "d8ccb85d-2fd8-5501-883a-741834989c19")
-		)
-		(pin "3"
-			(uuid "7e31b83c-86d8-585d-810c-08b78b748529")
-		)
-		(pin "4"
-			(uuid "54f5bd7f-bc15-5652-8cd3-a92cbcc4dbae")
-		)
-		(pin "5"
-			(uuid "9e7c6ed0-63d0-57a4-a175-946e4204b6a1")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -9274,15 +8386,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 139.36 87.09 0)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 137.16 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A475KAQNNNE"
+			(at 137.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 137.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 137.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 137.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 137.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 137.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 137.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -9295,389 +8484,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 210.82 205.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "c6a3f567-fb9c-5dd1-8f3b-4bc5627c585b")
-		(property "Reference" "C21"
-			(at 213.02 204.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n"
-			(at 213.02 207.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 210.82 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "VBUS detect filter - 10 nF 50 V X7R 2012"
-			(at 210.82 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0805B103K500CT"
-			(at 210.82 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 213.02 209.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "4c529566-e848-570a-af02-d730e5292b67")
-		)
-		(pin "2"
-			(uuid "2eca94e1-4130-5099-8192-0832f592ab46")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "C21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 240.03 118.11 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cc5cb726-d929-57eb-9660-f83fe18d421b")
-		(property "Reference" "R11"
-			(at 236.93 115.81 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 243.13 115.81 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 240.03 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "VBUS_DET source select: ISOUSB211 V1OK (config A)"
-			(at 240.03 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 240.03 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "A only"
-			(at 240.03 113.81 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1689b9f3-9176-555d-a6d1-b7732318d4a3")
-		)
-		(pin "2"
-			(uuid "b8a31ab0-e360-52ac-8375-5ffdc5c8064f")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 234.95 168.91 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "d2af7668-3a17-5108-90cc-ae6a5113c993")
-		(property "Reference" "R7"
-			(at 231.85 166.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 238.05 166.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 234.95 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bypass link D- (MCU end)"
-			(at 234.95 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 234.95 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 234.95 164.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2d7e94ee-e66e-503f-a108-907259deeb2f")
-		)
-		(pin "2"
-			(uuid "62218cbd-557d-5e95-bc5a-a80fb3cf85a8")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 213.36 194.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d47a9b2d-4f13-5579-97bf-b384bac7c20a")
-		(property "Reference" "#PWR33"
-			(at 215.9 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 213.36 199.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 213.36 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 213.36 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "36f47601-a911-545b-91db-537981f9d7de")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "#PWR33")
 					(unit 1)
 				)
 			)
@@ -9739,7 +8545,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 154.94 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9842,85 +8648,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 210.82 209.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dff47fef-fde3-5484-ac1c-28f39888cf49")
-		(property "Reference" "#PWR31"
-			(at 213.36 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 210.82 214.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 210.82 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2dd6b4e2-f7eb-5d71-82ae-72e3c994c833")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "#PWR31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 248.92 71.12 0)
 		(unit 1)
@@ -9997,15 +8724,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 251.12 74.39 0)
+		(property "Manufacturer_Name" "Walsin Technology"
+			(at 248.92 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0805B103K500CT"
+			(at 248.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 248.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 248.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 248.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 248.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 248.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 248.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -10080,7 +8884,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 157.48 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10260,15 +9064,92 @@
 				)
 			)
 		)
-		(property "Config" "A only"
-			(at 261.28 74.39 0)
+		(property "Manufacturer_Name" "Multicomp Pro"
+			(at 259.08 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MC0603B104K500CT"
+			(at 259.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 259.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Part Number" ""
+			(at 259.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell Price/Stock" ""
+			(at 259.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 259.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 259.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 259.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -10342,7 +9223,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 119.38 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10445,95 +9326,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 256.54 80.01 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f38902b6-4e15-5d20-a6e0-f1c877b482b2")
-		(property "Reference" "TP2"
-			(at 258.14 83.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "3V3_ISO"
-			(at 258.14 81.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 256.54 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Test pad 1.0 mm"
-			(at 256.54 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 256.54 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "aad2f9d4-b6be-57fa-a3aa-907ef175209c")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ESPUSBI2S:GND_USB")
 		(at 60.96 87.63 0)
 		(unit 1)
@@ -10589,7 +9381,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 60.96 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -10607,106 +9399,6 @@
 			(project "ESPUSBI2S"
 				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
 					(reference "#PWR2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 247.65 201.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "f478d299-1c3a-5343-a44c-d8a48ab55640")
-		(property "Reference" "R15"
-			(at 244.55 199.63 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 250.75 199.63 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 247.65 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "VBUS_DET source select: divider + buffer (config B)"
-			(at 247.65 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RK73Z2ATTD"
-			(at 247.65 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "B only"
-			(at 247.65 197.63 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fc28884b-d072-5e5d-a5f0-645c35e96163")
-		)
-		(pin "2"
-			(uuid "b04f6350-4886-5355-b579-a7405e6511ce")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -10871,86 +9563,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 214.63 153.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f80c3937-67c5-51df-a5df-e337b1f3fab6")
-		(property "Reference" "#PWR28"
-			(at 217.17 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 221.13 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 214.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5bd576c8-d96f-5e44-9bf6-a5cb54840b58")
-		)
-		(instances
-			(project "ESPUSBI2S"
-				(path "/4e8ba15a-9575-47ae-b6a2-ab0ac9268e83/86d47d33-6721-53b2-91ba-e8d83d713e6f/66e24e46-225d-5407-b0e7-70a8d0c16e7b"
-					(reference "#PWR28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ESPUSBI2S:GND_USB")
 		(at 83.82 118.11 0)
 		(unit 1)
@@ -11006,7 +9618,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND when ISOUSB211 is fitted)"
+		(property "Description" "Power symbol creates a global label with name \"GND_USB\", USB host-side ground (isolated from GND by ISOUSB211)"
 			(at 83.82 118.11 0)
 			(hide yes)
 			(show_name no)

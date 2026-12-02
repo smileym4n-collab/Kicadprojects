@@ -13,7 +13,7 @@
 		(comment 2 "Schematic for review - PCB NOT routed, hardware NOT verified")
 	)
 	(lib_symbols)
-	(text "Grounds: GND (standard symbol) = local / audio ground.  GND_USB = USB host-side ground (separate net when the isolator is fitted).\nRails 3V3_CLK and 3V3_ISO stay inside their sheets.  Only GND and GND_USB are global nets."
+	(text "Grounds: GND (standard symbol) = local / audio ground.  GND_USB = USB host-side ground (isolated from GND by the ISOUSB211).\nRails 3V3_CLK and 3V3_ISO stay inside their sheets.  Only GND and GND_USB are global nets."
 		(exclude_from_sim no)
 		(at 20.32 19.05 0)
 		(effects
@@ -319,16 +319,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 76.2) (xy 40.64 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae444245-e975-518b-9b75-97afcc1c590b")
-	)
-	(wire
-		(pts
 			(xy 228.6 66.04) (xy 254 66.04)
 		)
 		(stroke
@@ -546,16 +536,6 @@
 			(justify right bottom)
 		)
 		(uuid "996003b7-df4d-5b11-b7cd-c39953c7e66c")
-	)
-	(label "3V3_MCU"
-		(at 40.64 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9bedf6e5-2eac-5677-b5da-ef544a3b41c0")
 	)
 	(label "5V_IN"
 		(at 182.88 134.62 180)
@@ -857,16 +837,6 @@
 		(pin "5V_IN" input
 			(at 45.72 71.12 180)
 			(uuid "f3a90abd-2614-594e-b454-deface062c44")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "3V3_MCU" input
-			(at 45.72 76.2 180)
-			(uuid "9669eef2-c821-54b4-a5d4-6e9b33333437")
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -63,11 +63,11 @@ Connector pin-outs are unchanged: J1 (GND, GND, LRCK, DATA, BCLK, MCLK), J2 (RX,
 | Was | Now | Reason |
 |---|---|---|
 | ESP32-S3-WROOM-1U-N16R8 | ESP32-S3-PICO-1-N8R2 | requested |
-| 74LVC1G157GW + 5PB1102PGGK | Si53307-B-GM | requested |
+| 74LVC1G157GW + 5PB1102PGGK | ~~Si53307-B-GM~~ → 74LVC1G157GW + LMK1C1102APWR (2026-12-01, §14) | requested; Si53307 not obtainable |
 | ASE-series oscillators | ASELJ-E-22.5792MHZ-L-R-T, ASELJ-E-24.576MHZ-L-R-T | requested |
 | LD1117S33 (one rail for everything) | AP7361C-33SP-13 (`3V3_MCU`), TPS7A2033PDBVR (`3V3_CLK`), TPS7A2033PDBVR (`3V3_ISO`) | requested |
-| — | ISOUSB211DPR + 0R bypass + ground bridge | requested |
-| 100k/100k VBUS divider straight into GPIO13 | Config A: ISOUSB211 `V1OK`. Config B: 33k/47k divider + 74LVC1G17 | see §6 |
+| — | ISOUSB211DPR, always fitted (bypass option removed 2026-11-30, §13) | requested |
+| 100k/100k VBUS divider straight into GPIO13 | ISOUSB211 `V1OK` | see §6 |
 | C8 220 µF on 3V3 | removed | 22 µF MLCC specified for the AP7361C output; nothing on the new rail needs the reservoir |
 | HandSolder passive footprints | standard 1608 / 2012 / 3216 metric footprints | compact board; same packages |
 
@@ -76,46 +76,36 @@ Additions that were not in the original and not explicitly requested — please 
 1. **MUTE pull-up 2k2 to 3V3_MCU** (R40). The original had none, so MUTE was pulled low by the LED during reset, i.e. un-muted. With the LED and its 2k2 fitted the header sits at about 2.6 V in reset; without the LED it is 3.3 V.
 2. **10k pull-downs on F0–F3** (R42/44/46/48), so the code is 0000 during reset instead of floating at an LED forward voltage.
 3. **499R in U0TXD** (R20), per the Espressif guideline.
-4. **22R at each oscillator output** (R24/R26), the `Rs` in Si5330x Fig. 2.2. Marked tune.
-5. **SFOUT strap footprints to GND** (R34/R36, DNP), so the output drive strength can be changed on the bench.
-6. **74LVC1G17** in the non-isolated VBUS detector (one in stock, low stock).
+4. **22R at each oscillator output** (R24/R26), the `Rs` in Si5330x Fig. 2.2. Marked tune. Kept as source termination into the 74LVC1G157 (§14).
+5. ~~**SFOUT strap footprints to GND** (R34/R36, DNP)~~ — removed with the Si53307 (§14).
+6. ~~**74LVC1G17** in the non-isolated VBUS detector~~ — removed with the bypass option (§13).
 
 Decisions that differ from the starting values in the brief:
 
-- **MCLK series resistors are 33R, not 22R.** Si5330x Table 2.7 recommends 33R for the 12/18/24 mA LVCMOS settings (0R for 6 mA). The straps select 12 mA (SFOUT = 1,1), which is the setting the datasheet's LVCMOS jitter figures are specified at.
-- **One shared VDD/2 divider (1k/1k + 100n) biases both CLK0b and CLK1b.** Fig. 2.2 shows one divider per input. A shared, bypassed reference is how the family's own VREF pin is used, but it is a deviation; splitting it costs two resistors and a capacitor.
+- ~~**MCLK series resistors are 33R, not 22R.** Si5330x Table 2.7 recommends 33R for the 12/18/24 mA LVCMOS settings (0R for 6 mA). The straps select 12 mA (SFOUT = 1,1), which is the setting the datasheet's LVCMOS jitter figures are specified at.~~ Superseded: 22R (§11), Si53307 removed (§14).
+- ~~**One shared VDD/2 divider (1k/1k + 100n) biases both CLK0b and CLK1b.** Fig. 2.2 shows one divider per input. A shared, bypassed reference is how the family's own VREF pin is used, but it is a deviation; splitting it costs two resistors and a capacitor.~~ Moot: no differential-input buffer any more (§14).
 - **No ferrite bead in VBUS** (TI shows one as optional).
 - **USB D+/D− capacitor footprints to ground at the MCU are not provided** (Espressif suggests reserving them; the original board works without).
 
 ---
 
-## 3. Population tables
+## 3. Population table
 
-Config A = isolated (as drawn). Config B = non-isolated. Never mix the two link sets.
+One build only: the ISOUSB211 is always fitted. The non-isolated bypass option (Config B) was removed on 2026-11-30 (§13).
 
-| Parts | Function | A (isolated) | B (non-isolated) |
-|---|---|---|---|
-| U1 | ISOUSB211DPR | FIT | DNP |
-| C2, C3 | VBUS1/VCC1 decoupling 4u7, 100n | FIT | DNP |
-| C4 | V3P3V1 100n | FIT | DNP |
-| C5–C10 | V1P8V1 2u2/100n/10n ×2 | FIT | DNP |
-| C11, C12 | VBUS2/V3P3V2/VCC2 100n, 1u | FIT | DNP |
-| C15–C20 | V1P8V2 10n/100n/2u2 ×2 | FIT | DNP |
-| U3, C13, C14 | 3V3_ISO regulator, 10u out, 4u7 in | FIT | DNP |
-| R1, R2 | 0R links, connector → UD−/UD+ | FIT | DNP |
-| R3, R4 | 0R links, DD−/DD+ → MCU | FIT | DNP |
-| R11 | 0R, V1OK → VBUS_DET | FIT | DNP |
-| R5, R6 | 0R bypass links, connector end | DNP | FIT |
-| R7, R8 | 0R bypass links, MCU end | DNP | FIT |
-| R9, R10 | 0R ground bridge GND_USB ↔ GND | DNP | FIT |
-| R13, R14, C21 | VBUS divider 33k / 47k, 10n | DNP | FIT |
-| U4, C22 | 74LVC1G17 + 100n | DNP | FIT |
-| R15 | 0R, buffer → VBUS_DET | DNP | FIT |
-| U2, C1, R12 | USBLC6-2SC6, VBUS 100n, VBUS_DET pull-down 100k | FIT | FIT |
-| R34, R36 | SFOUT strap-low options | DNP | DNP |
-| everything else | | FIT | FIT |
+| Parts | Function | Fit |
+|---|---|---|
+| U1 | ISOUSB211DPR | FIT |
+| C2, C3 | VBUS1/VCC1 decoupling 4u7, 100n | FIT |
+| C4 | V3P3V1 100n | FIT |
+| C5–C10 | V1P8V1 2u2/100n/10n ×2 | FIT |
+| C11, C12 | VBUS2/V3P3V2/VCC2 100n, 1u | FIT |
+| C15–C20 | V1P8V2 10n/100n/2u2 ×2 | FIT |
+| U3, C13, C14 | 3V3_ISO regulator, 10u out, 4u7 in | FIT |
+| U2, C1, R12 | USBLC6-2SC6, VBUS 100n, VBUS_DET pull-down 100k | FIT |
+| everything else | | FIT |
 
-USB VBUS is not connected to the local 5 V rail in either configuration.
+USB VBUS is not connected to the local 5 V rail. GND_USB and GND are joined nowhere on the board.
 
 ISOUSB211 pin configuration (Fig. 8-6, checked pin by pin): VBUS1 + VCC1 = USB VBUS; V3P3V1 = internal LDO output, 100n; V1P8V1 pins 4 and 11 joined, 2u2 + 100n + 10n at each; VBUS2 + V3P3V2 + VCC2 = 3V3_ISO; V1P8V2 pins 25 and 18 joined, same decoupling; CDPENZ1 → V3P3V1 and CDPENZ2 → 3V3_ISO (charging-port advertising off); EQ10/EQ11 → GND_USB, EQ20/EQ21 → GND (no equalisation, short traces); V2OK unused; NC pins open.
 
@@ -129,15 +119,14 @@ Input taken as 5.25 V worst case, 5.0 V typical.
 
 | Load | Typ | Max / bound | Source |
 |---|---:|---:|---|
-| Si53307 core IDD | 65 mA | 100 mA | Table 3.3 |
-| Si53307 LVCMOS outputs (Q0, Q0b, Q1, Q1b all toggle) | ~5 mA | 80 mA | Datasheet gives 20 mA per output at 200 MHz/5 pF; ~5 mA is a C·V·f estimate at 24.576 MHz with ~15 pF |
+| LMK1C1102A (U9) | ~5 mA | 40 mA | Typ is an estimate at 24.576 MHz with ~15 pF per output (C·V·f plus internal); 40 mA is the datasheet max at 100 MHz, 5 pF, 3.3 V |
+| 74LVC1G157 (U8) | ~2 mA | 5 mA | C·V·f estimate, one LVCMOS load |
 | 2 × ASELJ | 10 mA | 20 mA | 5 typ / 10 max each at 3.3 V |
-| VDD/2 divider, pull-ups | 2 mA | 2 mA | |
-| **Total** | **~82 mA** | **~202 mA** | |
+| Pull-ups / pull-down (R23, R25, R31, R32) | 1 mA | 1 mA | |
+| **Total** | **~18 mA** | **~66 mA** | |
 
-- Typical: (5.0 − 3.3) × 0.082 = 0.14 W → +26 °C.
-- Upper bound: (5.25 − 3.3) × 0.202 = 0.39 W → +74 °C. That is Tj ≈ 99 °C at 25 °C ambient and ≈ 124 °C at 50 °C, against a 125 °C limit.
-- **Flag:** inside the 300 mA rating, but the bound has no thermal margin in a warm enclosure. The bound uses the 200 MHz output figure, which overstates a 24.576 MHz clock several-fold; a more realistic maximum (100 + 8 + 20 + 2 = 130 mA) gives 0.25 W, +47 °C. Measure the rail current and regulator temperature on the first board. Both oscillators running continuously is included.
+- Typical: (5.0 − 3.3) × 0.018 = 0.03 W → +6 °C.
+- Upper bound: (5.25 − 3.3) × 0.066 = 0.13 W → +24 °C. Comfortable; the thermal flag that applied to the Si53307 (up to 0.39 W) no longer applies. Still measure the rail current on the first board.
 - Capacitors: 10 µF/10 V X7R 2012 derates to roughly 6–7 µF at 3.3 V; the device needs ≥ 0.47 µF effective and accepts up to 200 µF. 4.7 µF/16 V 2012 at 5 V is roughly 3 µF effective against a recommended ≥ 0.47 µF. Check the actual DC-bias curve of the parts bought.
 
 ### 3V3_ISO — TPS7A2033PDBVR (config A only)
@@ -158,10 +147,12 @@ Input taken as 5.25 V worst case, 5.0 V typical.
 
 ## 5. Clocking
 
-- Y1 22.5792 MHz → CLK0, Y2 24.576 MHz → CLK1. `CLK_SEL` LOW = CLK0, with a 10k pull-down: same polarity as the original (GPIO7 LOW = 22.5792 MHz), so `AUDIO_OSC_SELECT_INVERT` stays off.
-- Q0 → 33R → ESP32 GPIO15 (external MCLK in). Q1 → 33R → J1 pin 6. Outputs are not paralleled. Q0b and Q1b are left open as the datasheet requires; in LVCMOS mode they still toggle.
-- OE is pulled up (always enabled). Oscillator OE pins are pulled up with 10k (always running).
-- The mux is glitchless, but its output stops low for up to three cycles of the new clock while switching, and `CLK_SEL` must not be toggled faster than 1/250 of the slower input. The firmware's existing mute → switch → 500 ms settle → reconfigure sequence covers this.
+- Y1 22.5792 MHz → R24 → U8 I0; Y2 24.576 MHz → R26 → U8 I1. U8 is a 74LVC1G157GW 2:1 mux. `CLK_SEL` (GPIO7) drives S: LOW = I0 = 22.5792 MHz, with the R31 10k pull-down. That is the same polarity as the original board, so `AUDIO_OSC_SELECT_INVERT` stays off.
+- U8 Y → U9 CLKIN directly (one short on-board load, no series resistor). U9 is an LMK1C1102APWR 1:2 LVCMOS buffer.
+- U9 Y0 → R29 22R → ESP32 GPIO15 (external MCLK in). U9 Y1 → R30 22R → J1 pin 6. Outputs are not paralleled. U9 output impedance is 50 Ω typ at 3.3 V, so 22R is a starting value to tune.
+- U9 1G is pulled up by R32 10k (always enabled). 1G has an internal 300k pull-down, and 1G low drives both outputs low (not Hi-Z), so R32 must be fitted. U9 pins 5 and 7 are NC on the 1102A. Oscillator OE pins are pulled up with 10k (always running).
+- **The 74LVC1G157 is not glitch-free.** Changing S while clocks run can produce a runt pulse on MCLK. Change `CLK_SEL` only with I2S muted. The firmware's existing mute → switch → 500 ms settle → reconfigure sequence is the one used on the original 74LVC1G157 + 5PB1102 board.
+- Same TSSOP-8 pinout for U9 (TI SNAS947 Table 5-1; TI states the family is pin-compatible with CDCLVC110x): LMK1C1102PWR, CDCLVC1102PW (2.5/3.3 V only, 85 °C), and the original Renesas 5PB1102PGGK (end-of-life notice; one in stock).
 - Test pads: both oscillator outputs (after their series resistor), selected MCLK, CLK_SEL, 3V3_CLK. The pads on the oscillator lines add capacitance to clock nets; keep them small and adjacent in layout, or omit after bring-up.
 
 ---
@@ -172,19 +163,11 @@ GPIO thresholds (PICO-1 datasheet): VIH ≥ 0.75 × VDD, VIL ≤ 0.25 × VDD.
 
 **The original 100k/100k divider is marginal.** It gives 2.5 V at 5.0 V and 2.2 V at 4.4 V, against a VIH of 2.48 V at VDD = 3.3 V. It works on the bench because real thresholds sit near mid-rail, but it is not guaranteed.
 
-Config A — `V1OK`:
+`V1OK` (U1 pin 23) drives VBUS_DET directly:
 - High only when VBUS1 is above its UVLO (rising threshold 4.0 V, falling 3.6 V per the table) and the side-1 1.8 V rail is up. Push-pull, VOH ≥ V3P3V2 − 0.2 V at 3 mA, powered from 3V3_ISO, which comes up and goes down with 3V3_MCU, so there is no back-feed path.
 - When side 1 is unpowered the DD± pins go high-impedance, so the MCU also sees the bus disappear.
-- Conclusion: V1OK is suitable and no optocoupler is fitted. **Not specified by TI:** V1OK response time and behaviour during a slow VBUS ramp. Verify attach/detach on the bench before deleting the option of an opto from your mind entirely.
-
-Config B — divider + Schmitt buffer:
-- 33k/47k (ratio 0.588): 4.35 V → 2.56 V, 5.5 V → 3.23 V at the buffer input.
-- SN74LVC1G17 at 3 V: VT+ 1.48–1.92 V, VT− 0.89–1.2 V. Referred to VBUS: detects present by about 3.3–3.6 V rising, releases by about 1.5–2.0 V falling.
-- The buffer has Ioff and 5.5 V-tolerant inputs, so nothing is injected into 3V3_MCU when local power is off. The MCU sees a clean logic level.
-- The divider returns to local GND, which is correct only because the ground bridge is fitted in this configuration. R13 (33k) is the part that physically bridges the barrier gap; it is DNP when isolated.
-- A plain divider straight into GPIO13 would also work and saves the IC, at the cost of about 60 µA into the unpowered MCU rail. Say if you would rather have that.
-
-Both sources are active HIGH on the same net, selected by R11 or R15. R12 (100k) holds the line low if neither is fitted.
+- R12 (100k) holds VBUS_DET low while U1 side 2 is unpowered.
+- Conclusion: V1OK is suitable and no optocoupler is fitted. **Not specified by TI:** V1OK response time and behaviour during a slow VBUS ramp. Verify attach/detach on the bench.
 
 ---
 
@@ -193,7 +176,9 @@ Both sources are active HIGH on the same net, selected by R11 or R15. R12 (100k)
 | Item | Basis | Notes |
 |---|---|---|
 | `ESP32-S3-PICO-1_LGA-56-1EP_7x7mm_P0.4mm` | Datasheet Fig. 6-1: e 0.4, b 0.20, L 0.325, EP 4.0 × 4.0 | Lands 0.20 × 0.65 mm with 0.2 mm toe outside the body; 3 × 3 paste windows (62 %); four 0.3 mm ground vias. **Espressif publishes no land pattern in this datasheet — the land extension is my choice.** |
-| `Si53307_QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm` | Datasheet Table 7.1 exactly | 2 × 2 paste openings of 0.65 mm on 0.9 mm pitch as specified |
+| ~~`Si53307_QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm`~~ | No longer used (§14); left in the project library | |
+| 74LVC1G157GW (U8) | Stock `Package_TO_SOT_SMD:SOT-363_SC-70-6` | Pins per Nexperia datasheet Rev. 7 Table 3; symbol copied from TPA3250PFFB |
+| LMK1C1102APWR (U9) | Stock `Package_SO:TSSOP-8_4.4x3mm_P0.65mm` (JEDEC MO-153 AA; TI PW) | Pins per TI SNAS947 Fig. 5-2 / Table 5-1 |
 | `Abracon_ASELJ_3.2x2.5mm` | Recommended land pattern: 1.2 × 1.0 pads, 2.2 × 1.6 pitch | Pin 1 OE, 2 GND, 3 OUT, 4 Vdd |
 | `ISOUSB211_DP0028A_SSOP-28_7.5x10.3mm_P0.65mm` | TI DP0028A-C02, IPC-7351 standard pattern: 2.0 × 0.45, 9.3 mm row centres | Differs from your existing `Custom:ISOUSB211` (2.0 × 0.40 at 8.93 mm). TI also shows an 8.2 mm-clearance variant with 1.65 mm pads. |
 | `TS026650BK100SCRD` | Copied unchanged from your `Custom.pretty` | No longer used on the schematic (switches removed, see §12); left in the project library |
@@ -235,8 +220,8 @@ Decisions for you:
 
 1. ~~MUTE/F3/F2 pin choice~~ - decided: GPIO35/36/37 (see section 1).
 2. Keep the six additions listed in §2?
-3. Shared or separate VDD/2 dividers for CLK0b/CLK1b?
-4. 74LVC1G17 detector, or a plain divider, for config B?
+3. ~~Shared or separate VDD/2 dividers for CLK0b/CLK1b?~~ Moot (§14).
+4. ~~74LVC1G17 detector, or a plain divider, for config B?~~ Moot: config B removed (§13).
 5. Keep the five LEDs on a 40 × 30 mm target? (The tactile switches have been removed, see §12.)
 6. ISOUSB211 land pattern: TI standard (as drawn) or your existing proven footprint?
 
@@ -252,13 +237,13 @@ To verify before ordering:
 To measure on the first board:
 
 13. 3V3_CLK current and regulator temperature (§4).
-14. MCLK edges at the ESP32 pin and at the DAC with 33R; try the 6 mA / 0R option if overshoot or EMI is a problem.
+14. MCLK edges at the ESP32 pin and at the DAC with R29/R30 = 22R; adjust if overshoot or EMI is a problem. Check MCLK and the DAC output across a `CLK_SEL` change (U8 is not glitch-free, §5).
 15. Spur at the unselected oscillator frequency on MCLK (both oscillators run continuously).
 16. V1OK timing on attach, detach and host suspend.
-17. Enumeration in both configurations, and with local power applied before and after USB.
+17. Enumeration with local power applied before and after USB.
 18. MUTE level at the DAC during reset with your XMOS-side input loading.
 
-Layout items carried forward (not started): 90 Ω pair geometry on the JLCPCB stack-up, barrier gap on all four layers under U1, where R5/R6 and R13 straddle the gap, ground-bridge position next to the USB pair, decoupling placement for the 1.8 V pins (TI recommends 1005-metric parts on the top layer without vias; 1608 are drawn), thermal copper for U6 and U7, shield/chassis strategy.
+Layout items carried forward (not started): 90 Ω pair geometry on the JLCPCB stack-up, barrier gap on all four layers under U1 (nothing crosses it except U1), decoupling placement for the 1.8 V pins (TI recommends 1005-metric parts on the top layer without vias; 1608 are drawn), thermal copper for U6 and U7, shield/chassis strategy.
 
 ---
 
@@ -289,7 +274,7 @@ From stock:
 | USBLC6-2SC6 | U2 | — | SOT-23-6 | 5 | none |
 | 74LVC1G17 | U4 (config B only) | — | SOT-23-5 | 1 | none |
 
-Still to buy: ESP32-S3-PICO-1-N8R2, Si53307-B-GM, both ASELJ oscillators, AP7361C-33SP-13, ISOUSB211DPR (stock is 0), EMK316BB7226ML-T (22 µF). JST XH connectors and plain pin headers are not tracked in the inventory.
+Still to buy: ESP32-S3-PICO-1-N8R2, LMK1C1102APWR (was Si53307-B-GM, §14; U8 74LVC1G157GW is in stock), both ASELJ oscillators, AP7361C-33SP-13, ISOUSB211DPR (stock is 0), EMK316BB7226ML-T (22 µF). JST XH connectors and plain pin headers are not tracked in the inventory.
 
 Points to note:
 
@@ -312,3 +297,48 @@ SW1 (RESET) and SW2 (BOOT) are deleted to save board area (2 × 6 × 6 mm tactil
 - In the isolated build the ESP is powered from the local 5 V input, so "power cycle" means that supply, not the USB cable.
 - GPIO0 keeps its 10k pull-up (R17). J7 must not be left shunted in normal use.
 - No firmware change. Not bench tested.
+
+## 13. Bypass option removed — ISOUSB211 always fitted (2026-11-30)
+
+The board is now isolated-only. Schematic changes (pre-change copy: `ESPUSBI2S-backups/before-isousb-only-cleanup-2026-11-30.zip`):
+
+- R5–R10 (0R bypass links and GND_USB ↔ GND bridge) and TP1/TP2 had already been deleted in the working copy before this pass.
+- Deleted the non-isolated VBUS detector: R13 33k, R14 47k, C21 10n, U4 74LVC1G17, C22 100n, R15 0R, their ground symbols and the `74xGxx:74LVC1G17` cached symbol.
+- Deleted the config-select 0R links R1, R2 (USBLC6 → UD±), R3, R4 (DD± → MCU) and R11 (V1OK → VBUS_DET); each replaced by a direct wire. No 0R stubs remain on D+/D−.
+- `3V3_MCU` is no longer used on USB_INTERFACE (it fed only U4/C22): its hierarchical label, the matching sheet pin on `USB_AUDIO_UAC2` and the parent label stub are removed.
+- "A only" / "B only" `Config` fields removed from all parts; config A/B notes on the root, block and USB sheets rewritten; GND_USB symbol description updated in the sheets and in `ESPUSBI2S.kicad_sym`.
+- Netlist compared before/after: the only connectivity changes are the five links becoming direct connections and the removed parts. ERC: 0 errors, 1 warning (the existing J4 `USB_B` lib_symbol_mismatch).
+- The §11 inventory rows for U4, R13/R14 and C21 no longer apply. The 74LVC1G17 in stock is free again.
+
+**PCB not updated.** `ESPUSBI2S.kicad_pcb` still has R1–R11, R13–R15, U4, C21, C22 and some routing through them. Run Update PCB from Schematic and reroute the USB pairs through the gaps the removed links leave. `docs/ESPUSBI2S_rev2_schematic.pdf`, `BOM_rev2.csv` and `ERC_rev2.rpt` predate this change.
+
+## 14. Si53307 replaced by 74LVC1G157 + LMK1C1102A (2026-12-01)
+
+The Si53307-B-GM could not be bought. The clock block now uses the original board's arrangement: a 2:1 mux followed by a 1:2 fan-out buffer. The 5PB1102PGGK is under a Renesas end-of-life notice, so U9 is the TI LMK1C1102APWR in the same TSSOP-8 pinout. Mouser UK showed 528 in stock on 2026-12-01, while the LMK1C1102PWR was not due until 14 December. Pre-change copy: `ESPUSBI2S-backups/before-clock-buffer-swap-2026-12-01.zip`.
+
+- U8 is now a 74LVC1G157GW (SOT363). It keeps U8's UUID, so Update PCB from Schematic treats it as a footprint change. U9 LMK1C1102APWR is new.
+- Removed (Si53307 only): C34 1u, C40 100n, R27/R28 1k (VDD/2 bias), R33–R36 0R (SFOUT straps), and their ground symbols.
+- Reused: C35 100n at U8 VCC; C36 100n + C37 1u at U9 VDD; R29/R30 22R at the U9 outputs; R31 10k `CLK_SEL` pull-down; R32 10k, now the U9 1G pull-up.
+- The `MCLK_ESP`, `MCLK_DAC` and `CLK_SEL` hierarchical labels were moved on the sheet but keep their names and UUIDs. The parent sheet is unchanged.
+- New symbols in `ESPUSBI2S.kicad_sym`: `74LVC1G157` (copied from TPA3250PFFB) and `LMK1C1102A` (from TI SNAS947). The `Si53307-B-GM` symbol and footprint are left in the project libraries.
+- Netlist checked after the change: Y1→R24→U8.3 (I0), Y2→R26→U8.1 (I1), CLK_SEL→U8.6 (S) + R31, U8.4 (Y)→U9.1 (CLKIN), R32→U9.2 (1G), U9.3 (Y0)→R29→MCLK_ESP, U9.8 (Y1)→R30→MCLK_DAC, U8.5/U9.6 on 3V3_CLK, U8.2/U9.4 on GND, U9.5/U9.7 unconnected. ERC: 0 errors, 1 warning (the existing J4 `USB_B` lib_symbol_mismatch).
+- 3V3_CLK load falls from ~82 mA typ to an estimated ~18 mA (§4).
+
+**PCB not updated.** `ESPUSBI2S.kicad_pcb` still has the Si53307 footprint at U8 and C34, C40, R27, R28, R33–R36, plus traces on the old U8 Q0/Q1/OE nets and on 3V3_CLK. Run Update PCB from Schematic, then place U8 (SOT363) and U9 (TSSOP-8) and reroute the clock block. `docs/ESPUSBI2S_rev2_schematic.pdf`, `BOM_rev2.csv` and `ERC_rev2.rpt` predate this change.
+
+Not bench tested.
+
+## 15. Manufacturer fields from inventory (2026-12-01)
+
+Every fitted part now has `Manufacturer_Name` and `Manufacturer_Part_Number` fields, matched against the inventory. The existing `MPN` field was kept and set to the same value. Pre-change copy: `ESPUSBI2S-backups/before-mfr-fields-2026-12-01-1911.zip`. Netlist unchanged; ERC unchanged (J4 `USB_B` warning only).
+
+Changed from the earlier drafts:
+
+- **U1 → ISOUSB211DPRQ1** (2 on order). This is the automotive-qualified grade of the ISOUSB211DPR, in the same DP SSOP-28 package with the same pinout. The value is changed too, and the symbol is unchanged.
+- **C24 → Murata GRM31CZ71C226ME15L** (22 µF, 16 V, X7R, 3216 metric; 2 in stock). This replaces EMK316BB7226ML-T, which is not in stock and has the same rating.
+- **J1 / J3:** JST B6B-XH-A(LF)(SN) / B2B-XH-A(LF)(SN) (not in inventory). **J4:** Same Sky UJ2-B-HR-G-TH (1 in stock). Its land pattern was not checked against the Same Sky datasheet; the footprint is the standard USB-B pattern.
+- J2, J6 and J7 are left generic (2.54 mm header strip).
+
+Still to buy: AP7361C-33SP-13, JST XH headers (unless held untracked), header strip. On order: ESP32-S3-PICO-1-N8R2, ISOUSB211DPRQ1, LMK1C1102APWR, both ASELJ oscillators.
+
+Run Update PCB from Schematic to carry the fields and the U1 value onto the board.
