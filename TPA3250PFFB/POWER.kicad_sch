@@ -4236,7 +4236,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_SwitchedCapacitor:LTC3260xMSE"
+		(symbol "Regulator_SwitchedCapacitor:LTC3260xDE"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4252,7 +4252,7 @@
 					)
 				)
 			)
-			(property "Value" "LTC3260xMSE"
+			(property "Value" "LTC3260xDE"
 				(at 0.254 26.924 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4262,7 +4262,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_SO:MSOP-16-1EP_3x4.039mm_P0.5mm_EP1.651x2.845mm"
+			(property "Footprint" "Package_DFN_QFN:DFN-14-1EP_3x4mm_P0.5mm_EP1.7x3.3mm"
 				(at 0 -38.354 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4284,7 +4284,7 @@
 					)
 				)
 			)
-			(property "Description" "Low Noise Dual Supply Inverting Charge Pump with both positive and negative LDO regulators, V_{IN} range 4.5V to 32V, 50 mA LDO output current, MSOP-16"
+			(property "Description" "Low Noise Dual Supply Inverting Charge Pump with both positive and negative LDO regulators, V_{IN} range 4.5V to 32V, 50 mA LDO output current, DFN-14-1EP"
 				(at 0 -41.148 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4306,7 +4306,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MSOP*1EP*3x4.039mm*P0.5mm*EP1.651x2.845mm*"
+			(property "ki_fp_filters" "DFN*1EP*3x4mm*P0.5mm*EP1.7x3.3mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4317,7 +4317,7 @@
 					)
 				)
 			)
-			(symbol "LTC3260xMSE_1_1"
+			(symbol "LTC3260xDE_1_1"
 				(rectangle
 					(start -7.62 25.4)
 					(end 7.62 -25.4)
@@ -4455,44 +4455,6 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -2.54 -25.4 90)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 0 -25.4 90)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin passive line
 					(at -10.16 -12.7 0)
 					(length 2.54)
@@ -4503,7 +4465,7 @@
 							)
 						)
 					)
-					(number "10"
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4521,7 +4483,7 @@
 							)
 						)
 					)
-					(number "11"
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4539,7 +4501,7 @@
 							)
 						)
 					)
-					(number "12"
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4557,7 +4519,7 @@
 							)
 						)
 					)
-					(number "13"
+					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4575,7 +4537,7 @@
 							)
 						)
 					)
-					(number "14"
+					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4593,7 +4555,7 @@
 							)
 						)
 					)
-					(number "15"
+					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4611,7 +4573,7 @@
 							)
 						)
 					)
-					(number "16"
+					(number "14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4629,7 +4591,7 @@
 							)
 						)
 					)
-					(number "17"
+					(number "15"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4664,6 +4626,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "06c58818-1b7a-4381-a15f-ee2e3ce4ace7")
+	)
+	(junction
+		(at 316.23 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0aff46d8-fcf7-415a-bfa0-455bb044c16e")
 	)
 	(junction
 		(at 175.26 248.92)
@@ -4750,6 +4718,12 @@
 		(uuid "398022ab-354a-470e-864b-2b1fbbd7b5a2")
 	)
 	(junction
+		(at 264.16 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3add3752-6497-4f45-beb5-3398d1c3fe2a")
+	)
+	(junction
 		(at 284.48 179.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4760,6 +4734,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d4bf8d3-40a9-4d5a-9844-85861f5d62c8")
+	)
+	(junction
+		(at 306.07 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f7d2d1e-3789-42ab-8ef5-8b7cc688ec76")
 	)
 	(junction
 		(at 276.86 171.45)
@@ -4792,6 +4772,12 @@
 		(uuid "514250e0-afb2-4194-9be7-75b48599bc04")
 	)
 	(junction
+		(at 306.07 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5575bbeb-808d-458b-9032-5ed626b63ec9")
+	)
+	(junction
 		(at 330.2 223.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4808,6 +4794,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5df629fc-24c9-4b95-a12a-b2a039de653c")
+	)
+	(junction
+		(at 306.07 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f5f892b-7c32-4b4f-bd0e-be9ea1e46cbd")
 	)
 	(junction
 		(at 137.16 132.08)
@@ -4846,10 +4838,22 @@
 		(uuid "6d3a87dd-74b8-4db3-828f-313d61d050c6")
 	)
 	(junction
+		(at 262.89 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e0a613e-4ba4-448b-bae2-40b3060db3b1")
+	)
+	(junction
 		(at 90.17 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e578d67-8f44-4baf-8dc5-200045439ad9")
+	)
+	(junction
+		(at 264.16 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e63b486-555c-4b78-b203-dee238379904")
 	)
 	(junction
 		(at 97.79 238.76)
@@ -4862,6 +4866,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f43d5eb-17ff-4432-a18a-945857c47991")
+	)
+	(junction
+		(at 313.69 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82bce691-a80a-40c1-99b8-f16dce0c04ab")
 	)
 	(junction
 		(at 177.8 60.96)
@@ -4990,6 +5000,12 @@
 		(uuid "cbef1c3e-c843-4bd4-96eb-4edd824f1fe2")
 	)
 	(junction
+		(at 306.07 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc1b33a8-bc15-4227-8fc4-805be70d31c0")
+	)
+	(junction
 		(at 128.27 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5056,6 +5072,12 @@
 		(uuid "e9b16684-6bba-4ddc-8dfd-d311b048b27b")
 	)
 	(junction
+		(at 264.16 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb887b86-ef86-4b3b-a35b-8386049c09f4")
+	)
+	(junction
 		(at 166.37 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5100,6 +5122,17 @@
 	)
 	(wire
 		(pts
+			(xy 264.16 104.14)
+			(xy 264.16 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05bf8ddf-7feb-4b14-ac69-bdffb21134e3")
+	)
+	(wire
+		(pts
 			(xy 96.52 142.24)
 			(xy 96.52 143.51)
 		)
@@ -5108,6 +5141,17 @@
 			(type default)
 		)
 		(uuid "06302b33-7ca7-443e-a25f-d211744ff030")
+	)
+	(wire
+		(pts
+			(xy 264.16 109.22)
+			(xy 264.16 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06c928ab-f8da-467a-9e8e-61d96e348874")
 	)
 	(wire
 		(pts
@@ -5185,6 +5229,17 @@
 			(type default)
 		)
 		(uuid "0bc04684-1294-43e3-a38b-41bbeded2936")
+	)
+	(wire
+		(pts
+			(xy 290.83 93.98)
+			(xy 306.07 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c21f9fa-ad24-4641-a104-e3ff459963a1")
 	)
 	(wire
 		(pts
@@ -5276,6 +5331,17 @@
 	)
 	(wire
 		(pts
+			(xy 306.07 139.7)
+			(xy 313.69 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12adc324-cfea-47ca-b000-06556bf82985")
+	)
+	(wire
+		(pts
 			(xy 124.46 185.42)
 			(xy 140.97 185.42)
 		)
@@ -5284,6 +5350,17 @@
 			(type default)
 		)
 		(uuid "12bc552a-ecae-4bf4-93d5-4e38a0a6bcbb")
+	)
+	(wire
+		(pts
+			(xy 264.16 93.98)
+			(xy 270.51 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "186a9b3e-eaad-4d01-b749-65827e1fc4fd")
 	)
 	(wire
 		(pts
@@ -5438,6 +5515,17 @@
 			(type default)
 		)
 		(uuid "28b71352-8aa6-422e-97f0-0aae56644479")
+	)
+	(wire
+		(pts
+			(xy 265.43 139.7)
+			(xy 270.51 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "292fdc80-74c1-4ed6-8c56-1ed80a970261")
 	)
 	(wire
 		(pts
@@ -5727,6 +5815,17 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 116.84)
+			(xy 262.89 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4253e810-f064-46e5-a8da-635e9e5fa089")
+	)
+	(wire
+		(pts
 			(xy 179.07 223.52)
 			(xy 175.26 223.52)
 		)
@@ -5760,6 +5859,17 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 116.84)
+			(xy 293.37 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "473b34e4-acc0-46f9-ab7c-383ed3e9aa4d")
+	)
+	(wire
+		(pts
 			(xy 35.56 236.22)
 			(xy 44.45 236.22)
 		)
@@ -5779,6 +5889,17 @@
 			(type default)
 		)
 		(uuid "47b78a32-dc12-46d1-b798-f81cf1ed0cde")
+	)
+	(wire
+		(pts
+			(xy 316.23 93.98)
+			(xy 321.31 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48f8bcd6-1703-4e5e-9894-59db165ab6af")
 	)
 	(wire
 		(pts
@@ -5878,6 +5999,17 @@
 			(type default)
 		)
 		(uuid "4fc8775f-f3ce-420f-a887-05523a15ca8a")
+	)
+	(wire
+		(pts
+			(xy 306.07 129.54)
+			(xy 306.07 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5238a10b-24e5-46cc-9c73-b7bde44edb3d")
 	)
 	(wire
 		(pts
@@ -6002,6 +6134,17 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 124.46)
+			(xy 250.19 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59b6906c-eb3c-4f1f-9864-b547b487950e")
+	)
+	(wire
+		(pts
 			(xy 140.97 182.88)
 			(xy 128.27 182.88)
 		)
@@ -6046,6 +6189,17 @@
 	)
 	(wire
 		(pts
+			(xy 313.69 129.54)
+			(xy 313.69 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d6cc0d5-ea9a-446c-a99c-d1b0b6932def")
+	)
+	(wire
+		(pts
 			(xy 201.93 267.97)
 			(xy 201.93 270.51)
 		)
@@ -6087,6 +6241,17 @@
 			(type default)
 		)
 		(uuid "623f321e-9619-48de-966e-a41254e532b5")
+	)
+	(wire
+		(pts
+			(xy 264.16 101.6)
+			(xy 264.16 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62c9e21b-226d-4f44-93fc-6efd30349b0c")
 	)
 	(wire
 		(pts
@@ -6200,6 +6365,17 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 139.7)
+			(xy 306.07 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "701cd1ad-ae07-4a96-9b61-dbc156c966b9")
+	)
+	(wire
+		(pts
 			(xy 186.69 248.92)
 			(xy 227.33 248.92)
 		)
@@ -6299,6 +6475,17 @@
 	)
 	(wire
 		(pts
+			(xy 306.07 101.6)
+			(xy 306.07 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "773c3f0a-c9b8-4452-9de0-f95f06f1be02")
+	)
+	(wire
+		(pts
 			(xy 254 194.31)
 			(xy 256.54 194.31)
 		)
@@ -6307,6 +6494,17 @@
 			(type default)
 		)
 		(uuid "777f5523-7368-4875-8eb1-e8b4b1e0fe45")
+	)
+	(wire
+		(pts
+			(xy 321.31 93.98)
+			(xy 321.31 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a0ce6fa-a8c9-411e-bac0-9afc62d68f9c")
 	)
 	(wire
 		(pts
@@ -6398,6 +6596,28 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 124.46)
+			(xy 320.04 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7efe0881-d82d-4f20-a48f-7685a8427fb0")
+	)
+	(wire
+		(pts
+			(xy 290.83 129.54)
+			(xy 306.07 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f73a98a-a132-4f5b-8424-010cb3da3103")
+	)
+	(wire
+		(pts
 			(xy 128.27 198.12)
 			(xy 128.27 213.36)
 		)
@@ -6406,6 +6626,17 @@
 			(type default)
 		)
 		(uuid "7fc4509e-7ebf-4cda-9be0-2e9577661eb8")
+	)
+	(wire
+		(pts
+			(xy 306.07 93.98)
+			(xy 316.23 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fdd6b8a-38fb-4a26-aa8c-34996122b347")
 	)
 	(wire
 		(pts
@@ -6552,6 +6783,28 @@
 	)
 	(wire
 		(pts
+			(xy 313.69 139.7)
+			(xy 318.77 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a6ec9d7-a338-4520-9e40-475a7a336f65")
+	)
+	(wire
+		(pts
+			(xy 270.51 129.54)
+			(xy 265.43 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aa3eb1a-82e9-47cd-881f-015cf3d26513")
+	)
+	(wire
+		(pts
 			(xy 298.45 171.45)
 			(xy 298.45 204.47)
 		)
@@ -6695,6 +6948,17 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 139.7)
+			(xy 318.77 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "930eaa8a-80dd-4c38-abce-c67af7f9f7f3")
+	)
+	(wire
+		(pts
 			(xy 69.85 241.3)
 			(xy 67.31 241.3)
 		)
@@ -6703,6 +6967,17 @@
 			(type default)
 		)
 		(uuid "947b80f0-413d-4a18-bdbc-540be2b8f8d4")
+	)
+	(wire
+		(pts
+			(xy 270.51 116.84)
+			(xy 262.89 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95f15feb-a04d-4dde-9431-46a036db5295")
 	)
 	(wire
 		(pts
@@ -6791,6 +7066,28 @@
 			(type default)
 		)
 		(uuid "9f488620-0875-4201-8eda-0a7f78e3c4fe")
+	)
+	(wire
+		(pts
+			(xy 265.43 129.54)
+			(xy 265.43 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9faa3a96-830a-4258-8b74-68f03c4d8764")
+	)
+	(wire
+		(pts
+			(xy 264.16 101.6)
+			(xy 270.51 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fca42cf-ec01-45e6-904f-a1cd45e8ff15")
 	)
 	(wire
 		(pts
@@ -7113,6 +7410,17 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 106.68)
+			(xy 231.14 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bac1116b-f234-45dd-84d7-7316ccc3e1f5")
+	)
+	(wire
+		(pts
 			(xy 276.86 156.21)
 			(xy 276.86 171.45)
 		)
@@ -7231,6 +7539,17 @@
 			(type default)
 		)
 		(uuid "c851743b-916d-4576-bc78-142dbab72d7d")
+	)
+	(wire
+		(pts
+			(xy 265.43 138.43)
+			(xy 265.43 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8aa9569-5344-436a-8577-dc9bc6430459")
 	)
 	(wire
 		(pts
@@ -7366,6 +7685,17 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 104.14)
+			(xy 306.07 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf801e6b-1b39-434c-a3bb-c31a95d533e5")
+	)
+	(wire
+		(pts
 			(xy 124.46 190.5)
 			(xy 140.97 190.5)
 		)
@@ -7385,6 +7715,17 @@
 			(type default)
 		)
 		(uuid "d0bcb6c4-f17a-4376-91be-574f21831b0e")
+	)
+	(wire
+		(pts
+			(xy 236.22 83.82)
+			(xy 236.22 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1aeaecd-7947-4b76-9262-0a48dcbd13f8")
 	)
 	(wire
 		(pts
@@ -7429,6 +7770,17 @@
 			(type default)
 		)
 		(uuid "d4c4eca1-e6a5-46a7-81bc-37a3b5568e69")
+	)
+	(wire
+		(pts
+			(xy 306.07 138.43)
+			(xy 306.07 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d79ad368-9bda-438d-8dd4-f8903b6d1838")
 	)
 	(wire
 		(pts
@@ -7484,6 +7836,17 @@
 			(type default)
 		)
 		(uuid "db866f52-63c2-4746-9d4c-16e684ce837d")
+	)
+	(wire
+		(pts
+			(xy 259.08 93.98)
+			(xy 264.16 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd918414-ee83-4729-96be-574c0d5f86b9")
 	)
 	(wire
 		(pts
@@ -7652,6 +8015,17 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 119.38)
+			(xy 262.89 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edd84aaf-2a61-461b-9347-84eed44be023")
+	)
+	(wire
+		(pts
 			(xy 227.33 261.62)
 			(xy 227.33 270.51)
 		)
@@ -7737,6 +8111,17 @@
 			(type default)
 		)
 		(uuid "f3d743e5-50c1-4b95-a508-4340fe5b8251")
+	)
+	(wire
+		(pts
+			(xy 321.31 83.82)
+			(xy 236.22 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4811b65-a7da-42a8-89ef-6034cf09dd2c")
 	)
 	(wire
 		(pts
@@ -7828,6 +8213,17 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 109.22)
+			(xy 264.16 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8ca8fee-be44-4db4-a50f-3958aab413a5")
+	)
+	(wire
+		(pts
 			(xy 334.01 124.46)
 			(xy 349.25 124.46)
 		)
@@ -7883,6 +8279,17 @@
 	)
 	(wire
 		(pts
+			(xy 264.16 104.14)
+			(xy 270.51 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe45d31e-91a8-43d8-880c-ffa865adc4b0")
+	)
+	(wire
+		(pts
 			(xy 67.31 236.22)
 			(xy 69.85 236.22)
 		)
@@ -7932,6 +8339,16 @@
 			(justify left bottom)
 		)
 		(uuid "79b382b8-feac-4c32-8c2e-7997d60ed9c3")
+	)
+	(label "+12V_BUCK"
+		(at 251.46 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c3418e5d-0c0d-4bb0-93aa-43e3585d943f")
 	)
 	(label "+12V_BUCK"
 		(at 121.92 238.76 0)
@@ -8175,6 +8592,85 @@
 		(uuid "ed5af68c-4524-47f0-b8c0-e0276367666b")
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 255.27 109.22 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01750c51-8afb-45e4-a421-6742201a9bb2")
+		(property "Reference" "R119"
+			(at 255.27 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10R"
+			(at 255.27 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 255.27 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LTC3260 VIN feed from +12V_BUCK - isolates 500 kHz charge-pump input current from the 12 V rail"
+			(at 255.27 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a1a58c7a-afd2-48b0-8ef6-109fe3891d1b")
+		)
+		(pin "2"
+			(uuid "59459297-e1bc-4fa5-880a-6239ed71b072")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "R119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 334.01 110.49 0)
 		(unit 1)
@@ -8408,6 +8904,83 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 313.69 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "102e2def-97b2-4c90-83c6-06958c2456b3")
+		(property "Reference" "#PWR0228"
+			(at 313.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 313.69 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 313.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 313.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7db1cd0f-9037-475b-a9b7-4aee1b42b17b")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0228")
 					(unit 1)
 				)
 			)
@@ -8956,6 +9529,164 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 250.19 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18c78104-f6dd-4cdf-8a59-bcd585d507a6")
+		(property "Reference" "#PWR0222"
+			(at 250.19 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 250.19 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 250.19 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef37b7d5-b922-4d5b-9e06-6260e05291ea")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0222")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 265.43 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1bcc26cf-afd4-4beb-919a-c49e6485b694")
+		(property "Reference" "C204"
+			(at 262.89 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1u / 50V"
+			(at 262.89 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 265.43 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LTC3260 flying capacitor 1 uF (datasheet) - X7R 50 V 3216 metric"
+			(at 265.43 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f608603b-66ac-4741-8042-22a9f2217a9e")
+		)
+		(pin "2"
+			(uuid "cd6835db-91d8-4d80-88da-cf296f8779a3")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "C204")
 					(unit 1)
 				)
 			)
@@ -9571,6 +10302,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 306.07 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2864dd2a-6065-46ba-99f3-d1dd1fa6349a")
+		(property "Reference" "#PWR0224"
+			(at 306.07 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 306.07 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 306.07 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 306.07 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 306.07 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8472bb5c-bee4-4240-a9d5-6e2ed5d6b500")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0224")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 137.16 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -9641,6 +10449,85 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 309.88 129.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ac45463-a09f-4428-915b-bdae5df8dee5")
+		(property "Reference" "R123"
+			(at 309.88 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "24K9"
+			(at 309.88 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 309.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO- divider bottom (ADJ- to GND), 1%"
+			(at 309.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "272fae8e-1222-4489-abfe-4f5022950064")
+		)
+		(pin "2"
+			(uuid "c48d04f4-b0be-4a35-b72c-d106b14a8ced")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "R123")
 					(unit 1)
 				)
 			)
@@ -9722,6 +10609,137 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "C93")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_SwitchedCapacitor:LTC3260xDE")
+		(at 280.67 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d669ee6-d5b0-47df-9f7b-beca7ab697f9")
+		(property "Reference" "IC1"
+			(at 273.05 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LTC3260EDE#TRPBF"
+			(at 273.05 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:DFN-14-1EP_3x4mm_P0.5mm_EP1.7x3.3mm"
+			(at 280.67 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc3260.pdf"
+			(at 280.67 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ADI LTC3260 low-noise inverting charge pump + positive/negative LDOs. MODE = GND: constant-frequency 500 kHz (RT = GND). Generates +/-7 V for NJW1195 from +12V_BUCK. DFN-14 4x3 mm, exposed pad (15) = GND: add 0.3 mm thermal vias"
+			(at 280.67 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTC3260EDE#TRPBF"
+			(at 280.67 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c2252f8-9cf2-4766-ac4b-71d9d033500e")
+		)
+		(pin "2"
+			(uuid "72371b97-0f90-4143-a518-5898e3002cc3")
+		)
+		(pin "3"
+			(uuid "c09acd99-f5a0-453b-a3ec-f413eb09f763")
+		)
+		(pin "4"
+			(uuid "4265600c-6789-41e3-a7b6-2fd202515336")
+		)
+		(pin "5"
+			(uuid "da06e0d2-37f9-40c2-a6b5-a55bddf2478a")
+		)
+		(pin "6"
+			(uuid "7dae7109-93e9-4a6a-83b8-82532d8639be")
+		)
+		(pin "7"
+			(uuid "55f8ba73-107c-4856-bb7f-6e6b7578d544")
+		)
+		(pin "8"
+			(uuid "29aed4d6-b12c-482c-b476-868d22df4b04")
+		)
+		(pin "9"
+			(uuid "1efc46bd-56b8-4640-9d6e-75ecfacf5d03")
+		)
+		(pin "10"
+			(uuid "e360d257-60f4-4b7c-8cf0-8996714a39af")
+		)
+		(pin "11"
+			(uuid "e62e70b2-db24-4f33-88f5-9e693f04a5db")
+		)
+		(pin "12"
+			(uuid "390b64a8-f482-4beb-a4e1-3f41d734f429")
+		)
+		(pin "13"
+			(uuid "d3326d6a-4f17-4d0a-83de-6bb2d822ebdd")
+		)
+		(pin "14"
+			(uuid "070067e6-be1b-415b-ae71-3cb383735aee")
+		)
+		(pin "15"
+			(uuid "359f2ebf-b844-4185-a01a-9f32732361c7")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "IC1")
 					(unit 1)
 				)
 			)
@@ -10297,6 +11315,165 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 293.37 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3deeab8d-2966-4544-b109-9ac3c8ddaef4")
+		(property "Reference" "#PWR0223"
+			(at 293.37 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 293.37 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 293.37 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 293.37 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa6f607f-9a7b-48ea-a647-0c229527c617")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0223")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 250.19 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41a85cc7-d528-42e3-ac5a-5f05cd2b7867")
+		(property "Reference" "C205"
+			(at 247.65 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10u / 25V"
+			(at 247.65 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 250.19 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LTC3260 charge-pump output (VOUT ~ -12 V) - 10 uF 25 V X7R 3216 metric"
+			(at 250.19 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90231164-7602-4aa7-be50-f8950de4db5a")
+		)
+		(pin "2"
+			(uuid "5d40b2b4-59c9-4b49-84ae-c8cb2412c27a")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "C205")
 					(unit 1)
 				)
 			)
@@ -11425,6 +12602,85 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "C69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 294.64 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ba815bf-2a38-4b96-98f0-24879530f2ff")
+		(property "Reference" "C209"
+			(at 294.64 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10n C0G"
+			(at 294.64 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 294.64 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "BYP- reference bypass 10 nF (datasheet) - C0G 50 V 2012 metric"
+			(at 294.64 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6eb1ae8e-be65-42af-a94c-c8d10cd959e8")
+		)
+		(pin "2"
+			(uuid "2ebfdcfd-531e-4122-a1bd-37caa1306dd8")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "C209")
 					(unit 1)
 				)
 			)
@@ -12924,6 +14180,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 306.07 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "738b395c-baae-4934-b9ac-38478a1cc847")
+		(property "Reference" "R121"
+			(at 308.61 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "24K9"
+			(at 308.61 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 306.07 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 306.07 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO+ divider bottom, 1%"
+			(at 306.07 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa123d49-2fef-4ea2-9113-d8b4ec6bdb5b")
+		)
+		(pin "2"
+			(uuid "ca6e9c71-8c34-45aa-81bf-d0448e73ae11")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "R121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 166.37 137.16 0)
 		(unit 1)
@@ -12999,6 +14336,87 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "C75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 313.69 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "76faabbd-7231-4b48-addc-f5e98a0547b6")
+		(property "Reference" "C207"
+			(at 316.23 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u / 25V"
+			(at 316.23 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 313.69 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO- output cap, >= 2 uF effective low ESR (datasheet) - 10 uF 25 V X7R 3216 metric"
+			(at 313.69 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "474935af-049a-494f-b7a5-c8d27c4ea555")
+		)
+		(pin "2"
+			(uuid "041021b4-b166-417a-a92a-ac03b1062801")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "C207")
 					(unit 1)
 				)
 			)
@@ -14304,6 +15722,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 306.07 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97607210-4847-453a-bc79-3c2a83063284")
+		(property "Reference" "R122"
+			(at 303.53 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "121K"
+			(at 303.53 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 306.07 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 306.07 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO- divider top (LDO- to ADJ-), 1% - VLDO- = -1.2 V x (1 + R122/R123) = -7.03 V"
+			(at 306.07 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c516e48-81f3-4148-8af7-45f4d64aaccd")
+		)
+		(pin "2"
+			(uuid "21d76ece-9829-4541-9913-d946b7c5bb2c")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "R122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Linear:L7812")
 		(at 125.73 60.96 0)
 		(unit 1)
@@ -15076,6 +16575,166 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 294.64 106.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4bd1054-4f3c-4ebc-96ff-fc5c52653614")
+		(property "Reference" "C208"
+			(at 294.64 109.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10n C0G"
+			(at 294.64 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 294.64 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "BYP+ reference bypass 10 nF (datasheet) - C0G 50 V 2012 metric"
+			(at 294.64 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c38e938c-02c4-44bd-b4e9-fbc1a995d007")
+		)
+		(pin "2"
+			(uuid "e15dfe9d-6dcf-41b1-9f27-82340a97be85")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "C208")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 259.08 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b58f215e-ce72-4ab7-9001-f9bda4beb947")
+		(property "Reference" "C203"
+			(at 256.54 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10u / 25V"
+			(at 256.54 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 259.08 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LTC3260 VIN bypass, >= 2 uF effective (datasheet) - 10 uF 25 V X7R 3216 metric"
+			(at 259.08 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d9af731-cefb-4a95-a715-4a152d2b1cac")
+		)
+		(pin "2"
+			(uuid "cb9d69cd-70fd-43af-b267-7b703bc63766")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "C203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 218.44 179.07 90)
 		(unit 1)
@@ -15814,6 +17473,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 316.23 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c44c5da7-b7bb-4256-954b-d88480e8c058")
+		(property "Reference" "C206"
+			(at 318.77 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u / 25V"
+			(at 318.77 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 316.23 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO+ output cap, >= 2 uF effective low ESR (datasheet) - 10 uF 25 V X7R 3216 metric"
+			(at 316.23 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "196e6768-d25c-469a-b394-711daf65063b")
+		)
+		(pin "2"
+			(uuid "f55dba14-287a-4078-b41e-8792413390bd")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "C206")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 118.11 242.57 0)
 		(unit 1)
@@ -15889,6 +17629,84 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 262.89 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c66629f5-e0d9-435c-a1ae-19b118e91fa2")
+		(property "Reference" "#PWR0221"
+			(at 262.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 262.89 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 262.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a901ccd7-3232-4b36-b98e-92c93e82aa4c")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0221")
 					(unit 1)
 				)
 			)
@@ -16046,6 +17864,84 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 298.45 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cb6bf814-0982-43da-98c2-524891afafb7")
+		(property "Reference" "#PWR0229"
+			(at 298.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 302.895 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 298.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 298.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5520ce9-3e43-40f8-bb81-74dae33cb263")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0229")
 					(unit 1)
 				)
 			)
@@ -16868,6 +18764,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 316.23 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d813c27a-248a-4c4b-aade-a6bee08f3e36")
+		(property "Reference" "#PWR0225"
+			(at 316.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 316.23 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 316.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 316.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18f8bc91-ffda-4013-afe8-1a6310148efa")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0225")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 368.3 67.31 0)
 		(unit 1)
@@ -17097,6 +19071,84 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "C102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 298.45 106.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da792392-8381-4a0d-b28b-644eee43684f")
+		(property "Reference" "#PWR0226"
+			(at 298.45 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 302.895 106.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 298.45 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 298.45 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a86c0cf9-63be-4553-bc14-b1e0612dc9aa")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0226")
 					(unit 1)
 				)
 			)
@@ -17500,6 +19552,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 259.08 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2d6b304-c9b9-4fa8-92b9-311e3b5feb22")
+		(property "Reference" "#PWR0220"
+			(at 259.08 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 259.08 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 259.08 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95e5282a-798e-431f-b93f-a773f180d386")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0220")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 256.54 204.47 0)
 		(unit 1)
 		(body_style 1)
@@ -17811,6 +19940,87 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "C64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 306.07 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb0663e7-29af-4683-bd8c-559efe4db5d8")
+		(property "Reference" "R120"
+			(at 308.61 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "121K"
+			(at 308.61 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 306.07 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 306.07 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO+ divider top, 1% - VLDO+ = 1.2 V x (1 + R120/R121) = +7.03 V"
+			(at 306.07 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "309bf6d4-85c2-47fb-83b2-6cd6a30b1330")
+		)
+		(pin "2"
+			(uuid "6c2bbc94-4ed6-47a0-aa57-e8e65893f790")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -18375,6 +20585,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 313.69 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9f51521-33f8-4d26-b923-a688d365011c")
+		(property "Reference" "#PWR0227"
+			(at 313.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 313.69 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 313.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 313.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cbee2771-81ca-4fa0-85df-b049e067f5db")
+		)
+		(instances
+			(project "TPA3250PFFB"
+				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
+					(reference "#PWR0227")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 105.41 77.47 0)
 		(mirror y)
 		(unit 1)
@@ -18732,2345 +21019,6 @@
 			(project "TPA3250PFFB"
 				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
 					(reference "C89")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_SwitchedCapacitor:LTC3260xMSE")
-		(at 280.67 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2d669ee6-d5b0-47df-9f7b-beca7ab697f9")
-		(property "Reference" "IC1"
-			(at 273.05 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LTC3260EMSE#PBF"
-			(at 273.05 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:MSOP-16-1EP_3x4.039mm_P0.5mm_EP1.651x2.845mm"
-			(at 280.67 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc3260.pdf"
-			(at 280.67 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ADI LTC3260 low-noise inverting charge pump + positive/negative LDOs. MODE = GND: constant-frequency 500 kHz (RT = GND). Generates +/-7 V for NJW1195 from +12V_BUCK. Exposed pad (17) = GND: add 0.3 mm thermal vias"
-			(at 280.67 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LTC3260EMSE#PBF"
-			(at 280.67 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8581b3c0-3e73-4cce-a8c6-7a8adb2ccb64")
-		)
-		(pin "2"
-			(uuid "e4c8ad38-021f-4575-a4c6-f5958c297dfe")
-		)
-		(pin "3"
-			(uuid "ae6e4ae0-6d8e-4b7f-9e89-fa7f8e8b8162")
-		)
-		(pin "4"
-			(uuid "4c9e345a-d4ef-4979-b11a-58b3f22e1509")
-		)
-		(pin "5"
-			(uuid "3e924948-9b13-4f51-8e7f-352e70aaae29")
-		)
-		(pin "6"
-			(uuid "63de63df-b9c8-4e5c-80f3-54e0932e257a")
-		)
-		(pin "7"
-			(uuid "501cbf8c-674f-4f53-a8cb-02248d35700a")
-		)
-		(pin "8"
-			(uuid "96a7c3d1-e375-4934-bc46-a6e2b4885adf")
-		)
-		(pin "9"
-			(uuid "28ab7b13-6777-467b-af8e-44521d8f7687")
-		)
-		(pin "10"
-			(uuid "c187f056-e212-4473-8d98-4ba3d55f0468")
-		)
-		(pin "11"
-			(uuid "abe72466-fc92-4b05-b8c1-54732ea900ba")
-		)
-		(pin "12"
-			(uuid "c97935cb-1c42-4c36-b832-3a976f4a6756")
-		)
-		(pin "13"
-			(uuid "37cb2b0a-66cc-4436-9bf3-5b3d4050a05c")
-		)
-		(pin "14"
-			(uuid "b66454c9-3ead-48df-8db6-0354a8618eed")
-		)
-		(pin "15"
-			(uuid "b4b857e1-ce1f-4fa1-b3c9-ad7008f32c2d")
-		)
-		(pin "16"
-			(uuid "40d124ec-1833-4c97-8947-43d8fe5035ba")
-		)
-		(pin "17"
-			(uuid "81a4dd80-a426-4b22-a1c4-441e1eb17cd6")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "IC1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "+12V_BUCK"
-		(at 251.46 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c3418e5d-0c0d-4bb0-93aa-43e3585d943f")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 255.27 109.22 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "01750c51-8afb-45e4-a421-6742201a9bb2")
-		(property "Reference" "R119"
-			(at 255.27 111.76 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10R"
-			(at 255.27 114.3 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 255.27 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LTC3260 VIN feed from +12V_BUCK - isolates 500 kHz charge-pump input current from the 12 V rail"
-			(at 255.27 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1a58c7a-afd2-48b0-8ef6-109fe3891d1b")
-		)
-		(pin "2"
-			(uuid "59459297-e1bc-4fa5-880a-6239ed71b072")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "R119")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 259.08 109.22)
-			(xy 264.16 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8ca8fee-be44-4db4-a50f-3958aab413a5")
-	)
-	(wire
-		(pts
-			(xy 264.16 109.22)
-			(xy 264.16 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06c928ab-f8da-467a-9e8e-61d96e348874")
-	)
-	(wire
-		(pts
-			(xy 264.16 104.14)
-			(xy 264.16 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05bf8ddf-7feb-4b14-ac69-bdffb21134e3")
-	)
-	(wire
-		(pts
-			(xy 264.16 101.6)
-			(xy 264.16 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62c9e21b-226d-4f44-93fc-6efd30349b0c")
-	)
-	(wire
-		(pts
-			(xy 264.16 93.98)
-			(xy 270.51 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "186a9b3e-eaad-4d01-b749-65827e1fc4fd")
-	)
-	(wire
-		(pts
-			(xy 264.16 101.6)
-			(xy 270.51 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fca42cf-ec01-45e6-904f-a1cd45e8ff15")
-	)
-	(wire
-		(pts
-			(xy 264.16 104.14)
-			(xy 270.51 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe45d31e-91a8-43d8-880c-ffa865adc4b0")
-	)
-	(wire
-		(pts
-			(xy 259.08 93.98)
-			(xy 264.16 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd918414-ee83-4729-96be-574c0d5f86b9")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 259.08 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b58f215e-ce72-4ab7-9001-f9bda4beb947")
-		(property "Reference" "C203"
-			(at 256.54 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10u / 25V"
-			(at 256.54 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 259.08 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LTC3260 VIN bypass, >= 2 uF effective (datasheet) - 10 uF 25 V X7R 3216 metric"
-			(at 259.08 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4d9af731-cefb-4a95-a715-4a152d2b1cac")
-		)
-		(pin "2"
-			(uuid "cb9d69cd-70fd-43af-b267-7b703bc63766")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "C203")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 259.08 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e2d6b304-c9b9-4fa8-92b9-311e3b5feb22")
-		(property "Reference" "#PWR0220"
-			(at 259.08 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 259.08 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.08 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 259.08 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "95e5282a-798e-431f-b93f-a773f180d386")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0220")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(junction
-		(at 264.16 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3add3752-6497-4f45-beb5-3398d1c3fe2a")
-	)
-	(junction
-		(at 264.16 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6e63b486-555c-4b78-b203-dee238379904")
-	)
-	(junction
-		(at 264.16 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb887b86-ef86-4b3b-a35b-8386049c09f4")
-	)
-	(wire
-		(pts
-			(xy 270.51 116.84)
-			(xy 262.89 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95f15feb-a04d-4dde-9431-46a036db5295")
-	)
-	(wire
-		(pts
-			(xy 262.89 116.84)
-			(xy 262.89 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4253e810-f064-46e5-a8da-635e9e5fa089")
-	)
-	(wire
-		(pts
-			(xy 270.51 119.38)
-			(xy 262.89 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "edd84aaf-2a61-461b-9347-84eed44be023")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 262.89 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c66629f5-e0d9-435c-a1ae-19b118e91fa2")
-		(property "Reference" "#PWR0221"
-			(at 262.89 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 262.89 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 262.89 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 262.89 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a901ccd7-3232-4b36-b98e-92c93e82aa4c")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0221")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(junction
-		(at 262.89 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6e0a613e-4ba4-448b-bae2-40b3060db3b1")
-	)
-	(wire
-		(pts
-			(xy 270.51 124.46)
-			(xy 250.19 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59b6906c-eb3c-4f1f-9864-b547b487950e")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 250.19 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "41a85cc7-d528-42e3-ac5a-5f05cd2b7867")
-		(property "Reference" "C205"
-			(at 247.65 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10u / 25V"
-			(at 247.65 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 250.19 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LTC3260 charge-pump output (VOUT ~ -12 V) - 10 uF 25 V X7R 3216 metric"
-			(at 250.19 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "90231164-7602-4aa7-be50-f8950de4db5a")
-		)
-		(pin "2"
-			(uuid "5d40b2b4-59c9-4b49-84ae-c8cb2412c27a")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "C205")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 250.19 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "18c78104-f6dd-4cdf-8a59-bcd585d507a6")
-		(property "Reference" "#PWR0222"
-			(at 250.19 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 250.19 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 250.19 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 250.19 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef37b7d5-b922-4d5b-9e06-6260e05291ea")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0222")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 270.51 129.54)
-			(xy 265.43 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8aa3eb1a-82e9-47cd-881f-015cf3d26513")
-	)
-	(wire
-		(pts
-			(xy 265.43 129.54)
-			(xy 265.43 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9faa3a96-830a-4258-8b74-68f03c4d8764")
-	)
-	(wire
-		(pts
-			(xy 265.43 138.43)
-			(xy 265.43 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8aa9569-5344-436a-8577-dc9bc6430459")
-	)
-	(wire
-		(pts
-			(xy 265.43 139.7)
-			(xy 270.51 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "292fdc80-74c1-4ed6-8c56-1ed80a970261")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 265.43 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1bcc26cf-afd4-4beb-919a-c49e6485b694")
-		(property "Reference" "C204"
-			(at 262.89 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1u / 50V"
-			(at 262.89 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 265.43 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LTC3260 flying capacitor 1 uF (datasheet) - X7R 50 V 3216 metric"
-			(at 265.43 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f608603b-66ac-4741-8042-22a9f2217a9e")
-		)
-		(pin "2"
-			(uuid "cd6835db-91d8-4d80-88da-cf296f8779a3")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "C204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 290.83 116.84)
-			(xy 293.37 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "473b34e4-acc0-46f9-ab7c-383ed3e9aa4d")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 293.37 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3deeab8d-2966-4544-b109-9ac3c8ddaef4")
-		(property "Reference" "#PWR0223"
-			(at 293.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 293.37 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 293.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 293.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 293.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fa6f607f-9a7b-48ea-a647-0c229527c617")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0223")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 278.13 142.24)
-		(uuid "44d11800-8bc8-4f6b-bb5a-3d25b4d051cf")
-	)
-	(no_connect
-		(at 280.67 142.24)
-		(uuid "4d483173-82a8-4fe3-af3a-0ebdbce6627a")
-	)
-	(wire
-		(pts
-			(xy 290.83 93.98)
-			(xy 306.07 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c21f9fa-ad24-4641-a104-e3ff459963a1")
-	)
-	(wire
-		(pts
-			(xy 306.07 93.98)
-			(xy 316.23 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fdd6b8a-38fb-4a26-aa8c-34996122b347")
-	)
-	(wire
-		(pts
-			(xy 316.23 93.98)
-			(xy 321.31 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48f8bcd6-1703-4e5e-9894-59db165ab6af")
-	)
-	(wire
-		(pts
-			(xy 321.31 93.98)
-			(xy 321.31 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a0ce6fa-a8c9-411e-bac0-9afc62d68f9c")
-	)
-	(wire
-		(pts
-			(xy 321.31 83.82)
-			(xy 236.22 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4811b65-a7da-42a8-89ef-6034cf09dd2c")
-	)
-	(wire
-		(pts
-			(xy 236.22 83.82)
-			(xy 236.22 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1aeaecd-7947-4b76-9262-0a48dcbd13f8")
-	)
-	(wire
-		(pts
-			(xy 236.22 106.68)
-			(xy 231.14 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bac1116b-f234-45dd-84d7-7316ccc3e1f5")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 306.07 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eb0663e7-29af-4683-bd8c-559efe4db5d8")
-		(property "Reference" "R120"
-			(at 308.61 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "121K"
-			(at 308.61 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 306.07 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 306.07 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LDO+ divider top, 1% - VLDO+ = 1.2 V x (1 + R120/R121) = +7.03 V"
-			(at 306.07 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "309bf6d4-85c2-47fb-83b2-6cd6a30b1330")
-		)
-		(pin "2"
-			(uuid "6c2bbc94-4ed6-47a0-aa57-e8e65893f790")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "R120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 306.07 101.6)
-			(xy 306.07 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "773c3f0a-c9b8-4452-9de0-f95f06f1be02")
-	)
-	(wire
-		(pts
-			(xy 290.83 104.14)
-			(xy 306.07 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf801e6b-1b39-434c-a3bb-c31a95d533e5")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 306.07 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "738b395c-baae-4934-b9ac-38478a1cc847")
-		(property "Reference" "R121"
-			(at 308.61 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "24K9"
-			(at 308.61 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 306.07 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 306.07 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LDO+ divider bottom, 1%"
-			(at 306.07 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fa123d49-2fef-4ea2-9113-d8b4ec6bdb5b")
-		)
-		(pin "2"
-			(uuid "ca6e9c71-8c34-45aa-81bf-d0448e73ae11")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "R121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 306.07 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2864dd2a-6065-46ba-99f3-d1dd1fa6349a")
-		(property "Reference" "#PWR0224"
-			(at 306.07 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 306.07 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 306.07 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 306.07 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 306.07 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8472bb5c-bee4-4240-a9d5-6e2ed5d6b500")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0224")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(junction
-		(at 306.07 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5575bbeb-808d-458b-9032-5ed626b63ec9")
-	)
-	(junction
-		(at 306.07 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3f7d2d1e-3789-42ab-8ef5-8b7cc688ec76")
-	)
-	(junction
-		(at 316.23 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0aff46d8-fcf7-415a-bfa0-455bb044c16e")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 316.23 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c44c5da7-b7bb-4256-954b-d88480e8c058")
-		(property "Reference" "C206"
-			(at 318.77 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u / 25V"
-			(at 318.77 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 316.23 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 316.23 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LDO+ output cap, >= 2 uF effective low ESR (datasheet) - 10 uF 25 V X7R 3216 metric"
-			(at 316.23 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "196e6768-d25c-469a-b394-711daf65063b")
-		)
-		(pin "2"
-			(uuid "f55dba14-287a-4078-b41e-8792413390bd")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "C206")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 316.23 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d813c27a-248a-4c4b-aade-a6bee08f3e36")
-		(property "Reference" "#PWR0225"
-			(at 316.23 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 316.23 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 316.23 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 316.23 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 316.23 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "18f8bc91-ffda-4013-afe8-1a6310148efa")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0225")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 294.64 106.68 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b4bd1054-4f3c-4ebc-96ff-fc5c52653614")
-		(property "Reference" "C208"
-			(at 294.64 109.22 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10n C0G"
-			(at 294.64 111.76 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 294.64 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 294.64 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "BYP+ reference bypass 10 nF (datasheet) - C0G 50 V 2012 metric"
-			(at 294.64 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c38e938c-02c4-44bd-b4e9-fbc1a995d007")
-		)
-		(pin "2"
-			(uuid "e15dfe9d-6dcf-41b1-9f27-82340a97be85")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "C208")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 298.45 106.68 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "da792392-8381-4a0d-b28b-644eee43684f")
-		(property "Reference" "#PWR0226"
-			(at 298.45 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 302.895 106.68 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 298.45 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 298.45 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 298.45 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a86c0cf9-63be-4553-bc14-b1e0612dc9aa")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0226")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 290.83 139.7)
-			(xy 306.07 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "701cd1ad-ae07-4a96-9b61-dbc156c966b9")
-	)
-	(wire
-		(pts
-			(xy 306.07 139.7)
-			(xy 313.69 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12adc324-cfea-47ca-b000-06556bf82985")
-	)
-	(wire
-		(pts
-			(xy 313.69 139.7)
-			(xy 318.77 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a6ec9d7-a338-4520-9e40-475a7a336f65")
-	)
-	(wire
-		(pts
-			(xy 318.77 139.7)
-			(xy 318.77 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "930eaa8a-80dd-4c38-abce-c67af7f9f7f3")
-	)
-	(wire
-		(pts
-			(xy 318.77 124.46)
-			(xy 320.04 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7efe0881-d82d-4f20-a48f-7685a8427fb0")
-	)
-	(wire
-		(pts
-			(xy 290.83 129.54)
-			(xy 306.07 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f73a98a-a132-4f5b-8424-010cb3da3103")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 309.88 129.54 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2ac45463-a09f-4428-915b-bdae5df8dee5")
-		(property "Reference" "R123"
-			(at 309.88 124.46 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "24K9"
-			(at 309.88 127 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 309.88 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 309.88 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LDO- divider bottom (ADJ- to GND), 1%"
-			(at 309.88 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "272fae8e-1222-4489-abfe-4f5022950064")
-		)
-		(pin "2"
-			(uuid "c48d04f4-b0be-4a35-b72c-d106b14a8ced")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "R123")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 313.69 129.54)
-			(xy 313.69 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d6cc0d5-ea9a-446c-a99c-d1b0b6932def")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 313.69 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f9f51521-33f8-4d26-b923-a688d365011c")
-		(property "Reference" "#PWR0227"
-			(at 313.69 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 313.69 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 313.69 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 313.69 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 313.69 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cbee2771-81ca-4fa0-85df-b049e067f5db")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0227")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 306.07 129.54)
-			(xy 306.07 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5238a10b-24e5-46cc-9c73-b7bde44edb3d")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 306.07 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "97607210-4847-453a-bc79-3c2a83063284")
-		(property "Reference" "R122"
-			(at 303.53 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "121K"
-			(at 303.53 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 306.07 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 306.07 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LDO- divider top (LDO- to ADJ-), 1% - VLDO- = -1.2 V x (1 + R122/R123) = -7.03 V"
-			(at 306.07 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c516e48-81f3-4148-8af7-45f4d64aaccd")
-		)
-		(pin "2"
-			(uuid "21d76ece-9829-4541-9913-d946b7c5bb2c")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "R122")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 306.07 138.43)
-			(xy 306.07 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d79ad368-9bda-438d-8dd4-f8903b6d1838")
-	)
-	(junction
-		(at 306.07 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc1b33a8-bc15-4227-8fc4-805be70d31c0")
-	)
-	(junction
-		(at 306.07 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5f5f892b-7c32-4b4f-bd0e-be9ea1e46cbd")
-	)
-	(junction
-		(at 313.69 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "82bce691-a80a-40c1-99b8-f16dce0c04ab")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 313.69 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "76faabbd-7231-4b48-addc-f5e98a0547b6")
-		(property "Reference" "C207"
-			(at 316.23 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u / 25V"
-			(at 316.23 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 313.69 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 313.69 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LDO- output cap, >= 2 uF effective low ESR (datasheet) - 10 uF 25 V X7R 3216 metric"
-			(at 313.69 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "474935af-049a-494f-b7a5-c8d27c4ea555")
-		)
-		(pin "2"
-			(uuid "041021b4-b166-417a-a92a-ac03b1062801")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "C207")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 313.69 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "102e2def-97b2-4c90-83c6-06958c2456b3")
-		(property "Reference" "#PWR0228"
-			(at 313.69 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 313.69 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 313.69 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 313.69 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 313.69 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7db1cd0f-9037-475b-a9b7-4aee1b42b17b")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0228")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 294.64 127 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5ba815bf-2a38-4b96-98f0-24879530f2ff")
-		(property "Reference" "C209"
-			(at 294.64 121.92 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10n C0G"
-			(at 294.64 124.46 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 294.64 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 294.64 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "BYP- reference bypass 10 nF (datasheet) - C0G 50 V 2012 metric"
-			(at 294.64 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6eb1ae8e-be65-42af-a94c-c8d10cd959e8")
-		)
-		(pin "2"
-			(uuid "2ebfdcfd-531e-4122-a1bd-37caa1306dd8")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "C209")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 298.45 127 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cb6bf814-0982-43da-98c2-524891afafb7")
-		(property "Reference" "#PWR0229"
-			(at 298.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 302.895 127 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 298.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 298.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 298.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5520ce9-3e43-40f8-bb81-74dae33cb263")
-		)
-		(instances
-			(project "TPA3250PFFB"
-				(path "/d0eeeeda-311a-416d-b9f7-ac3b9875c0a9/b0cd75be-979c-4134-b85e-5363c75e270e"
-					(reference "#PWR0229")
 					(unit 1)
 				)
 			)
