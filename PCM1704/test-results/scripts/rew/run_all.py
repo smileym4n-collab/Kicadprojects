@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""PCM1704 DAC bench run: XU208 (24-bit) -> DAC -> attenuator leads -> UCA222 -> REW.
+"""PCM1704 DAC bench run: source -> DAC -> attenuator leads -> UCA222 -> REW.
 
 Usage:
     python3 run_all.py <output-folder> [--only map,level,thd,lin,rates,spurs,spectrum]
+                       [--source xu208|pcm2706] [--out-dev NAME]
+
+--source   xu208 (default): 24-bit, rates 44.1-96 kHz.
+           pcm2706: 16-bit with 16-bit TPDF dither, rates 44.1/48 kHz only.
+--out-dev  part of the source's device name, if auto-detection fails (the script lists what REW sees).
 
 Needs REW running with its API server started (Preferences -> API -> Start server).
 Writes results.json, summary.md and spectrum PNGs into <output-folder>.
@@ -14,7 +19,15 @@ sys.path.insert(0, HERE)
 from rew import get, post, put, measure, stop
 from spec import spec, pk, floor
 
-OUT_DEV, IN_DEV = 'XMOS USB AUDIO ', 'USB Audio CODEC'
+IN_DEV = 'USB Audio CODEC'    # Behringer UCA222 (PCM2902)
+SOURCES = {
+    # match: lower-case, whitespace-collapsed part of the device name (REW and CoreAudio)
+    'xu208':   dict(match='xmos usb audio', bits=24, label='XU208, 24-bit',
+                    rates=(44100, 96000, 88200, 48000, 96000, 44100, 48000)),
+    'pcm2706': dict(match='usb audio dac', bits=16, label='PCM2706, 16-bit (16-bit TPDF dither)',
+                    rates=(44100, 48000, 44100, 48000)),
+}
+SRC = dict(SOURCES['xu208'], name='xu208')    # replaced by preflight()
 F0 = 997                     # not 1 kHz: the bench has spurs at every 1 kHz multiple
 ALL = ['map', 'level', 'thd', 'lin', 'rates', 'spurs', 'spectrum']
 BUILD = os.path.join(HERE, 'build')
@@ -30,16 +43,26 @@ def tool(name):
     return exe
 
 
-def xmos_format():
-    out = subprocess.run([tool('fmt')], capture_output=True, text=True).stdout
-    return next((l for l in out.splitlines() if l.startswith('XMOS') and ' out ' in l), 'XMOS not found')
+def norm(s):
+    return ' '.join(s.lower().split())
 
 
-def set_rate_24(rate):
-    r = subprocess.run([tool('set24'), str(rate)], capture_output=True, text=True).stdout.strip()
-    if 'bits 24' not in r or f'rate {float(rate)}' not in r:
-        sys.exit(f'Could not set the XU208 to 24-bit at {rate} Hz: {r}')
+def src_format():
+    out = subprocess.run([tool('fmt'), SRC['match']], capture_output=True, text=True).stdout
+    return next((l for l in out.splitlines() if SRC['match'] in l and ' out ' in l), f"{SRC['name']} not found")
+
+
+def set_rate(rate):
+    """Set the source's CoreAudio rate and bit depth, and check they took."""
+    b = SRC['bits']
+    r = subprocess.run([tool('set24'), str(rate), str(b), SRC['match']], capture_output=True, text=True).stdout.strip()
+    if f'bits {b}' not in r or f'rate {float(rate)}' not in r:
+        sys.exit(f"Could not set the {SRC['name']} to {b}-bit at {rate} Hz: {r}")
     return r
+
+
+def format_ok(fmt, rate):
+    return f'rate {float(rate)}' in fmt and f"bits {SRC['bits']}" in fmt
 
 
 def one(d):
@@ -56,25 +79,33 @@ def rta(fft='128k', avg='8'):
                               'calcDistortionEnabled': True, 'fundamentalFromSineGen': True})
 
 
-def preflight():
+def preflight(source='xu208', out_dev=None):
+    if source not in SOURCES: sys.exit(f'Unknown --source {source}: use one of {list(SOURCES)}')
+    SRC.clear(); SRC.update(SOURCES[source], name=source)
+    if out_dev: SRC['match'] = norm(out_dev)
     if not isinstance(get('audio/status'), dict):
         sys.exit('REW API not reachable on localhost:4735. Start it in REW: Preferences -> API -> Start server.')
     outs, ins = get('audio/java/output-devices'), get('audio/java/input-devices')
-    if OUT_DEV not in outs: sys.exit(f'XU208 not found. REW outputs: {outs}')
+    hits = [d for d in outs if SRC['match'] in norm(d)]
+    if len(hits) != 1:
+        sys.exit(f"{'No' if not hits else 'More than one'} REW output matches '{SRC['match']}' ({source}). "
+                 f"REW outputs: {outs}\nPass --out-dev with part of the right name.")
+    if norm(IN_DEV) in norm(hits[0]):
+        sys.exit(f"The source match '{SRC['match']}' picked the UCA222 ({hits[0]}). Pass --out-dev with the source's name.")
     if IN_DEV not in ins: sys.exit(f'UCA222 not found. REW inputs: {ins}')
-    post('audio/java/output-device', {'device': OUT_DEV})
+    post('audio/java/output-device', {'device': hits[0]})
     post('audio/java/input-device', {'device': IN_DEV})
     sr = get('audio/samplerate')
     if not (isinstance(sr, dict) and sr.get('value') == 48000.0):
         sys.exit(f'Set REW to 48 kHz first (Preferences -> Soundcard). It reports {sr}.')
-    set_rate_24(48000)
+    set_rate(48000)
     post('generator/signal', {'signal': 'sine'})
-    put('generator/signal/configuration', {'addDither': True, 'ditherBits': 24})
+    put('generator/signal/configuration', {'addDither': True, 'ditherBits': SRC['bits']})
     put('rta/distortion-configuration', {'lowPass': 20000, 'highPass': 20, 'enableLowPass': True,
                                          'enableHighPass': True, 'distortionUnit': 'dB'})
     post('rta/y-axis', 'dBFS')
     rta()
-    print('Pre-flight OK:', xmos_format(), flush=True)
+    print(f"Pre-flight OK: source {hits[0]!r} ->", src_format(), flush=True)
 
 
 def t_map(res):
@@ -132,14 +163,14 @@ def t_lin(res):
 
 def t_rates(res):
     channel('L'); out = []
-    for rate in (44100, 96000, 88200, 48000, 96000, 44100, 48000):
-        set_rate_24(rate); time.sleep(3)
-        d = one(measure(0, F0, 16)[0]); fmt = xmos_format()
-        r = dict(rate=rate, format_ok=(f'rate {float(rate)}' in fmt and 'bits 24' in fmt),
+    for rate in SRC['rates']:
+        set_rate(rate); time.sleep(3)
+        d = one(measure(0, F0, 16)[0]); fmt = src_format()
+        r = dict(rate=rate, format_ok=format_ok(fmt, rate),
                  inFS=round(d['fundamentaldBFS'], 2), thd=round(d['thd']['value'], 1), thdn=round(d['thdPlusN']['value'], 1))
         print('  rates:', r, flush=True); out.append(r)
         post('generator/command', {'command': 'Stop'})
-    stop(); set_rate_24(48000); res['rates'] = out
+    stop(); set_rate(48000); res['rates'] = out
 
 
 def t_spurs(res):
@@ -163,13 +194,17 @@ def t_spectrum(res, outdir):
         name = 'left' if ch == 'L' else 'right'
         png = os.path.join(outdir, f'REW_997Hz_0dBFS_{name}_spectrum.png')
         subprocess.run([tool('plot'), txt, png, f'PCM1704 / DF1704 DAC — {name} channel, 997 Hz at 0 dBFS (2.0 Vrms)', str(F0),
-                        'XU208 24-bit 48 kHz → DAC → Behringer UCA222, REW 128k FFT, Blackman-Harris 7'], check=True)
+                        f"{SRC['label'].split(' (')[0]} 48 kHz → DAC → Behringer UCA222, REW 128k FFT, Blackman-Harris 7"], check=True)
         print('  spectrum:', png, flush=True)
 
 
 def summary(res, outdir):
+    src = res.get('sources', {})
     L = [f"# PCM1704 DAC — automated REW run ({time.strftime('%Y-%m-%d %H:%M')})", '',
-         f"Source: XU208, 24-bit, 48 kHz unless stated. Test tone {F0} Hz. Analyser: Behringer UCA222 via 10k/10k attenuator leads.", '']
+         f"48 kHz unless stated. Test tone {F0} Hz. Analyser: Behringer UCA222 via 10k/10k attenuator leads.", '',
+         'Source used for each test (the latest run of that test):', '']
+    L += [f"- {t}: {SOURCES[src.get(t, 'xu208')]['label']}{'' if t in src else ' (assumed: recorded before sources were tracked)'}"
+          for t in ALL if t in res] + ['']
     if 'map' in res:
         m = res['map']
         L += ['## Channel mapping', '', '| Playing | UCA222 in1 (L) | UCA222 in2 (R) |', '|---|---|---|']
@@ -191,7 +226,8 @@ def summary(res, outdir):
             L.append(f"| {lvl} dBFS | {a['err']:+.1f} dB | {a['above_floor']} dB | {b['err']:+.1f} dB | {b['above_floor']} dB |")
         L += ['', 'Below about 15 dB above the floor, noise adds to the reading. Keeper board: L within ±0.2 dB to −100 dBFS, R within ±0.5 dB to −90 dBFS.', '']
     if 'rates' in res:
-        L += ['## Sample rates (L, 0 dBFS)', '', '| Rate | 24-bit confirmed | Level | THD | THD+N |', '|---|---|---|---|---|']
+        bits = SOURCES[src.get('rates', 'xu208')]['bits']
+        L += ['## Sample rates (L, 0 dBFS)', '', f'| Rate | {bits}-bit confirmed | Level | THD | THD+N |', '|---|---|---|---|---|']
         L += [f"| {r['rate']} | {'yes' if r['format_ok'] else 'NO'} | {r['inFS']} dBFS | {r['thd']} dB | {r['thdn']} dB |" for r in res['rates']] + ['']
     if 'spurs' in res:
         L += ['## Bench spurs at 2–7 kHz (dBFS at the UCA222)', '', f"{res['spurs']['at_1k_multiples']}, floor {res['spurs']['floor']} dBFS.", '']
@@ -202,14 +238,17 @@ def main():
     if len(sys.argv) < 2: sys.exit(__doc__)
     outdir = os.path.abspath(sys.argv[1]); os.makedirs(outdir, exist_ok=True)
     only = sys.argv[sys.argv.index('--only') + 1].split(',') if '--only' in sys.argv else ALL
+    source = sys.argv[sys.argv.index('--source') + 1] if '--source' in sys.argv else 'xu208'
+    out_dev = sys.argv[sys.argv.index('--out-dev') + 1] if '--out-dev' in sys.argv else None
     path = os.path.join(outdir, 'results.json')
     res = json.load(open(path)) if os.path.exists(path) else {}
-    preflight()
+    preflight(source, out_dev)
     try:
         for t in ALL:
             if t not in only: continue
             print(f'== {t}', flush=True)
             t_spectrum(res, outdir) if t == 'spectrum' else globals()['t_' + t](res)
+            res.setdefault('sources', {})[t] = SRC['name']
             json.dump(res, open(path, 'w'), indent=1)
     finally:
         stop()

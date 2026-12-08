@@ -1,5 +1,9 @@
 import CoreAudio
 import Foundation
+// usage: fmt [extra-device-match]   -> prints physical formats for XMOS, UCA222 ("USB Audio CODEC") and any
+//   device whose name contains the match. Names are printed lower-case with whitespace collapsed.
+func norm(_ s: String) -> String { s.lowercased().split(whereSeparator: { $0 == " " }).joined(separator: " ") }
+let extra = CommandLine.arguments.count > 1 ? norm(CommandLine.arguments[1]) : ""
 var addr = AudioObjectPropertyAddress(mSelector: kAudioHardwarePropertyDevices, mScope: kAudioObjectPropertyScopeGlobal, mElement: kAudioObjectPropertyElementMain)
 var size: UInt32 = 0
 AudioObjectGetPropertyDataSize(AudioObjectID(kAudioObjectSystemObject), &addr, 0, nil, &size)
@@ -9,8 +13,8 @@ for id in ids {
   var na = AudioObjectPropertyAddress(mSelector: kAudioObjectPropertyName, mScope: kAudioObjectPropertyScopeGlobal, mElement: kAudioObjectPropertyElementMain)
   var name: CFString = "" as CFString; var s = UInt32(MemoryLayout<CFString>.size)
   AudioObjectGetPropertyData(id, &na, 0, nil, &s, &name)
-  let n = name as String
-  guard n.hasPrefix("XMOS") || n.hasPrefix("USB Audio CODEC") else { continue }
+  let n = norm(name as String)
+  guard n.hasPrefix("xmos") || n.hasPrefix("usb audio codec") || (!extra.isEmpty && n.contains(extra)) else { continue }
   for scope in [kAudioObjectPropertyScopeOutput, kAudioObjectPropertyScopeInput] {
     var sa = AudioObjectPropertyAddress(mSelector: kAudioDevicePropertyStreams, mScope: scope, mElement: kAudioObjectPropertyElementMain)
     var ss: UInt32 = 0; AudioObjectGetPropertyDataSize(id, &sa, 0, nil, &ss)
