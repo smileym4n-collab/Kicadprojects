@@ -1,0 +1,251 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-06T18:20:12",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "CONTROL.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 152.1456,
+                        "y": 83.1088
+                    },
+                    "uuid": "ca5d0649-9da8-4a0d-bf22-7520571efaab"
+                },
+                {
+                    "description": "Segment of J13 on F.Silkscreen",
+                    "pos": {
+                        "x": 161.4592,
+                        "y": 82.9258
+                    },
+                    "uuid": "3a2e97a5-5146-49e8-bfbc-765eea267fb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 152.1456,
+                        "y": 83.1088
+                    },
+                    "uuid": "ca5d0649-9da8-4a0d-bf22-7520571efaab"
+                },
+                {
+                    "description": "Segment of J13 on F.Silkscreen",
+                    "pos": {
+                        "x": 173.7592,
+                        "y": 91.1358
+                    },
+                    "uuid": "8064b932-65fd-48fa-bb83-1d105fa49a59"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 242.1632,
+                        "y": 144.5348
+                    },
+                    "uuid": "012ae5b9-0d9d-4bd5-9c9b-097d63672832"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 242.2652,
+                        "y": 86.6648
+                    },
+                    "uuid": "0d248c47-7c2f-43b9-8efa-7ec10a7726e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 155.5492,
+                        "y": 144.6618
+                    },
+                    "uuid": "46beafa8-5fac-4e7b-bedb-f6ede0483147"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 155.1992,
+                        "y": 86.5378
+                    },
+                    "uuid": "783a08f2-5d48-4071-ab02-54556072edff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Text thickness out of range (TrueType font characters with insufficient stroke weight)",
+            "items": [
+                {
+                    "description": "PCB text 'Reference \n' on F.Silkscreen",
+                    "pos": {
+                        "x": 180.6702,
+                        "y": 111.0488
+                    },
+                    "uuid": "deb92daa-f413-4a9b-8315-80b0e620398e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text thickness out of range (TrueType font characters with insufficient stroke weight)",
+            "items": [
+                {
+                    "description": "PCB text 'Series' on F.Silkscreen",
+                    "pos": {
+                        "x": 184.9882,
+                        "y": 114.6048
+                    },
+                    "uuid": "9614d2f5-3265-4510-a80e-4e0ad37e4844"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'Series' on F.Silkscreen",
+                    "pos": {
+                        "x": 184.9882,
+                        "y": 114.6048
+                    },
+                    "uuid": "9614d2f5-3265-4510-a80e-4e0ad37e4844"
+                },
+                {
+                    "description": "PCB text 'Reference \n' on F.Silkscreen",
+                    "pos": {
+                        "x": 180.6702,
+                        "y": 111.0488
+                    },
+                    "uuid": "deb92daa-f413-4a9b-8315-80b0e620398e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U14 on F.Silkscreen",
+                    "pos": {
+                        "x": 171.7312,
+                        "y": 109.9408
+                    },
+                    "uuid": "14835795-c4c5-49f0-a950-117876acb2f2"
+                },
+                {
+                    "description": "Rectangle on F.Mask",
+                    "pos": {
+                        "x": 152.4637,
+                        "y": 112.6998
+                    },
+                    "uuid": "b2a2f1fd-b301-4c7f-9b23-230428e861c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U14 on F.Silkscreen",
+                    "pos": {
+                        "x": 161.2112,
+                        "y": 109.9408
+                    },
+                    "uuid": "dcfe5b34-d0b6-4632-b8e7-f3ad84eacb4b"
+                },
+                {
+                    "description": "Rectangle on F.Mask",
+                    "pos": {
+                        "x": 152.4637,
+                        "y": 112.6998
+                    },
+                    "uuid": "b2a2f1fd-b301-4c7f-9b23-230428e861c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

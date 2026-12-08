@@ -1,0 +1,159 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-06T18:20:05",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "POWER.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H8",
+                    "pos": {
+                        "x": 85.3694,
+                        "y": 246.7284
+                    },
+                    "uuid": "337eb24c-0abd-468a-9ed1-8f51133736b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 85.3694,
+                        "y": 154.6534
+                    },
+                    "uuid": "58e3e036-5306-4a25-b320-2af7cc30ff38"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H5",
+                    "pos": {
+                        "x": 141.4526,
+                        "y": 154.6534
+                    },
+                    "uuid": "698cc002-83a1-49b7-8d54-e523fc57ecf9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 141.478,
+                        "y": 246.7538
+                    },
+                    "uuid": "8d44e293-0a71-4c5b-9d0b-bf2d4383dbe8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Text thickness out of range (TrueType font characters with insufficient stroke weight)",
+            "items": [
+                {
+                    "description": "PCB text 'Reference \n' on F.Silkscreen",
+                    "pos": {
+                        "x": 120.2182,
+                        "y": 168.3258
+                    },
+                    "uuid": "b5a2c673-33d3-4199-b805-32f633a99b5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text thickness out of range (TrueType font characters with insufficient stroke weight)",
+            "items": [
+                {
+                    "description": "PCB text 'Series' on F.Silkscreen",
+                    "pos": {
+                        "x": 123.7742,
+                        "y": 164.0078
+                    },
+                    "uuid": "2da235a9-a843-4102-8e61-f76c949bc498"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'Series' on F.Silkscreen",
+                    "pos": {
+                        "x": 123.7742,
+                        "y": 164.0078
+                    },
+                    "uuid": "2da235a9-a843-4102-8e61-f76c949bc498"
+                },
+                {
+                    "description": "PCB text 'Reference \n' on F.Silkscreen",
+                    "pos": {
+                        "x": 120.2182,
+                        "y": 168.3258
+                    },
+                    "uuid": "b5a2c673-33d3-4199-b805-32f633a99b5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

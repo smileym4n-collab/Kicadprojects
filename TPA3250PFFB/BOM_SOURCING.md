@@ -6,7 +6,6 @@ Generated from `tools/set_mfr_fields.py`, which wrote the same Manufacturer_Name
 
 | Refs | Qty | Manufacturer | MPN | Notes |
 |---|---|---|---|---|
-| C10, C12 | 2 | Murata | GRM2165C1H470JA01D | 47 pF 50 V C0G 2012 (inventory 47 pF is 1608 size) |
 | C65 | 1 | KEMET | C315C334K5R5TA | 330 nF 50 V X7R radial 2.54 mm (Goldmax C315, 3.8 mm body) |
 | C68 | 1 | KEMET | C315C104K5R5TA | 100 nF 50 V X7R radial 2.54 mm |
 | D1 | 1 | onsemi | SZMMSZ4699T1G | Q1 gate zener, user choice (Mouser 863-SZMMSZ4699T1G) |
@@ -21,7 +20,7 @@ Generated from `tools/set_mfr_fields.py`, which wrote the same Manufacturer_Name
 | R120, R122 | 2 | Yageo | RC0805FR-07121KL | 121k 1% (LTC3260 ADJ) |
 | R121, R123 | 2 | Yageo | RC0805FR-0724K9L | 24k9 1% (LTC3260 ADJ) |
 
-33 parts on 14 lines.
+31 parts on 13 lines.
 
 ## On order (check arrival before assembly)
 
@@ -46,7 +45,7 @@ Generated from `tools/set_mfr_fields.py`, which wrote the same Manufacturer_Name
 | C3-C5, C9, C15, C36, C54, C56, C79, C101, C148, C150, C154-C156, C159, C160, C164, C194, C196, C199, C103, C105, C106, C126, C140, C143, C172-C174, C176-C178, C183 | 34 | Multicomp Pro | MC0603B104K500CT | 100 nF 50 V X7R 1608 |
 | C6, C7, C17, C18, C119, C132, C161, C170, C175, C198 | 10 | KEMET | C0805C105K3RACTU | 1 uF 25 V X7R 2012; rails <= 12 V |
 | C8, C86, C92, C165, C168, C171, C180, C203, C205-C207 | 11 | Taiyo Yuden | TMK316B7106KL-TD | 10 uF 25 V X7R 3216; rails <= 12 V |
-| C11, C13 | 2 | Murata | GCM1885C2A470FA16D | 47 pF 100 V C0G 1%; inventory lists 2012 but GCM188 is 1608, matches footprint |
+| C10-C13 | 4 | Murata | GCM1885C2A470FA16D | 47 pF 100 V C0G 1% 1608 (C10/C12 moved to 1608 on 2026-12-06; 7 in stock); inventory lists 2012 but GCM188 is 1608 |
 | C14, C16, C49, C52, C70, C73, C76, C83, C89 | 9 | Multicomp Pro | MCMR35V106M4X7 | 10 uF 35 V 4x7 mm; rails <= 12 V |
 | C19, C82, C91, C208, C209 | 5 | Walsin | 0805N103J500CT | 10 nF 50 V C0G 2012 |
 | C20-C23, C111, C112 | 6 | KEMET | R82DC4100AA60J | 1 uF 63 V PET 7.2x5.5 |
@@ -114,7 +113,7 @@ Generated from `tools/set_mfr_fields.py`, which wrote the same Manufacturer_Name
 | U13 | 1 | STMicroelectronics | USBLC6-2SC6 |  |
 | U19 | 1 | Nexperia | 74LVC1G157GW |  |
 
-254 parts on 70 lines.
+256 parts on 70 lines.
 
 ## Also to buy (not on the schematic BOM)
 
